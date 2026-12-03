@@ -1,0 +1,133 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0276",
+  "media_type": "GR",
+  "title": "灰色ベースにポップなワンポイント効果の入った秋食向けバナー",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/banner-template-26512",
+    "capture_url": "https://www.design-ac.net/free-template/banner-template-26512",
+    "official_url": "https://www.design-ac.net/free-template/banner-template-26512"
+  },
+  "analysis": {
+    "summary": "マウブ系グレー背景に黄色のポップアート装飾と円形マスクの食品写真2点を対角配置し、「FOOD FAIR」「AUTUMN」を中央で最大化した期間限定フェアのバナー。曜日付きの日付レンジ表示とリンク誘導文言で特設ページへの遷移を前提にした構成。",
+    "score": {
+      "visual": 17,
+      "clarity": 16,
+      "originality": 10,
+      "reusability": 18,
+      "learning": 12,
+      "evidence": 6,
+      "total": 79
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "秋季フードフェアの開催を告知し、特設ページへ誘導する",
+        "reuse": "対角配置の円形写真＋ポップ装飾＋中央集約の文字情報という構成",
+        "evidence": "GR-0276_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "イベント種別と季節を示す",
+        "reuse": "業態名を小さく添え、季節語を最大化する二段見出し構成",
+        "evidence": "GR-0276_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "開催期間を示し、詳細ページへ誘導する",
+        "reuse": "開始日・終了日を曜日付きでセット表示する期間表示形式＋リンク誘導文言",
+        "evidence": "GR-0276_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "秋の食品フェアらしい具体的な料理イメージとポップな季節感を演出する",
+        "reuse": "対角配置の円形マスク写真＋ポップアート装飾形状の組み合わせ",
+        "evidence": "GR-0276_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "落ち着いた印象を保ちつつ、黄色装飾・写真を際立たせる土台を作る",
+        "reuse": "グレー系の落ち着いた背景に鮮色の装飾を対比させる配色構成",
+        "evidence": "GR-0276_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "該当なし（発行者情報はバナー内に確認できない）",
+        "reuse": "発行者情報をバナーに含めず、リンク先に委ねる設計方針",
+        "evidence": "GR-0276_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "対角配置による視覚的な動きの演出",
+    "グレー背景と鮮色装飾の対比構成",
+    "開始日・終了日をセットで示す期間表示形式"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "具体的なオファー内容の記載がない",
+      "evidence": "画像内に割引・目玉商品の記載なし",
+      "fix": "「最大50%OFF」等の一言を追加する",
+      "effect": "クリック率の向上",
+      "metric": "バナークリック率"
+    },
+    {
+      "priority": "P1",
+      "issue": "発行者・会場情報の記載がない",
+      "evidence": "画像内に店舗名・会場の記載なし",
+      "fix": "小さく発行者名を追記する",
+      "effect": "認知の明確化",
+      "metric": "ブランド認知率"
+    },
+    {
+      "priority": "P2",
+      "issue": "日付プレースホルダーの可読性",
+      "evidence": "「0000.00.00FRI-00TUE」が小さく密集した表記",
+      "fix": "開始日・終了日を分けて2行表示にする",
+      "effect": "期間の誤読防止",
+      "metric": "問い合わせ件数の減少"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "対角配置の円形マスク写真＋ポップアート装飾形状の組み合わせ",
+      "keep": "対角配置＋円形マスク＋ポップ装飾の構成",
+      "replace": "写真内容、装飾の配色"
+    },
+    {
+      "id": "C02",
+      "name": "業態名を小さく添え、季節語を最大化する二段見出し構成",
+      "keep": "二段見出しのサイズ対比構成",
+      "replace": "具体的な業態名・季節語"
+    },
+    {
+      "id": "C03",
+      "name": "開始日・終了日を曜日付きでセット表示する期間表示形式",
+      "keep": "曜日付き期間セット表示の書式",
+      "replace": "具体的な日付"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "具体的な食品写真2点、ポップアート装飾の形状・配色、黒い円形アイコンの図案",
+    "reusable": "対角配置＋円形マスク＋ポップ装飾の構成、二段見出しのサイズ対比構成、曜日付き期間セット表示の書式"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/banner-template-26512",
+      "GR-0276_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
