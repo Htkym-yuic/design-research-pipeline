@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0269",
+  "media_type": "GR",
+  "title": "親子と大人向け講座のイベント案内チラシ",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/flyer-template-29980",
+    "capture_url": "https://www.design-ac.net/free-template/flyer-template-29980",
+    "official_url": "https://www.design-ac.net/free-template/flyer-template-29980"
+  },
+  "analysis": {
+    "summary": "「新しい学び、街で見つける。」のキャッチコピーと黒帯見出しで公民館・図書館の講座案内であることを示し、番号付きで3講座（ヨガ・親子工作・歴史講座）を円形写真＋日時/費用/定員の統一フォーマットで一覧提示するチラシ。申込方法の記載はなくQRコードもサンプルのまま。",
+    "score": {
+      "visual": 16,
+      "clarity": 17,
+      "originality": 9,
+      "reusability": 18,
+      "learning": 12,
+      "evidence": 7,
+      "total": 79
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "公民館・図書館の複数講座を一覧で案内し申込検討を促す",
+        "reuse": "番号付き複数講座リスト＋円形写真＋実務情報の統一フォーマット",
+        "evidence": "GR-0269_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "チラシ全体のテーマを印象づける",
+        "reuse": "キャッチコピー＋黒帯チラシ種別の二段見出し",
+        "evidence": "GR-0269_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "複数講座の具体的な内容・条件を個別に提示する",
+        "reuse": "番号＋円形写真＋日時/費用/定員の統一フォーマットを複数講座分繰り返す構成",
+        "evidence": "GR-0269_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "各講座の雰囲気を視覚的に伝える",
+        "reuse": "円形マスクによる写真統一処理",
+        "evidence": "GR-0269_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "講座リストを見やすく引き立てる土台となる",
+        "reuse": "単色の落ち着いた背景という公共施設向け案内の基本原則",
+        "evidence": "GR-0269_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "発行主体と問い合わせ先、詳細情報への導線を示す",
+        "reuse": "施設名・主催者＋QRコードによる詳細誘導フォーマット",
+        "evidence": "GR-0269_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "番号付きリストで複数講座を整理して提示",
+    "円形写真で親しみやすさを演出",
+    "日時・費用・定員の統一フォーマットで比較検討しやすい"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "申込方法・申込期限の記載がない",
+      "evidence": "画像内に該当箇所がない",
+      "fix": "「電話またはQRコードから◯月◯日までにお申込みください」等を追記する",
+      "effect": "申込行動への具体的な導線確保",
+      "metric": "申込件数"
+    },
+    {
+      "priority": "P1",
+      "issue": "対象年齢の記載がない",
+      "evidence": "講座2（親子向け）以外は対象年齢が不明瞭",
+      "fix": "各講座に対象年齢・対象者像を一言追加する",
+      "effect": "参加対象の誤解防止",
+      "metric": "問い合わせ件数"
+    },
+    {
+      "priority": "P2",
+      "issue": "QRコードの遷移先が不明",
+      "evidence": "「SAMPLE」表記のプレースホルダー",
+      "fix": "実際の申込ページ・詳細ページのQRコードに差し替える",
+      "effect": "詳細情報への到達率向上",
+      "metric": "QRコード読み取り数"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "番号＋円形写真＋日時/費用/定員の統一フォーマットを複数講座分繰り返す構成",
+      "keep": "番号＋円形写真＋実務情報の反復構造",
+      "replace": "具体的な講座名・日時・費用・写真"
+    },
+    {
+      "id": "C02",
+      "name": "円形マスクによる写真統一処理",
+      "keep": "円形マスクの適用原則",
+      "replace": "具体的な写真"
+    },
+    {
+      "id": "C03",
+      "name": "施設名・主催者＋QRコードによる詳細誘導フォーマット",
+      "keep": "施設情報＋QRコードの配置",
+      "replace": "具体的な施設名・住所・QRコード"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「英紙市公民館」「一般社団法人英紙会」のプレースホルダー、具体的な講座名・日時・費用・写真、住所・電話番号・QRコード",
+    "reusable": "番号付き複数講座リストの統一フォーマット、円形マスクによる写真統一処理、施設情報＋QRコードの発行情報フォーマット"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/flyer-template-29980",
+      "GR-0269_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
