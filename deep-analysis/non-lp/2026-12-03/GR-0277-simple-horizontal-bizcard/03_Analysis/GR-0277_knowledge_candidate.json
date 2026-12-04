@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0277",
+  "media_type": "GR",
+  "title": "シンプルな横長ビジネス名刺デザイン",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/businesscard-template-26488",
+    "capture_url": "https://www.design-ac.net/free-template/businesscard-template-26488",
+    "official_url": "https://www.design-ac.net/free-template/businesscard-template-26488"
+  },
+  "analysis": {
+    "summary": "ティール単色背景に対角のL字コーナーフレームを配したミニマルなビジネス名刺。氏名・肩書・ローマ字表記の上部ブロックと、会社名・連絡先6行・QRコードの下部ブロックに分離し、紙とデジタル両方の連絡先共有に対応する。タイトルは「横長」だが掲載画像は242×400pxの縦長で、名刺本体の実際の縦横比は未確認。",
+    "score": {
+      "visual": 16,
+      "clarity": 17,
+      "originality": 11,
+      "reusability": 18,
+      "learning": 12,
+      "evidence": 6,
+      "total": 80
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "ビジネス名刺として、個人の氏名・肩書・所属・連絡先を一枚で伝える",
+        "reuse": "L字コーナーフレーム＋上下2ブロック構成＋QRコード付き連絡先パネルの名刺レイアウト",
+        "evidence": "GR-0277_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "名刺の主要情報である氏名を提示する",
+        "reuse": "氏名を肩書・ローマ字表記で挟み込む三段構成",
+        "evidence": "GR-0277_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "氏名を補足する肩書・ローマ字表記、および所属会社名を示す",
+        "reuse": "肩書・氏名・ローマ字表記の三段構成＋会社名を下部ブロック先頭に配置する構造",
+        "evidence": "GR-0277_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "連絡先情報をデジタルで即座に共有する手段を提供する",
+        "reuse": "連絡先テキスト情報の横にQRコードを併置する構成",
+        "evidence": "GR-0277_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "名刺としての枠組みを示し、落ち着いた印象を演出する",
+        "reuse": "対角2箇所のL字コーナーフレームによるミニマルな枠取り",
+        "evidence": "GR-0277_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "所属先への具体的な連絡手段を示す",
+        "reuse": "郵便番号・住所・電話・携帯・Mail・URLの6行定型フォーマット",
+        "evidence": "GR-0277_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "上下2ブロックによる個人情報と所属情報の明確な分離",
+    "ローマ字表記による国際対応",
+    "QRコードによるデジタル連絡先共有への対応"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "タイトルと掲載画像の縦横比不一致",
+      "evidence": "タイトルは「横長」だが掲載画像は242×400pxの縦長",
+      "fix": "名刺本体の実寸キャプチャを別途確認・取得する",
+      "effect": "実際の名刺レイアウトの正確な把握",
+      "metric": "画像確認完了"
+    },
+    {
+      "priority": "P1",
+      "issue": "QRコードの用途が不明示",
+      "evidence": "「SAMPLE」ラベルのみで読み取り先の説明がない",
+      "fix": "「連絡先を保存」等の一言キャプションを追加する",
+      "effect": "QRコード利用率の向上",
+      "metric": "QRコード読み取り数"
+    },
+    {
+      "priority": "P2",
+      "issue": "色調のバリエーションがない",
+      "evidence": "ティール単色のみの提示",
+      "fix": "同系統の配色バリエーションを複数提示する",
+      "effect": "利用者の選択肢拡大",
+      "metric": "テンプレート選択率"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "L字コーナーフレーム＋上下2ブロック構成＋QRコード付き連絡先パネルの名刺レイアウト",
+      "keep": "対角コーナーフレーム＋上下2ブロック＋QRコード併置の構成",
+      "replace": "配色、氏名、会社名、連絡先"
+    },
+    {
+      "id": "C02",
+      "name": "肩書・氏名・ローマ字表記の三段構成",
+      "keep": "肩書→氏名→ローマ字表記の三段構成",
+      "replace": "具体的な氏名・肩書"
+    },
+    {
+      "id": "C03",
+      "name": "連絡先テキスト情報の横にQRコードを併置する構成",
+      "keep": "テキストとQRコードの左右併置",
+      "replace": "具体的な連絡先内容、QRコードの符号内容"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「肩書〇〇〇」「名刺太郎」「taro meishi」「〇〇〇〇〇会社」「SAMPLE」QRコード、具体的な連絡先プレースホルダー内容",
+    "reusable": "対角コーナーフレーム＋上下2ブロック＋QRコード併置の構成、肩書→氏名→ローマ字表記の三段構成、6行定型フォーマットの順序、テキストとQRコードの左右併置"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/businesscard-template-26488",
+      "GR-0277_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
