@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0286",
+  "media_type": "GR",
+  "title": "真ん中に枯れ葉イラストの入った秋食向けバナー",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/banner-template-16294",
+    "capture_url": "https://www.design-ac.net/free-template/banner-template-16294",
+    "official_url": "https://www.design-ac.net/free-template/banner-template-16294"
+  },
+  "analysis": {
+    "summary": "筆致テクスチャのオレンジ〜焦げ茶背景に円形マスクの料理写真2点と中央の枯れ葉モチーフを組み合わせ、「秋宴開催」の最大見出しと明示的な黄色clickボタンで秋の宴会・食イベントへのクリック誘導を訴求するバナー。GR-0280・GR-0281と共通する唐揚げ・ビアグラス要素から同系統テンプレートシリーズの一環と推定される。",
+    "score": {
+      "visual": 17,
+      "clarity": 16,
+      "originality": 10,
+      "reusability": 18,
+      "learning": 12,
+      "evidence": 6,
+      "total": 79
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "秋の宴会・食イベントを訴求し、クリックによる詳細確認を促す",
+        "reuse": "円形写真2点＋中央枯れ葉モチーフ＋見出し＋CTAボタンの情報設計",
+        "evidence": "GR-0286_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "イベントのテーマと種別を示す",
+        "reuse": "感嘆調の小見出し＋簡潔な大見出しの二段構成",
+        "evidence": "GR-0286_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "開催期間を示し、クリックによる詳細確認を促す",
+        "reuse": "開始日・終了日を曜日付きでセット表示する日付表記形式＋明示的な円形clickボタンの配置",
+        "evidence": "GR-0286_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "秋の宴会で楽しめる具体的なメニューイメージと季節感を伝える",
+        "reuse": "円形マスクの料理写真を左右に配置し、中央の季節モチーフを文字情報の背景として兼用する構成",
+        "evidence": "GR-0286_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "秋の宴会にふさわしい温かく力強い世界観の土台を作る",
+        "reuse": "筆致テクスチャによる手描き感のある背景演出手法",
+        "evidence": "GR-0286_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "該当なし（発行者情報をクリック先に委ねる）",
+        "reuse": "発行者情報をバナーに含めず、クリック先に委ねる設計方針",
+        "evidence": "GR-0286_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "円形写真による具体的なメニューイメージの提示",
+    "筆致テクスチャによる手描き感のある温かい世界観",
+    "明示的なclickボタンによる行動喚起の明確さ"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "店舗名・会場情報がない",
+      "evidence": "画像内に発行主体の記載なし",
+      "fix": "店舗名を小さく追記する",
+      "effect": "どこの宴会プランかが明確になる",
+      "metric": "クリック率"
+    },
+    {
+      "priority": "P1",
+      "issue": "価格帯・コース情報がない",
+      "evidence": "画像内に金額の記載なし",
+      "fix": "「コース3,000円〜」等の一言を追加する",
+      "effect": "クリック前の期待値調整",
+      "metric": "クリック後の離脱率の減少"
+    },
+    {
+      "priority": "P2",
+      "issue": "日付プレースホルダーの可読性",
+      "evidence": "「0000.00.00 FRI - 00 TUE」が小さい表記",
+      "fix": "開始日・終了日を分けて2行表示にする",
+      "effect": "期間の誤読防止",
+      "metric": "問い合わせ件数の減少"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "円形写真2点＋中央枯れ葉モチーフ＋見出し＋CTAボタンの情報設計",
+      "keep": "円形写真＋中央モチーフ＋見出し＋CTAの構成",
+      "replace": "写真内容、モチーフ、配色"
+    },
+    {
+      "id": "C02",
+      "name": "感嘆調の小見出し＋簡潔な大見出しの二段構成",
+      "keep": "二段見出しの構成",
+      "replace": "具体的な文言"
+    },
+    {
+      "id": "C03",
+      "name": "円形マスクの料理写真を左右に配置し、中央の季節モチーフを文字情報の背景として兼用する構成",
+      "keep": "左右円形写真＋中央モチーフ兼用の構成",
+      "replace": "具体的な写真内容、モチーフの種類"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "円形マスクの料理写真2点、唐揚げ・ビール写真、枯れ葉モチーフの具体的な形状、日付プレースホルダーの具体的な書式",
+    "reusable": "円形写真＋中央モチーフ＋見出し＋CTAの構成、二段見出しの構成、左右円形写真＋中央モチーフ兼用の構成、筆致テクスチャによる演出原則"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/banner-template-16294",
+      "GR-0286_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
