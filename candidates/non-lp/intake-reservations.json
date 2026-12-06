@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T21:04:35.037Z",
+  "updatedAt": "2026-12-06T22:33:26.383Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9580,6 +9580,18 @@
       "reservedAt": "2026-11-25T21:04:35.037Z"
     },
     {
+      "id": "PAT-0115",
+      "title": "小学館不動産株式会社に見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://www.shofudosan.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/shofudosan/",
+      "imageUrl": null,
+      "materialId": "PAT-0115",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-06T22:33:26.383Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16371,6 +16383,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-11-25T21:04:35.037Z"
+    },
+    {
+      "id": "WB-0101",
+      "title": "小学館不動産株式会社",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.shofudosan.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/shofudosan/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/shofudosan_c5ze3_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-06T22:33:26.383Z"
+    },
+    {
+      "id": "WB-0102",
+      "title": "ハンディ株式会社 採用サイト",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://recruit.handy.school/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/hand-recruit/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/handrecruit_3stts_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-06T22:33:26.383Z"
     }
   ]
 }
