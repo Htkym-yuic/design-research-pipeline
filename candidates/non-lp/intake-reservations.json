@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:33:26.383Z",
+  "updatedAt": "2026-12-08T04:43:26.328Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9592,6 +9592,18 @@
       "reservedAt": "2026-12-06T22:33:26.383Z"
     },
     {
+      "id": "PAT-0116",
+      "title": "CANSHOに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://cansho.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/cansho/",
+      "imageUrl": null,
+      "materialId": "PAT-0116",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-08T04:43:26.328Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16407,6 +16419,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-06T22:33:26.383Z"
+    },
+    {
+      "id": "WB-0103",
+      "title": "CANSHO",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://cansho.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/cansho/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/cansho_26nyk_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-08T04:43:26.328Z"
+    },
+    {
+      "id": "WB-0104",
+      "title": "エッセンシャルウェディング | pensée de gorille",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://pdgorille.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/penseedegorille/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/penseedegorille_yaimc_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-08T04:43:26.328Z"
     }
   ]
 }
