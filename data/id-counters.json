@@ -24,11 +24,11 @@
   },
   "web": {
     "prefix": "WB",
-    "existingMax": 104,
-    "nextNumber": 105,
+    "existingMax": 106,
+    "nextNumber": 107,
     "digits": 4,
     "sourceOfTruth": "Notion 03｜Webサイトリサーチライブラリー",
-    "lastReservationAt": "2026-12-08T04:43:26.331Z"
+    "lastReservationAt": "2026-12-09T01:34:39.065Z"
   },
   "graphic": {
     "prefix": "GR",
@@ -48,11 +48,11 @@
   },
   "patterns": {
     "prefix": "PAT",
-    "existingMax": 116,
-    "nextNumber": 117,
+    "existingMax": 117,
+    "nextNumber": 118,
     "digits": 4,
     "sourceOfTruth": "Notion 06｜デザイン原則・パターン",
-    "lastReservationAt": "2026-12-08T04:43:26.328Z"
+    "lastReservationAt": "2026-12-09T01:34:39.064Z"
   },
   "canva": {
     "prefix": "CV",

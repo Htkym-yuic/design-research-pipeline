@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:43:26.328Z",
+  "updatedAt": "2026-12-09T01:34:39.064Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9604,6 +9604,18 @@
       "reservedAt": "2026-12-08T04:43:26.328Z"
     },
     {
+      "id": "PAT-0117",
+      "title": "三幸学園 採用サイトに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://www.sanko-group.info/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/sankogroup-recruit/",
+      "imageUrl": null,
+      "materialId": "PAT-0117",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-09T01:34:39.064Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16443,6 +16455,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-08T04:43:26.328Z"
+    },
+    {
+      "id": "WB-0105",
+      "title": "三幸学園 採用サイト",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.sanko-group.info/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/sankogroup-recruit/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/sankogrouprecruit_x9dhv_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-09T01:34:39.064Z"
+    },
+    {
+      "id": "WB-0106",
+      "title": "株式会社JAFCO",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.jafco.co.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/jafco/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/jafco_dlliu_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-09T01:34:39.064Z"
     }
   ]
 }
