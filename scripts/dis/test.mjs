@@ -62,7 +62,7 @@ function completeAnalysis() {
   const a = emptyAnalysis({ media: "lp", disId: "DIS-LP-20261107", pageUrl: "https://a.example/", brand: "A" });
   Object.assign(a, { status: "complete", summary: "s", selectionReason: "r", sourceImageRefs: ["pc_01.jpg"] });
   a.caseSelection = { conversionGoal: "purchase", goalNote: "", mindStage: "productAware", priceBand: "mid", priceNote: "", considerationWeight: "light", evidence: "価格表記あり", confidence: "medium" };
-  a.units = [{ id: "U1", name: "FV", sectionRef: "pc_01", layoutArchetype: "hero", role: "訴求の提示", observation: "o", evidence: "e", confidence: "medium", reuseStructure: "見出し＋ボタン", mustReplace: ["写真"], unknowns: [{ item: "動き", impact: "低", nextCheck: "実機確認" }], annotation: "n" }];
+  a.units = [{ id: "U1", name: "FV", sectionRef: "pc_01", lpSectionType: "hero", role: "訴求の提示", observation: "o", evidence: "e", confidence: "medium", reuseStructure: "見出し＋ボタン", mustReplace: ["写真"], unknowns: [{ item: "動き", impact: "低", nextCheck: "実機確認" }], annotation: "n" }];
   a.sectionCoverage = { sourceUnitCount: 1, analyzedUnitCount: 1 };
   a.axes = AXES.map((x) => ({ key: x.key, label: x.label, score: 4, scope: "全体", evidence: "e", confidence: "medium", unverified: "なし" }));
   a.improvements = { top: [imp(1)], priority: [imp(2)], ideas: [imp(3)] };
@@ -109,22 +109,22 @@ test("validateAnalysis: 転用禁止・順位づけのフィールドを拒否�
   const r = validateAnalysis({ schemaVersion: "dis-1.0" });
   assert.equal(r.ok, false); assert.match(r.errors[0], /旧形式/);
 });
-test("dis-2.1: layoutArchetype（19種または未分類）と caseSelection が必須。dis-2.0は無くてもよい", () => {
+test("dis-2.1: lpSectionType（19種または未分類）と caseSelection が必須。dis-2.0は無くてもよい", () => {
   assert.equal(ARCHETYPES.length, 19);
-  const a = completeAnalysis(); a.units[0].layoutArchetype = ARCHETYPE_UNCLASSIFIED;
+  const a = completeAnalysis(); a.units[0].lpSectionType = ARCHETYPE_UNCLASSIFIED;
   assert.deepEqual(validateAnalysis(a).errors, []);
-  a.units[0].layoutArchetype = "cards"; // 案の型（形による分類）は19種に無い
-  assert.ok(validateAnalysis(a).errors.some((e) => e.includes("layoutArchetype")));
-  delete a.units[0].layoutArchetype;
-  assert.ok(validateAnalysis(a).errors.some((e) => e.includes("layoutArchetype")));
+  a.units[0].lpSectionType = "cards"; // 案の型（形による分類）は19種に無い
+  assert.ok(validateAnalysis(a).errors.some((e) => e.includes("lpSectionType")));
+  delete a.units[0].lpSectionType;
+  assert.ok(validateAnalysis(a).errors.some((e) => e.includes("lpSectionType")));
   const b = completeAnalysis(); delete b.caseSelection;
   assert.ok(validateAnalysis(b).errors.some((e) => e.includes("caseSelection")));
   // dis-2.0（旧版）は、追加項目が無くても合格
-  const c = completeAnalysis(); c.schemaVersion = "dis-2.0"; delete c.caseSelection; delete c.units[0].layoutArchetype;
+  const c = completeAnalysis(); c.schemaVersion = "dis-2.0"; delete c.caseSelection; delete c.units[0].lpSectionType;
   assert.deepEqual(validateAnalysis(c).errors, []);
   // dis-2.0でも、あれば不正な値は拒否
-  c.units[0].layoutArchetype = "x";
-  assert.ok(validateAnalysis(c).errors.some((e) => e.includes("layoutArchetype")));
+  c.units[0].lpSectionType = "x";
+  assert.ok(validateAnalysis(c).errors.some((e) => e.includes("lpSectionType")));
 });
 test("dis-2.1: caseSelection は列挙値・根拠・確信度を検証し、other は内容が必須", () => {
   const a = completeAnalysis(); a.caseSelection.priceBand = "cheap"; a.caseSelection.evidence = ""; a.caseSelection.confidence = null;
@@ -134,13 +134,13 @@ test("dis-2.1: caseSelection は列挙値・根拠・確信度を検証し、oth
   b.caseSelection.goalNote = "体験版への誘導";
   assert.deepEqual(validateAnalysis(b).errors, []);
 });
-test("dis-2.1: バナー（要素単位）には layoutArchetype を付けない。emptyAnalysis は dis-2.1", () => {
+test("dis-2.1: バナー（要素単位）には lpSectionType を付けない。emptyAnalysis は dis-2.1", () => {
   const e = emptyAnalysis({ media: "banner", disId: "x", pageUrl: "u", brand: "b" });
-  assert.equal(e.schemaVersion, "dis-2.1"); assert.equal("layoutArchetype" in e.units[0], false);
-  assert.equal("layoutArchetype" in emptyAnalysis({ media: "web", disId: "x", pageUrl: "u", brand: "b" }).units[0], true);
+  assert.equal(e.schemaVersion, "dis-2.1"); assert.equal("lpSectionType" in e.units[0], false);
+  assert.equal("lpSectionType" in emptyAnalysis({ media: "web", disId: "x", pageUrl: "u", brand: "b" }).units[0], true);
   const a = completeAnalysis(); a.media = "banner"; a.units[0].roleType = "CTA";
   assert.ok(validateAnalysis(a).errors.some((e) => e.includes("LP・Web のみ")));
-  delete a.units[0].layoutArchetype;
+  delete a.units[0].lpSectionType;
   assert.deepEqual(validateAnalysis(a).errors, []);
 });
 test("add-schema-21: 実在の7件を、本文を変えずに dis-2.1 へ後付けできる（出力はファイルに書かず検証のみ）", async () => {
@@ -1415,7 +1415,7 @@ test("バナー要素の種類: バナーは要素の一覧、LP・Webは Sectio
   assert.ok(!SECTION_TYPES.includes("キービジュアル") && !BANNER_ELEMENT_TYPES.includes("FV"));
   assert.ok(ROLE_TYPES.includes("FV") && ROLE_TYPES.includes("ロゴ")); // 索引では、両方を「決まった種類」として扱う
   assert.equal(roleTypesFor("banner"), BANNER_ELEMENT_TYPES);
-  const ba = completeAnalysis(); ba.media = "banner"; ba.units[0].roleType = "キービジュアル"; delete ba.units[0].layoutArchetype; // バナーは要素単位のため型を付けない
+  const ba = completeAnalysis(); ba.media = "banner"; ba.units[0].roleType = "キービジュアル"; delete ba.units[0].lpSectionType; // バナーは要素単位のため型を付けない
   assert.equal(validateAnalysis(ba).ok, true);
   ba.units[0].roleType = "FV"; // バナーに、セクションの種類は使えない
   assert.ok(validateAnalysis(ba).errors.some((e) => /roleType/.test(e)));

@@ -1,5 +1,5 @@
 {
- "_note": "dis-2.0の完了分析に、dis-2.1の追加項目（units[].layoutArchetype・caseSelection）を後付けするための入力。画像は再確認せず、既存分析の本文（観察・根拠）から付けた。型は19種（src/types/lp.ts の LpSectionType 13種＋新規6種）、どれにも当てはまらないUnitは「未分類」。note は、判断が分かれたUnitの理由。バナー（要素単位）には型を付けず、caseSelectionのみ。",
+ "_note": "dis-2.0の完了分析に、dis-2.1の追加項目（units[].lpSectionType・caseSelection）を後付けするための入力。画像は再確認せず、既存分析の本文（観察・根拠）から付けた。型は19種（src/types/lp.ts の LpSectionType 13種＋新規6種）、どれにも当てはまらないUnitは「未分類」。note は、判断が分かれたUnitの理由。バナー（要素単位）には型を付けず、caseSelectionのみ。",
  "generatedAt": "2026-12-10",
  "items": {
   "DIS-BN-20261107": {

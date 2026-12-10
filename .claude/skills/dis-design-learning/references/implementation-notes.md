@@ -17,7 +17,7 @@ collect → select → **review**（比較用の一覧画像）→ **rescore**�
 
 ## 分析（schema `dis-2.1`。`dis-2.0` も読める）
 
-- **dis-2.1 の追加項目**（詳細は `docs/SCHEMA_DIS_2_1.md`）: Unitごとの `layoutArchetype`（LP・Webのみ。19種または「未分類」）と、分析全体の `caseSelection`（最終目的CV・心理段階・価格帯・検討の重さ。全媒体）。dis-2.1 では必須。dis-2.0 の分析には無くてもよい（あれば検証する）。
+- **dis-2.1 の追加項目**（詳細は `docs/SCHEMA_DIS_2_1.md`）: Unitごとの `lpSectionType`（LP・Webのみ。19種または「未分類」）と、分析全体の `caseSelection`（最終目的CV・心理段階・価格帯・検討の重さ。全媒体）。dis-2.1 では必須。dis-2.0 の分析には無くてもよい（あれば検証する）。
 - 既存の dis-2.0 分析への後付けは、元ファイルを変えず、`<ID>.v2_1.analysis.json` を新規に作る（`npm run dis:add-schema-21`。既定はドライラン）。
 
 - 9軸のキーは `purpose_fit` `information_hierarchy` `visual_flow` `message_copy` `trust_safety` `color_legibility` `layout_spacing` `visual_brand` `implementation_reuse`。点数は0〜5（0＝評価不能で、`notEvaluableReason` が必須）。各軸に `scope`（対象範囲）・`evidence`・`confidence`・`unverified`。媒体横断の合計点・順位は作らない。

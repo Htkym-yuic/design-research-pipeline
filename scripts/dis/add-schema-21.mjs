@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * dis-2.0 の完了分析に、dis-2.1 の追加項目（units[].layoutArchetype・caseSelection）を「新しいファイルとして」後付けする。
+ * dis-2.0 の完了分析に、dis-2.1 の追加項目（units[].lpSectionType・caseSelection）を「新しいファイルとして」後付けする。
  *   入力: candidates/dis/<日付>/<ID>.v2.analysis.json（LP-0001は <ID>.analysis.json）と、scripts/dis/migration/schema-2-1-overlay.json
  *   出力: 同じフォルダの <ID>.v2_1.analysis.json（新規のみ。既存は上書きしない）
  * 元ファイルは変更しない。出力は、元の本文・ID・画像参照のすべてを保ち、追加項目と schemaVersion/analysisVersion/schemaMigration だけが違う。
@@ -19,11 +19,11 @@ const REPO = path.resolve(here, "../..");
 const readJson = async (f) => JSON.parse(await fs.readFile(f, "utf8"));
 const exists = (f) => fs.access(f).then(() => true, () => false);
 
-/** units の各要素に layoutArchetype（と任意の layoutArchetypeNote）を、roleType（なければ sectionRef）の直後に差し込む。 */
+/** units の各要素に lpSectionType（と任意の lpSectionTypeNote）を、roleType（なければ sectionRef）の直後に差し込む。 */
 function withArchetype(u, [type, note]) {
   const out = {};
   let put = false;
-  const add = () => { out.layoutArchetype = type; if (note) out.layoutArchetypeNote = note; put = true; };
+  const add = () => { out.lpSectionType = type; if (note) out.lpSectionTypeNote = note; put = true; };
   for (const [k, v] of Object.entries(u)) {
     out[k] = v;
     if (!put && (k === "roleType" || (k === "sectionRef" && !("roleType" in u)))) add();
@@ -41,7 +41,7 @@ export function migrate(src, item, { date }) {
     else if (k === "units") out.units = hasArchetype(src.media) ? v.map((u) => { const t = item.archetypes?.[u.id]; if (!t) throw new Error(`${src.disId} ${u.id} の型が overlay にない`); return withArchetype(u, t); }) : v;
     else out[k] = v;
   }
-  out.schemaMigration = { from: src.schemaVersion, fromFile: item.file, migratedAt: date, note: "dis-2.1 の追加項目（layoutArchetype・caseSelection）だけを足した。本文・画像参照・IDは変更していない。型・事例選びの項目は、既存分析の本文から付けた（画像は再確認していない）。" };
+  out.schemaMigration = { from: src.schemaVersion, fromFile: item.file, migratedAt: date, note: "dis-2.1 の追加項目（lpSectionType・caseSelection）だけを足した。本文・画像参照・IDは変更していない。型・事例選びの項目は、既存分析の本文から付けた（画像は再確認していない）。" };
   return out;
 }
 
@@ -57,7 +57,7 @@ export function diffPaths(a, b, p = "") {
   }
   return out;
 }
-const ALLOWED_ADDED = /^(\/caseSelection|\/schemaMigration|\/units\/\d+\/layoutArchetype(Note)?)$/;
+const ALLOWED_ADDED = /^(\/caseSelection|\/schemaMigration|\/units\/\d+\/lpSectionType(Note)?)$/;
 const ALLOWED_CHANGED = new Set(["/schemaVersion", "/analysisVersion"]);
 
 async function main() {
@@ -73,9 +73,9 @@ async function main() {
     if (bad.length) { report.errors.push(`${disId}: 想定外の差分 ${JSON.stringify(bad)}`); continue; }
     const v = validateAnalysis(out);
     if (!v.ok) { report.errors.push(`${disId}: 検証エラー ${v.errors.join(" / ")}`); continue; }
-    for (const u of out.units) if (u.layoutArchetype) {
-      report.archetypeCounts[u.layoutArchetype] = (report.archetypeCounts[u.layoutArchetype] || 0) + 1;
-      if (u.layoutArchetype === ARCHETYPE_UNCLASSIFIED) report.unclassified.push({ disId, unit: u.id, name: u.name, note: u.layoutArchetypeNote || "" });
+    for (const u of out.units) if (u.lpSectionType) {
+      report.archetypeCounts[u.lpSectionType] = (report.archetypeCounts[u.lpSectionType] || 0) + 1;
+      if (u.lpSectionType === ARCHETYPE_UNCLASSIFIED) report.unclassified.push({ disId, unit: u.id, name: u.name, note: u.lpSectionTypeNote || "" });
     }
     if (await exists(dstFile)) { report.skipped.push(`${path.relative(args.root, dstFile)}（既にある。上書きしない）`); continue; }
     if (args.write) await fs.writeFile(dstFile, JSON.stringify(out, null, 2) + "\n", { flag: "wx" });

@@ -1,10 +1,10 @@
 /**
  * DIS分析（analysis.json）の構造と品質検証。原本スキル（dis-design-learning）の「分析パックの完了チェック」に準拠する。
- * schemaVersion: "dis-2.1"（現行）。"dis-2.0" は、dis-2.1 の追加項目（layoutArchetype・caseSelection）を持たない旧版として、そのまま読める。
+ * schemaVersion: "dis-2.1"（現行）。"dis-2.0" は、dis-2.1 の追加項目（lpSectionType・caseSelection）を持たない旧版として、そのまま読める。
  * "dis-1.0"（旧9軸）は読み取り専用の履歴として扱い、公開（publish）はできない。
  *
  * dis-2.1 で足したもの（dis-2.0 の本文・画像・IDは変えない。追加項目のみ）:
- *   1. units[].layoutArchetype（LP・Webのみ）: Section の型。ARCHETYPES の19種、または "未分類"。バナーには付けない。
+ *   1. units[].lpSectionType（LP・Webのみ）: Section の型。ARCHETYPES の19種、または "未分類"。バナーには付けない。
  *   2. caseSelection（全媒体）: 事例選びの構造化項目（最終目的CV・心理段階・価格帯・検討の重さ）。
  */
 export const AXES = [
@@ -27,7 +27,7 @@ export const SCHEMA_CURRENT = "dis-2.1";
 export const SCHEMA_VERSIONS = ["dis-2.0", SCHEMA_CURRENT];
 
 /**
- * Section の型（layoutArchetype）19種。CBS の LpSectionType（src/types/lp.ts）13種と、DIS の実分析で既存13種に収まらなかった6種。
+ * Section の型（lpSectionType）19種。CBS の LpSectionType（src/types/lp.ts）13種と、DIS の実分析で既存13種に収まらなかった6種。
  * 対象は Section 単位の媒体（lp・web）のみ。バナー等（要素単位）には付けない。
  * 注意: docs/SECTION_LAYOUT_ARCHETYPES_DRAFT.md（2026-11-12の案。形で分類する24種）とは別の一覧。こちらは、2026-12-10にユーザーが確定した19種。
  */
@@ -70,7 +70,7 @@ export function emptyAnalysis({ media, disId, pageUrl, brand, captureSource, sel
     selectionReason,
     caseSelection: blankCaseSelection(),
     sectionCoverage: { sourceUnitCount: 0, analyzedUnitCount: 0 },
-    units: [{ id: "U1", name: "", sectionRef: "", roleType: "", ...(hasArchetype(media) ? { layoutArchetype: "" } : {}), regions: { pc: { y0: 0, y1: 0 }, sp: { y0: 0, y1: 0 } }, role: "", observation: "", evidence: "", confidence: null, reuseStructure: "", mustReplace: [], unknowns: [], annotation: "" }],
+    units: [{ id: "U1", name: "", sectionRef: "", roleType: "", ...(hasArchetype(media) ? { lpSectionType: "" } : {}), regions: { pc: { y0: 0, y1: 0 }, sp: { y0: 0, y1: 0 } }, role: "", observation: "", evidence: "", confidence: null, reuseStructure: "", mustReplace: [], unknowns: [], annotation: "" }],
     axes: AXES.map((x) => ({ key: x.key, label: x.label, score: null, scope: "", evidence: "", confidence: null, unverified: "" })),
     improvements: { top: [blankImprovement()], priority: [], ideas: [] },
     reproduction: Object.fromEntries(TOOLS.map((t) => [t, { structureSteps: [], replaceSteps: [] }])),
@@ -89,7 +89,7 @@ export function validateAnalysis(a, { requireComplete = true } = {}) {
   const errors = [];
   const err = (m) => errors.push(m);
   if (!SCHEMA_VERSIONS.includes(a?.schemaVersion)) err(`schemaVersion は ${SCHEMA_VERSIONS.join("/")}`);
-  const v21 = a?.schemaVersion === SCHEMA_CURRENT; // dis-2.1 は、型（layoutArchetype）と事例選び項目（caseSelection）が必須。dis-2.0 は無くてもよい（あれば検証する）
+  const v21 = a?.schemaVersion === SCHEMA_CURRENT; // dis-2.1 は、型（lpSectionType）と事例選び項目（caseSelection）が必須。dis-2.0 は無くてもよい（あれば検証する）
   if (requireComplete && a?.status !== "complete") err(`status が complete ではありません (${a?.status})`);
   for (const f of ["media", "disId", "pageUrl", "brand", "summary", "selectionReason", "analysisVersion", "sourceAnalysisRef"]) if (!str(a?.[f])) err(`${f} が空`);
   if (String(a?.selectionReason || "").includes("（分析時に記入）")) err("selectionReason の「良い点: （分析時に記入）」が未記入です（どこが良いかを書く）");
@@ -105,10 +105,10 @@ export function validateAnalysis(a, { requireComplete = true } = {}) {
   units.forEach((u, i) => {
     for (const f of ["id", "name", "role", "observation", "evidence", "reuseStructure"]) if (!str(u?.[f])) err(`units[${i}].${f} が空`);
     if (!CONFIDENCE.includes(u?.confidence)) err(`units[${i}].confidence は ${CONFIDENCE.join("/")}`);
-    // Sectionの型（layoutArchetype）。LP・Webのみ。dis-2.1 では必須。バナー等（要素単位）には付けない
+    // Sectionの型（lpSectionType）。LP・Webのみ。dis-2.1 では必須。バナー等（要素単位）には付けない
     if (hasArchetype(a?.media)) {
-      if ((v21 || "layoutArchetype" in (u || {})) && ![...ARCHETYPES, ARCHETYPE_UNCLASSIFIED].includes(u?.layoutArchetype)) err(`units[${i}].layoutArchetype は ${ARCHETYPES.length}種のいずれか、または「${ARCHETYPE_UNCLASSIFIED}」（不正: ${u?.layoutArchetype ?? "なし"}）`);
-    } else if ("layoutArchetype" in (u || {})) err(`units[${i}].layoutArchetype は LP・Web のみ（${a?.media}には付けない）`);
+      if ((v21 || "lpSectionType" in (u || {})) && ![...ARCHETYPES, ARCHETYPE_UNCLASSIFIED].includes(u?.lpSectionType)) err(`units[${i}].lpSectionType は ${ARCHETYPES.length}種のいずれか、または「${ARCHETYPE_UNCLASSIFIED}」（不正: ${u?.lpSectionType ?? "なし"}）`);
+    } else if ("lpSectionType" in (u || {})) err(`units[${i}].lpSectionType は LP・Web のみ（${a?.media}には付けない）`);
     // Sectionの種類と切り出し範囲（旧形式の分析には無い。キーがある場合は、正しい値が必要）
     if ("roleType" in (u || {}) && !roleTypesFor(a?.media).includes(u.roleType)) err(`units[${i}].roleType は ${roleTypesFor(a?.media).join("/")} のいずれか（未選択・不正: ${u.roleType || "空"}）`);
     for (const dev of ["pc", "sp"]) {
@@ -192,7 +192,7 @@ export function analysisToMarkdown(a) {
   else L.push(...c.matches.map((v) => `- 一致: ${v}`), ...c.differences.map((v) => `- 相違: ${v}`), ...c.additions.map((v) => `- 追加発見: ${v}`));
   L.push("", `## Section / Unit（${a.sectionCoverage.analyzedUnitCount}/${a.sectionCoverage.sourceUnitCount}）`);
   for (const u of a.units) {
-    L.push(`### ${u.id} ${u.name}`, `- 位置: ${u.sectionRef || "-"}`, ...(u.layoutArchetype ? [`- 型: ${u.layoutArchetype}`] : []), `- 役割: ${u.role}`, `- 観察: ${u.observation}`, `- 根拠: ${u.evidence}（確信度 ${u.confidence}）`, `- 再利用構造: ${u.reuseStructure}`, `- 差替必須: ${u.mustReplace.length ? u.mustReplace.join("、") : "なし"}`);
+    L.push(`### ${u.id} ${u.name}`, `- 位置: ${u.sectionRef || "-"}`, ...(u.lpSectionType ? [`- 型: ${u.lpSectionType}`] : []), `- 役割: ${u.role}`, `- 観察: ${u.observation}`, `- 根拠: ${u.evidence}（確信度 ${u.confidence}）`, `- 再利用構造: ${u.reuseStructure}`, `- 差替必須: ${u.mustReplace.length ? u.mustReplace.join("、") : "なし"}`);
     for (const k of u.unknowns) L.push(`- 未確認: ${k.item}（影響: ${k.impact} ／ 次の確認: ${k.nextCheck}）`);
     if (u.annotation) L.push(`- 注釈: ${u.annotation}`);
     L.push("");

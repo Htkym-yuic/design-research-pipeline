@@ -425,6 +425,6 @@
     "from": "dis-2.0",
     "fromFile": "2026-11-07/DIS-BN-20261107.v2.analysis.json",
     "migratedAt": "2026-12-10",
-    "note": "dis-2.1 の追加項目（layoutArchetype・caseSelection）だけを足した。本文・画像参照・IDは変更していない。型・事例選びの項目は、既存分析の本文から付けた（画像は再確認していない）。"
+    "note": "dis-2.1 の追加項目（lpSectionType・caseSelection）だけを足した。本文・画像参照・IDは変更していない。型・事例選びの項目は、既存分析の本文から付けた（画像は再確認していない）。"
   }
 }

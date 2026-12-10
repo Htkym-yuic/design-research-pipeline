@@ -9,7 +9,7 @@
 
 ## 2. 追加項目
 
-### 2.1 `units[].layoutArchetype`（LP・Webのみ）
+### 2.1 `units[].lpSectionType`（LP・Webのみ）
 Section の型。次の19種、または `未分類`。バナー等（要素単位）には付けない（付けると検証エラー）。
 
 | 区分 | 型 |
@@ -17,9 +17,9 @@ Section の型。次の19種、または `未分類`。バナー等（要素単�
 | CBS既存13種（`src/types/lp.ts` の `LpSectionType`） | `hero` `problem` `empathy` `solution` `features` `howItWorks` `proof` `testimonials` `offer` `faq` `guarantee` `finalCta` `footer` |
 | DIS実分析で既存13種に収まらなかった6種 | `notice`（注意喚起ヘッダー）`newsBand`（お知らせ帯）`socialBand`（SNS誘導帯）`terms`（応募条件・規約）`mediaEmbed`（動画等の埋め込み）`navigation`（Web限定ナビ） |
 
-- どれにも当てはまらないUnitは、無理に当てはめず `未分類` にして、理由を `layoutArchetypeNote` に書く（型一覧の見直し材料）。
-- 判断が分かれたUnitは、任意の `layoutArchetypeNote`（文字列）に理由を残す。
-- **注意（名称の重なり）**: `docs/SECTION_LAYOUT_ARCHETYPES_DRAFT.md`（2026-11-12の案）の `layoutArchetype`（`{ pc, sp }`、cards／split-alternate など「形」による24種）とは別の一覧。dis-2.1 の `layoutArchetype` は、ユーザーが確定した「19種」（役割寄りで、CBSの `LpSectionType` と揃う）を、Unitにつき1つの文字列で持つ。形の型（案）は、必要なら別名の項目で持つ。この点は要判断。
+- どれにも当てはまらないUnitは、無理に当てはめず `未分類` にして、理由を `lpSectionTypeNote` に書く（型一覧の見直し材料）。
+- 判断が分かれたUnitは、任意の `lpSectionTypeNote`（文字列）に理由を残す。
+- **名称について**: このフィールドは、CBS の `LpSectionType`（`src/types/lp.ts`）と揃えて `lpSectionType` と呼ぶ。`roleType`（既存。FV・悩み提起などの日本語17種。切り出し・検証・CBS下書きで使用中）とは別のフィールド。`docs/SECTION_LAYOUT_ARCHETYPES_DRAFT.md`（2026-11-12の案）の `layoutArchetype`（cards／split-alternate など「形」による型）とも別で、`layoutArchetype` は、将来その形の型のために空けてある（dis-2.1 では使わない）。
 
 ### 2.2 `caseSelection`（全媒体・分析全体に1つ）
 事例選びのための構造化項目。タグや文章ではなく、列挙値で持つ。
