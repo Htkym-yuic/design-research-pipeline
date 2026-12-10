@@ -74,7 +74,8 @@
     "dis:validate-item": "node scripts/dis/validate-item.mjs",
     "dis:supplement-overview": "node scripts/dis/supplement-overview.mjs",
     "dis:cbs-draft": "node scripts/dis/cbs-draft.mjs",
-    "dis:register-lp28": "node scripts/dis/register-lp28.mjs"
+    "dis:register-lp28": "node scripts/dis/register-lp28.mjs",
+    "dis:add-schema-21": "node scripts/dis/add-schema-21.mjs"
   },
   "dependencies": {
     "playwright": "^1.55.0",

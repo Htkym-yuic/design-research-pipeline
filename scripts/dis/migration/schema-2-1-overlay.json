@@ -1,0 +1,332 @@
+{
+ "_note": "dis-2.0の完了分析に、dis-2.1の追加項目（units[].layoutArchetype・caseSelection）を後付けするための入力。画像は再確認せず、既存分析の本文（観察・根拠）から付けた。型は19種（src/types/lp.ts の LpSectionType 13種＋新規6種）、どれにも当てはまらないUnitは「未分類」。note は、判断が分かれたUnitの理由。バナー（要素単位）には型を付けず、caseSelectionのみ。",
+ "generatedAt": "2026-12-10",
+ "items": {
+  "DIS-BN-20261107": {
+   "file": "2026-11-07/DIS-BN-20261107.v2.analysis.json",
+   "caseSelection": {
+    "conversionGoal": "other",
+    "goalNote": "ゲーム体験版の配信告知（体験版への誘導）",
+    "mindStage": "unaware",
+    "priceBand": "unknown",
+    "priceNote": "価格の表示なし",
+    "considerationWeight": "unknown",
+    "evidence": "唯一のCTAは「体験版配信中」のバッジ。価格・購入導線は画像に無い。心理段階は、新作告知の性格からの推定",
+    "confidence": "low"
+   }
+  },
+  "DIS-BN-20261108": {
+   "file": "2026-11-08/DIS-BN-20261108.v2.analysis.json",
+   "caseSelection": {
+    "conversionGoal": "other",
+    "goalNote": "「無料で始める」（無料開始への誘導）",
+    "mindStage": "solutionAware",
+    "priceBand": "free",
+    "priceNote": "無料で開始できる旨のみ。継続時の料金は画像に無い",
+    "considerationWeight": "light",
+    "evidence": "CTAは青い「無料で始める」ボタンのみ。AI機能の便益（要約・効率化）を訴求しており、手段を調べている層を想定していると判断（推定）",
+    "confidence": "medium"
+   }
+  },
+  "DIS-LP-20261107": {
+   "file": "2026-11-07/DIS-LP-20261107.v2.analysis.json",
+   "caseSelection": {
+    "conversionGoal": "event",
+    "goalNote": "入場無料の東京の観光・体験・グルメイベントへの来場",
+    "mindStage": "unaware",
+    "priceBand": "free",
+    "priceNote": "入場無料（体験・飲食の個別料金は画像から不明）",
+    "considerationWeight": "light",
+    "evidence": "FVで日時・会場・入場無料を伝える告知LP。申込・購入のCTAは存在しない（無料・当日参加）。心理段階は、告知中心の構成からの推定",
+    "confidence": "medium"
+   },
+   "archetypes": {
+    "U1": [
+     "hero"
+    ],
+    "U2": [
+     "newsBand"
+    ],
+    "U3": [
+     "socialBand"
+    ],
+    "U4": [
+     "features",
+     "イベント概要の紹介"
+    ],
+    "U5": [
+     "features",
+     "コンテンツ一覧のタイル"
+    ],
+    "U6": [
+     "features"
+    ],
+    "U7": [
+     "features"
+    ],
+    "U8": [
+     "features"
+    ],
+    "U9": [
+     "features"
+    ],
+    "U10": [
+     "features"
+    ],
+    "U11": [
+     "features"
+    ],
+    "U12": [
+     "features"
+    ],
+    "U13": [
+     "features",
+     "カルーセルだが、中身は商品（メニュー）の紹介"
+    ],
+    "U14": [
+     "features"
+    ],
+    "U15": [
+     "features"
+    ],
+    "U16": [
+     "mediaEmbed",
+     "再生ボタン付きの動画サムネイルが中心"
+    ],
+    "U17": [
+     "features"
+    ],
+    "U18": [
+     "howItWorks"
+    ],
+    "U19": [
+     "features"
+    ],
+    "U20": [
+     "features"
+    ],
+    "U21": [
+     "features"
+    ],
+    "U22": [
+     "features"
+    ],
+    "U23": [
+     "proof"
+    ],
+    "U24": [
+     "socialBand"
+    ],
+    "U25": [
+     "未分類",
+     "アクセス（地図・フロアマップ・交通）。19種に該当する型がない"
+    ],
+    "U26": [
+     "footer"
+    ]
+   }
+  },
+  "DIS-WB-20261107": {
+   "file": "2026-11-07/DIS-WB-20261107.v2.analysis.json",
+   "caseSelection": {
+    "conversionGoal": "inquiry",
+    "goalNote": "デザインシステムの支援・研修への問い合わせ",
+    "mindStage": "solutionAware",
+    "priceBand": "unknown",
+    "priceNote": "料金の記載なし",
+    "considerationWeight": "heavy",
+    "evidence": "最終CTAは問い合わせフォーム（Let's work together）。料金の記載はない。検討の重さは、B2Bの支援・研修サービスという性格からの推定",
+    "confidence": "medium"
+   },
+   "archetypes": {
+    "U1": [
+     "navigation"
+    ],
+    "U2": [
+     "hero",
+     "ブランド名のワードマークが主役"
+    ],
+    "U3": [
+     "solution"
+    ],
+    "U4": [
+     "proof",
+     "取引先ロゴ帯"
+    ],
+    "U5": [
+     "未分類",
+     "作例ビジュアル（装飾的な画像2枚）。19種に該当する型がない"
+    ],
+    "U6": [
+     "未分類",
+     "姿勢を示す宣言見出し＋本文。19種に該当する型がない"
+    ],
+    "U7": [
+     "features"
+    ],
+    "U8": [
+     "testimonials"
+    ],
+    "U9": [
+     "未分類",
+     "チーム紹介の導入（小規模であることの宣言）。19種に該当する型がない"
+    ],
+    "U10": [
+     "未分類",
+     "チーム紹介。19種に該当する型がない"
+    ],
+    "U11": [
+     "proof",
+     "実績数値"
+    ],
+    "U12": [
+     "未分類",
+     "記事（Latest posts）の一覧。newsBandはお知らせ帯のため当てはめない"
+    ],
+    "U13": [
+     "finalCta"
+    ],
+    "U14": [
+     "footer"
+    ]
+   }
+  },
+  "DIS-LP-20261108": {
+   "file": "2026-11-08/DIS-LP-20261108.v2.analysis.json",
+   "caseSelection": {
+    "conversionGoal": "purchase",
+    "goalNote": "対象商品を買って応募する購入キャンペーン",
+    "mindStage": "mostAware",
+    "priceBand": "unknown",
+    "priceNote": "商品価格の記載なし",
+    "considerationWeight": "light",
+    "evidence": "FVで賞品・期間・「対象商品を買って応募！」を伝え、応募方法を4ステップで案内。商品価格は画像に無い",
+    "confidence": "medium"
+   },
+   "archetypes": {
+    "U1": [
+     "notice",
+     "不審メール・SMSへの注意喚起を含むヘッダー"
+    ],
+    "U2": [
+     "hero"
+    ],
+    "U3": [
+     "features",
+     "キャンペーン概要（名前の由来）"
+    ],
+    "U4": [
+     "offer",
+     "賞品"
+    ],
+    "U5": [
+     "howItWorks",
+     "応募手順（4ステップ）"
+    ],
+    "U6": [
+     "terms"
+    ],
+    "U7": [
+     "mediaEmbed"
+    ],
+    "U8": [
+     "finalCta",
+     "ブランドサイトへの出口"
+    ],
+    "U9": [
+     "footer"
+    ]
+   }
+  },
+  "DIS-WB-20261108": {
+   "file": "2026-11-08/DIS-WB-20261108.v2.analysis.json",
+   "caseSelection": {
+    "conversionGoal": "purchase",
+    "goalNote": "オンラインストアでの商品購入",
+    "mindStage": "productAware",
+    "priceBand": "mid",
+    "priceNote": "商品の価格表記は約¥3,575〜¥5,830（画像内の表記）",
+    "considerationWeight": "light",
+    "evidence": "商品写真の下に商品名・素材・価格を表記したストア。購入（カート）はヘッダーにある。心理段階は、商品を見比べる編集的な構成からの推定",
+    "confidence": "medium"
+   },
+   "archetypes": {
+    "U1": [
+     "navigation",
+     "お知らせバー（国際配送）とヘッダーを含む"
+    ],
+    "U2": [
+     "hero"
+    ],
+    "U3": [
+     "navigation",
+     "カテゴリ導線"
+    ],
+    "U4": [
+     "未分類",
+     "流れる巨大な標語（マーキー）。19種に該当する型がない"
+    ],
+    "U5": [
+     "features"
+    ],
+    "U6": [
+     "mediaEmbed",
+     "バナーのスライダー"
+    ],
+    "U7": [
+     "features"
+    ],
+    "U8": [
+     "未分類",
+     "GIFT（ギフト包装）の案内帯。19種に該当する型がない"
+    ],
+    "U9": [
+     "features"
+    ],
+    "U10": [
+     "navigation",
+     "カテゴリのカルーセル"
+    ],
+    "U11": [
+     "footer"
+    ]
+   }
+  },
+  "DIS-LP-0001": {
+   "file": "2026-11-10/DIS-LP-0001.analysis.json",
+   "caseSelection": {
+    "conversionGoal": "awareness",
+    "goalNote": "商品（炭酸飲料）の紹介。購入導線は画像の範囲に無い",
+    "mindStage": "productAware",
+    "priceBand": "unknown",
+    "priceNote": "サイズ別の価格・購入先の記載なし",
+    "considerationWeight": "light",
+    "evidence": "情報提供型の商品紹介ページで、共有と外部リンクのみ（購入などの行動を促す要素が見当たらない）。心理段階は、商品に興味を持った閲覧者を想定した構成からの推定",
+    "confidence": "low"
+   },
+   "archetypes": {
+    "U1": [
+     "hero",
+     "最初に商品ブランドを伝える導入（PRODUCT）"
+    ],
+    "U2": [
+     "features"
+    ],
+    "U3": [
+     "features"
+    ],
+    "U4": [
+     "features"
+    ],
+    "U5": [
+     "proof",
+     "歴史の年表で信頼感を示す"
+    ],
+    "U6": [
+     "footer",
+     "SHARE（SNS共有）と外部リンクを最下部にまとめた締め"
+    ]
+   }
+  }
+ }
+}

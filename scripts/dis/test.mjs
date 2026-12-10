@@ -7,7 +7,7 @@ import { spawnSync } from "node:child_process";
 import { normalizeUrl, brandKey, KnownIndex } from "./lib/dedupe.mjs";
 import { selectOne, interleaveBySource, tieHash } from "./lib/select.mjs";
 import { writesAllowed } from "./lib/write-guard.mjs";
-import { emptyAnalysis, validateAnalysis, AXES, AXIS_KEYS, analysisToMarkdown } from "./lib/analysis-schema.mjs";
+import { emptyAnalysis, validateAnalysis, AXES, AXIS_KEYS, analysisToMarkdown, ARCHETYPES, ARCHETYPE_UNCLASSIFIED } from "./lib/analysis-schema.mjs";
 import { emptyAnnotations, validateAnnotations } from "./lib/annotations.mjs";
 import { buildTextIndex, searchIndexes, tokenize } from "./lib/text-index.mjs";
 import { idempotencyKey } from "./lib/ledger.mjs";
@@ -61,7 +61,8 @@ const imp = (n) => ({ issue: `課題${n}`, evidence: `根拠${n}`, change: `変�
 function completeAnalysis() {
   const a = emptyAnalysis({ media: "lp", disId: "DIS-LP-20261107", pageUrl: "https://a.example/", brand: "A" });
   Object.assign(a, { status: "complete", summary: "s", selectionReason: "r", sourceImageRefs: ["pc_01.jpg"] });
-  a.units = [{ id: "U1", name: "FV", sectionRef: "pc_01", role: "訴求の提示", observation: "o", evidence: "e", confidence: "medium", reuseStructure: "見出し＋ボタン", mustReplace: ["写真"], unknowns: [{ item: "動き", impact: "低", nextCheck: "実機確認" }], annotation: "n" }];
+  a.caseSelection = { conversionGoal: "purchase", goalNote: "", mindStage: "productAware", priceBand: "mid", priceNote: "", considerationWeight: "light", evidence: "価格表記あり", confidence: "medium" };
+  a.units = [{ id: "U1", name: "FV", sectionRef: "pc_01", layoutArchetype: "hero", role: "訴求の提示", observation: "o", evidence: "e", confidence: "medium", reuseStructure: "見出し＋ボタン", mustReplace: ["写真"], unknowns: [{ item: "動き", impact: "低", nextCheck: "実機確認" }], annotation: "n" }];
   a.sectionCoverage = { sourceUnitCount: 1, analyzedUnitCount: 1 };
   a.axes = AXES.map((x) => ({ key: x.key, label: x.label, score: 4, scope: "全体", evidence: "e", confidence: "medium", unverified: "なし" }));
   a.improvements = { top: [imp(1)], priority: [imp(2)], ideas: [imp(3)] };
@@ -108,6 +109,52 @@ test("validateAnalysis: 転用禁止・順位づけのフィールドを拒否�
   const r = validateAnalysis({ schemaVersion: "dis-1.0" });
   assert.equal(r.ok, false); assert.match(r.errors[0], /旧形式/);
 });
+test("dis-2.1: layoutArchetype（19種または未分類）と caseSelection が必須。dis-2.0は無くてもよい", () => {
+  assert.equal(ARCHETYPES.length, 19);
+  const a = completeAnalysis(); a.units[0].layoutArchetype = ARCHETYPE_UNCLASSIFIED;
+  assert.deepEqual(validateAnalysis(a).errors, []);
+  a.units[0].layoutArchetype = "cards"; // 案の型（形による分類）は19種に無い
+  assert.ok(validateAnalysis(a).errors.some((e) => e.includes("layoutArchetype")));
+  delete a.units[0].layoutArchetype;
+  assert.ok(validateAnalysis(a).errors.some((e) => e.includes("layoutArchetype")));
+  const b = completeAnalysis(); delete b.caseSelection;
+  assert.ok(validateAnalysis(b).errors.some((e) => e.includes("caseSelection")));
+  // dis-2.0（旧版）は、追加項目が無くても合格
+  const c = completeAnalysis(); c.schemaVersion = "dis-2.0"; delete c.caseSelection; delete c.units[0].layoutArchetype;
+  assert.deepEqual(validateAnalysis(c).errors, []);
+  // dis-2.0でも、あれば不正な値は拒否
+  c.units[0].layoutArchetype = "x";
+  assert.ok(validateAnalysis(c).errors.some((e) => e.includes("layoutArchetype")));
+});
+test("dis-2.1: caseSelection は列挙値・根拠・確信度を検証し、other は内容が必須", () => {
+  const a = completeAnalysis(); a.caseSelection.priceBand = "cheap"; a.caseSelection.evidence = ""; a.caseSelection.confidence = null;
+  assert.equal(validateAnalysis(a).errors.length, 3);
+  const b = completeAnalysis(); b.caseSelection.conversionGoal = "other";
+  assert.ok(validateAnalysis(b).errors.some((e) => e.includes("goalNote")));
+  b.caseSelection.goalNote = "体験版への誘導";
+  assert.deepEqual(validateAnalysis(b).errors, []);
+});
+test("dis-2.1: バナー（要素単位）には layoutArchetype を付けない。emptyAnalysis は dis-2.1", () => {
+  const e = emptyAnalysis({ media: "banner", disId: "x", pageUrl: "u", brand: "b" });
+  assert.equal(e.schemaVersion, "dis-2.1"); assert.equal("layoutArchetype" in e.units[0], false);
+  assert.equal("layoutArchetype" in emptyAnalysis({ media: "web", disId: "x", pageUrl: "u", brand: "b" }).units[0], true);
+  const a = completeAnalysis(); a.media = "banner"; a.units[0].roleType = "CTA";
+  assert.ok(validateAnalysis(a).errors.some((e) => e.includes("LP・Web のみ")));
+  delete a.units[0].layoutArchetype;
+  assert.deepEqual(validateAnalysis(a).errors, []);
+});
+test("add-schema-21: 実在の7件を、本文を変えずに dis-2.1 へ後付けできる（出力はファイルに書かず検証のみ）", async () => {
+  const root = path.resolve(here, "../..");
+  const overlay = JSON.parse(await fs.readFile(path.join(root, "scripts/dis/migration/schema-2-1-overlay.json"), "utf8"));
+  const { migrate, diffPaths } = await import("./add-schema-21.mjs");
+  assert.equal(Object.keys(overlay.items).length, 7);
+  for (const item of Object.values(overlay.items)) {
+    const src = JSON.parse(await fs.readFile(path.join(root, "candidates/dis", item.file), "utf8"));
+    const out = migrate(src, item, { date: "2026-12-10" });
+    assert.deepEqual(validateAnalysis(out).errors, []);
+    for (const d of diffPaths(src, out)) assert.ok(d.kind === "added" || ["/schemaVersion", "/analysisVersion"].includes(d.path), `${src.disId}: ${d.kind} ${d.path}`);
+  }
+});
 test("validateAnnotations: 座標は0〜1、全Unitに注釈、Unit/ID整合を検証", () => {
   const a = completeAnalysis();
   assert.deepEqual(validateAnnotations(completeAnnotations(a), a).errors, []);
@@ -129,7 +176,7 @@ test("text-index: 日本語・英語を含む索引を作り、自然言語の�
 });
 test("analysisToMarkdown(v2): 主要項目を含み、9軸の表は6列", () => {
   const md = analysisToMarkdown(completeAnalysis());
-  for (const w of ["分析版: 2.0", "元分析参照", "外部同期", "再利用構造と差替必須要素", "既存分析との比較", "Section / Unit（1/1）", "| 軸 | 評価 | 確信度 | 対象範囲 | 根拠 | 未確認 |", "課題: 課題1 ／ 根拠: 根拠1", "固有素材の差替"]) assert.ok(md.includes(w), w);
+  for (const w of ["分析版: 2.1", "事例選びの項目", "型: hero", "元分析参照", "外部同期", "再利用構造と差替必須要素", "既存分析との比較", "Section / Unit（1/1）", "| 軸 | 評価 | 確信度 | 対象範囲 | 根拠 | 未確認 |", "課題: 課題1 ／ 根拠: 根拠1", "固有素材の差替"]) assert.ok(md.includes(w), w);
 });
 
 test("idempotencyKey: 日付によらず同一URLは同一キー", () => {
@@ -1368,7 +1415,7 @@ test("バナー要素の種類: バナーは要素の一覧、LP・Webは Sectio
   assert.ok(!SECTION_TYPES.includes("キービジュアル") && !BANNER_ELEMENT_TYPES.includes("FV"));
   assert.ok(ROLE_TYPES.includes("FV") && ROLE_TYPES.includes("ロゴ")); // 索引では、両方を「決まった種類」として扱う
   assert.equal(roleTypesFor("banner"), BANNER_ELEMENT_TYPES);
-  const ba = completeAnalysis(); ba.media = "banner"; ba.units[0].roleType = "キービジュアル";
+  const ba = completeAnalysis(); ba.media = "banner"; ba.units[0].roleType = "キービジュアル"; delete ba.units[0].layoutArchetype; // バナーは要素単位のため型を付けない
   assert.equal(validateAnalysis(ba).ok, true);
   ba.units[0].roleType = "FV"; // バナーに、セクションの種類は使えない
   assert.ok(validateAnalysis(ba).errors.some((e) => /roleType/.test(e)));
