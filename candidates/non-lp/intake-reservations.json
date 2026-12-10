@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:34:39.064Z",
+  "updatedAt": "2026-12-10T06:01:14.629Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -1293,6 +1293,18 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-11-25T00:10:40.690Z"
+    },
+    {
+      "id": "CV-0062",
+      "title": "Pink White and Orange Playful Birthday Instagram Post",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAHOZy6vFBM/1/0/320w-nTlccNzOVJw.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHOZy6vFBM-pink-white-and-orange-playful-birthday-instagram-post/",
+      "imageUrl": "https://template.canva.com/EAHOZy6vFBM/1/0/320w-nTlccNzOVJw.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-10T06:01:14.629Z"
     },
     {
       "id": "GR-0001",
@@ -9616,6 +9628,30 @@
       "reservedAt": "2026-12-09T01:34:39.064Z"
     },
     {
+      "id": "PAT-0118",
+      "title": "Pink White and Orange Playful Birthday Instagram Postに見る反復可能なテンプレート構造",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Canva）",
+      "captureUrl": "https://template.canva.com/EAHOZy6vFBM/1/0/320w-nTlccNzOVJw.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHOZy6vFBM-pink-white-and-orange-playful-birthday-instagram-post/",
+      "imageUrl": null,
+      "materialId": "PAT-0118",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-10T06:01:14.629Z"
+    },
+    {
+      "id": "PAT-0119",
+      "title": "香りを自ユ―――に楽しむフレグランスブランド『UUUU』 | 株式会社アラクスに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://www.arax.co.jp/uuuu/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/uuuu/",
+      "imageUrl": null,
+      "materialId": "PAT-0119",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-10T06:01:14.629Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16479,6 +16515,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-09T01:34:39.064Z"
+    },
+    {
+      "id": "WB-0107",
+      "title": "香りを自ユ―――に楽しむフレグランスブランド『UUUU』 | 株式会社アラクス",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.arax.co.jp/uuuu/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/uuuu/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/uuuu_u6vtc_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-10T06:01:14.629Z"
+    },
+    {
+      "id": "WB-0108",
+      "title": "株式会社グリーンアンドホーム",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://greenandhome.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/greenandhome/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/greenandhome_9yhzv_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-10T06:01:14.629Z"
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-09T01:34:39.064Z",
-  "candidateCount": 3,
+  "collectedAt": "2026-12-10T06:01:14.629Z",
+  "candidateCount": 5,
   "candidates": [
     {
-      "id": "WB-0105",
+      "id": "WB-0107",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "三幸学園 採用サイト",
-      "captureUrl": "https://www.sanko-group.info/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/sankogrouprecruit_x9dhv_t-400x350.jpg",
+      "title": "香りを自ユ―――に楽しむフレグランスブランド『UUUU』 | 株式会社アラクス",
+      "captureUrl": "https://www.arax.co.jp/uuuu/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/uuuu_u6vtc_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/sankogroup-recruit/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/uuuu/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "三幸学園 採用サイト",
+        "alt": "香りを自ユ―――に楽しむフレグランスブランド『UUUU』 | 株式会社アラクス",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0106",
+      "id": "WB-0108",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "株式会社JAFCO",
-      "captureUrl": "https://www.jafco.co.jp/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/jafco_dlliu_t-400x350.jpg",
+      "title": "株式会社グリーンアンドホーム",
+      "captureUrl": "https://greenandhome.jp/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/greenandhome_9yhzv_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/jafco/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/greenandhome/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,27 +49,86 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "株式会社JAFCO",
+        "alt": "株式会社グリーンアンドホーム",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0117",
+      "id": "CV-0062",
+      "status": "candidate",
+      "mediaType": "Canva",
+      "sourceKey": "canva",
+      "title": "Pink White and Orange Playful Birthday Instagram Post",
+      "captureUrl": "https://template.canva.com/EAHOZy6vFBM/1/0/320w-nTlccNzOVJw.jpg",
+      "imageUrl": "https://template.canva.com/EAHOZy6vFBM/1/0/320w-nTlccNzOVJw.jpg",
+      "landingUrl": null,
+      "sourceName": "Canva",
+      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHOZy6vFBM-pink-white-and-orange-playful-birthday-instagram-post/",
+      "library": "Canva_Research_Library",
+      "notionEnv": "NOTION_CANVA_DATA_SOURCE_ID",
+      "saveImage": true,
+      "materialId": null,
+      "authorProfileUrl": null,
+      "searchTerm": null,
+      "metadata": {
+        "width": 299,
+        "height": 374,
+        "alt": "Pink White and Orange Playful Birthday Instagram Post",
+        "subtype": null,
+        "subtypeLabel": null
+      }
+    },
+    {
+      "id": "PAT-0118",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "三幸学園 採用サイトに見るPC・SPの情報優先順位",
-      "captureUrl": "https://www.sanko-group.info/",
+      "title": "Pink White and Orange Playful Birthday Instagram Postに見る反復可能なテンプレート構造",
+      "captureUrl": "https://template.canva.com/EAHOZy6vFBM/1/0/320w-nTlccNzOVJw.jpg",
+      "imageUrl": null,
+      "landingUrl": null,
+      "sourceName": "日次収集から抽出（Canva）",
+      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHOZy6vFBM-pink-white-and-orange-playful-birthday-instagram-post/",
+      "library": "Pattern_Research_Library",
+      "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
+      "saveImage": false,
+      "materialId": "PAT-0118",
+      "authorProfileUrl": null,
+      "searchTerm": null,
+      "metadata": {
+        "collectionMode": "derived_pattern",
+        "patternType": "反復",
+        "targetMedia": [
+          "Canva",
+          "Graphic",
+          "SNS"
+        ],
+        "rule": "画像枠・見出し・補足情報の位置を固定し、素材を差し替えても情報階層が崩れない構造を作る。",
+        "cautions": "テンプレートの複製ではなく、グリッド・余白・主従関係のみを参考にする。",
+        "evidenceIds": [
+          "CV-0062"
+        ]
+      }
+    },
+    {
+      "id": "PAT-0119",
+      "status": "candidate",
+      "mediaType": "Pattern",
+      "sourceKey": "patterns",
+      "title": "香りを自ユ―――に楽しむフレグランスブランド『UUUU』 | 株式会社アラクスに見るPC・SPの情報優先順位",
+      "captureUrl": "https://www.arax.co.jp/uuuu/",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/sankogroup-recruit/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/uuuu/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0117",
+      "materialId": "PAT-0119",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -82,7 +141,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0105"
+          "WB-0107"
         ]
       }
     }
@@ -91,11 +150,8 @@
     {
       "key": "banner",
       "sourceName": "バナー広場",
-      "status": "collected",
-      "found": 48,
-      "accepted": 0,
-      "reason": null,
-      "diagnostic": null
+      "status": "failed",
+      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://banner-hiroba.com/\", waiting until \"domcontentloaded\"\n"
     },
     {
       "key": "web",
@@ -194,8 +250,8 @@
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 31,
-      "accepted": 0,
+      "found": 41,
+      "accepted": 1,
       "reason": null,
       "diagnostic": null
     },
@@ -207,9 +263,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=EC+%E7%89%A9%E8%B2%A9",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E4%BD%8F%E5%AE%85",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: dlue-8Ou_Tco4gAbHvyG66bATQhcI1wWqP8uLSVGR5szG",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: Q8VZm0zLNfXt87ji4F1VivOf2-P7kmADLgZVfzf3ZHyUJ",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -222,9 +278,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=EC+%E7%89%A9%E8%B2%A9",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E4%BD%8F%E5%AE%85",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: 4XL1ZH8fw9463rJb9uslqW9xcmGITrPfhHbzGZ3X1w8qr",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: iZiNW7vLmWFX-cB2Zdu-yDBiZ8uCLZ1XuU0R8dOGSaf1V",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -233,8 +289,8 @@
       "key": "patterns",
       "sourceName": "日次収集から抽出",
       "status": "collected",
-      "found": 1,
-      "accepted": 1,
+      "found": 2,
+      "accepted": 2,
       "reason": null,
       "diagnostic": null
     }
