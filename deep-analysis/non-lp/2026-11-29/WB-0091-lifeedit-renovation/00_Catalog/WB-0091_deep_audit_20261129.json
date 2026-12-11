@@ -1,0 +1,34 @@
+{
+  "schema_version": "drs-deep-1.0",
+  "id": "WB-0091",
+  "mode": "analysis",
+  "selected_for_deep_analysis": true,
+  "selection_reason": "2026-11-18収集分の候補のうち最後に残った最古の候補。暮らしの場面起点の物件紹介とアーチ型コンセプトパネルによる独自の世界観演出が、不動産・空間デザイン系サイトの構成として再利用価値が高いため選定した。",
+  "checks": {
+    "first_line": "Yes",
+    "chapters": "Yes",
+    "unit_headings": "Yes",
+    "unit_fields": "Yes",
+    "image_slots": "Yes",
+    "image_evidence": "Yes",
+    "candidate_parity": "Yes",
+    "rights": "Yes",
+    "unknowns": "Yes",
+    "sources": "Yes",
+    "run_record": "Yes",
+    "analysis_complete": "Yes"
+  },
+  "notion": {
+    "status": "pending",
+    "page_url": null
+  },
+  "dropbox": {
+    "status": "not_promoted_user_confirmation_required",
+    "path": "/design/Design_Research_Library/Web_Research_Library/99_Needs_Review/2026-11-19/daily-intake/WB-0091"
+  },
+  "implementation_blueprint": {
+    "status": "reviewed_pending_dropbox_sync",
+    "note": "29章分析で確定したSection構成に基づきsections y/heightを更新した確定版PNG/JPG/JSONを04_Implementation_Blueprintに作成。Feature写真領域は画像欠落のため推定区切り。"
+  },
+  "cbs": "not_synced_user_approval_required"
+}
