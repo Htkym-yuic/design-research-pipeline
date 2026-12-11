@@ -1,0 +1,133 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0266",
+  "media_type": "GR",
+  "title": "黄色ベースの華やかな秋食向けバナー",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/banner-template-16299",
+    "capture_url": "https://www.design-ac.net/free-template/banner-template-16299",
+    "official_url": "https://www.design-ac.net/free-template/banner-template-16299"
+  },
+  "analysis": {
+    "summary": "黄金色の水彩テクスチャと紅葉イラストで秋の季節感を演出しつつ、「秋味」の核心見出しと明示的な「click」誘導でバナー広告としての機能を明確にした構成。対象商品の具体名は示されていない。",
+    "score": {
+      "visual": 17,
+      "clarity": 14,
+      "originality": 10,
+      "reusability": 17,
+      "learning": 12,
+      "evidence": 7,
+      "total": 77
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "秋の味覚特集への興味を喚起しクリックによる遷移を促す",
+        "reuse": "吹き出しバッジ＋核心見出し＋点線区切り＋英字サブ見出し＋クリック誘導の配置",
+        "evidence": "GR-0266_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "訴求カテゴリ（秋の味覚）を一語で確定する",
+        "reuse": "2文字程度の造語見出し＋季節モチーフのアクセントという組み合わせ",
+        "evidence": "GR-0266_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "緊急性・欲求を喚起し購入形態とフェア名を補足する",
+        "reuse": "吹き出し型の緊急性バッジ＋点線区切りによる情報グルーピング",
+        "evidence": "GR-0266_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "秋の季節感を視覚的に演出する",
+        "reuse": "中央を避けた周囲配置の季節モチーフ装飾",
+        "evidence": "GR-0266_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "秋らしい華やかな第一印象を作る",
+        "reuse": "水彩テクスチャ背景＋細い一重枠の組み合わせ",
+        "evidence": "GR-0266_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "クリック行動を明示的に誘導する",
+        "reuse": "筆記体の「click」を右下に大きく配置する行動喚起パターン",
+        "evidence": "GR-0266_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "紅葉イラストと水彩背景で秋の季節感を華やかに演出",
+    "「秋味」の2文字で抽象的ながら強い訴求力を持つ見出し",
+    "「click」で明確なクリック誘導を行っている"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "対象商品の具体名・情報が一切ない",
+      "evidence": "画像内に商品名・カテゴリの記載なし",
+      "fix": "対象商品のジャンルを一言追加する",
+      "effect": "クリック前の期待値形成・CTR向上",
+      "metric": "クリック率"
+    },
+    {
+      "priority": "P1",
+      "issue": "品質訴求の根拠が示されていない",
+      "evidence": "「絶品」という形容のみで裏付けがない",
+      "fix": "「レビュー平均4.5」等の具体的根拠を追加する",
+      "effect": "購入への信頼感向上",
+      "metric": "購入転換率"
+    },
+    {
+      "priority": "P2",
+      "issue": "遷移先の内容が予測しづらい",
+      "evidence": "「click」のみで遷移先の説明がない",
+      "fix": "「特集ページへ」等の補足を添える",
+      "effect": "遷移後の離脱率低下",
+      "metric": "遷移後の滞在時間"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "吹き出し型の緊急性バッジ＋点線区切りによる情報グルーピング",
+      "keep": "吹き出しバッジ＋点線区切りの配置",
+      "replace": "具体的なコピー文言"
+    },
+    {
+      "id": "C02",
+      "name": "中央を避けた周囲配置の季節モチーフ装飾",
+      "keep": "周囲配置の装飾原則",
+      "replace": "具体的なモチーフの種類・配色"
+    },
+    {
+      "id": "C03",
+      "name": "筆記体の「click」を右下に大きく配置する行動喚起パターン",
+      "keep": "右下配置＋独立した書体の強調",
+      "replace": "具体的な誘導文言"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "紅葉イラストの具体的な形状・配色比率、水彩テクスチャの模様・色調",
+    "reusable": "吹き出し型の緊急性バッジ＋点線区切りの構成、周囲配置の季節モチーフ装飾、右下配置のクリック誘導パターン"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/banner-template-16299",
+      "GR-0266_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}

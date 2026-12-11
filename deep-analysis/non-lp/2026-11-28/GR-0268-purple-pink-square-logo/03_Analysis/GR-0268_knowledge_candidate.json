@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0268",
+  "media_type": "GR",
+  "title": "紫とピンクの正方形のロゴ",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/logo-template-3013",
+    "capture_url": "https://www.design-ac.net/free-template/logo-template-3013",
+    "official_url": "https://www.design-ac.net/free-template/logo-template-3013"
+  },
+  "analysis": {
+    "summary": "45度回転した正方形（ダイヤモンド型）の外形内に、マゼンタと紫の帯状図形を組み合わせた抽象ロゴマークのテンプレート。「LOREM IPSUM」「YOUR SLOGAN」はダミーテキストのまま。GR-0263と同系統の抽象ロゴだが、角張った外形と流動的な内部図形の対比が特徴。",
+    "score": {
+      "visual": 15,
+      "clarity": 13,
+      "originality": 8,
+      "reusability": 16,
+      "learning": 9,
+      "evidence": 7,
+      "total": 68
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "抽象ロゴマーク＋社名＋タグラインという汎用的な企業ロゴの基本構成を提示する",
+        "reuse": "ダイヤモンド型外形の帯状図形マーク＋社名＋タグラインの垂直配置",
+        "evidence": "GR-0268_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "企業・ブランドの視覚的アイコンとして機能する",
+        "reuse": "ダイヤモンド型外形＋内部の帯状図形という2層構造",
+        "evidence": "GR-0268_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "発行主体（社名）とタグラインを示す",
+        "reuse": "マーク配色を踏襲した社名（太字）＋タグライン（細字）の二段テキスト構成",
+        "evidence": "GR-0268_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "該当なし（写真・イラスト要素は使用されていない）",
+        "reuse": "幾何学図形のみでロゴを完結させる構成原則",
+        "evidence": "GR-0268_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "マークと文字要素を引き立てる土台となる",
+        "reuse": "マークの配色と同系統・明度差のある淡い単色背景",
+        "evidence": "GR-0268_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "ロゴデザインのプレゼンテーション形式を示す",
+        "reuse": "正方形フォーマットでのロゴ単体プレゼンテーション形式",
+        "evidence": "GR-0268_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "ダイヤモンド型外形と帯状図形の対比でポップかつモダンな印象を作る",
+    "正方形フォーマットで汎用性が高い",
+    "マーク配色と文字色を揃えた一体感"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "タグラインがダミーテキストのまま",
+      "evidence": "「YOUR SLOGAN」の表示",
+      "fix": "実際のタグライン文言を明記する",
+      "effect": "ブランドメッセージの明確化",
+      "metric": "ブランド認知調査"
+    },
+    {
+      "priority": "P1",
+      "issue": "業種を示唆する要素が一切ない",
+      "evidence": "幾何学図形のみで具象的モチーフがない",
+      "fix": "業種特有の形状的ヒントを微調整する",
+      "effect": "第一印象での業種理解促進",
+      "metric": "ロゴ単体での業種推測率"
+    },
+    {
+      "priority": "P2",
+      "issue": "単色背景でロゴの実使用イメージが限定的",
+      "evidence": "背景が単色のみ",
+      "fix": "白背景・ダーク背景等の複数バリエーションを並記する",
+      "effect": "実使用場面での適合性確認が容易になる",
+      "metric": "ロゴ発注時の修正依頼件数"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "ダイヤモンド型外形＋内部の帯状図形という2層構造",
+      "keep": "ダイヤモンド型外形＋内部図形の2層構造",
+      "replace": "具体的な図形の形状・配色"
+    },
+    {
+      "id": "C02",
+      "name": "マーク配色を踏襲した社名（太字）＋タグライン（細字）の二段テキスト構成",
+      "keep": "二段テキストのウェイト・色差階層",
+      "replace": "具体的な社名・タグライン文言"
+    },
+    {
+      "id": "C03",
+      "name": "マークの配色と同系統・明度差のある淡い単色背景",
+      "keep": "同系統配色＋明度差の原則",
+      "replace": "具体的な背景色のトーン"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "図形の正確な輪郭・比率・配色、「LOREM IPSUM」「YOUR SLOGAN」のダミーテキスト",
+    "reusable": "ダイヤモンド型外形＋内部帯状図形の2層構造、マーク配色を踏襲した二段テキスト構成、同系統配色＋明度差の背景原則"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/logo-template-3013",
+      "GR-0268_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
