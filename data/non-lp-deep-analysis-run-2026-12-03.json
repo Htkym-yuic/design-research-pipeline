@@ -1,0 +1,52 @@
+{
+  "schema_version": "drs-weekly-run-1.0",
+  "run_date": "2026-12-03",
+  "run_mode": "daily_auto_deep_analysis_loop",
+  "scope_note": "日次自動実行（深い分析ループ）。2026-11-20収集分の残り4件のうちGR-0275・GR-0276・GR-0277を処理した。GR-0278は次回へ繰り越し。",
+  "selected": [
+    {
+      "id": "GR-0275",
+      "title": "秋の本日臨時休業のお知らせポスター",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 77,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    },
+    {
+      "id": "GR-0276",
+      "title": "灰色ベースにポップなワンポイント効果の入った秋食向けバナー",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 79,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    },
+    {
+      "id": "GR-0277",
+      "title": "シンプルな横長ビジネス名刺デザイン",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 80,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied",
+      "note": "タイトルは「横長」だが掲載画像は242×400pxの縦長であり、GR-0267で確認された同種の不一致と同様の事象として未確認事項に記録した。"
+    }
+  ],
+  "deferred_to_next_run": [
+    {"id": "GR-0278", "title": "三角形の不動産ロゴ", "reservedAt": "2026-11-20T16:34:14.379Z"},
+    {"note": "GR-0278は2026-11-20収集分の最後の1件で、次回優先的に処理する。2026-11-21以降の収集分（GR-0279ヨガイベントチラシ以降、WB-0093〜等）もすべて未着手。2026-09-27〜2026-11-16の間に収集された、まだ深い分析が完了していない可能性のあるGR/WB/PT/BN候補の全量は本セッションでは未監査。"}
+  ],
+  "excluded_out_of_scope": [],
+  "gaps": [
+    "Dropbox正本昇格は未実施（ユーザー確認待ち、絶対にしないことに該当するため）。",
+    "GitHub MCPサーバーが組織単位で廃止されたため、PR作成は`gh api`（REST）経由で継続している。本日の実行環境では`gh`コマンド自体が見当たらない可能性があり、PR作成前に`command -v gh`で確認する。",
+    "Notion更新は、2026-11-13頃から断続的に発生しているコンテナ/ワーカー再起動により本セッションでも複数回中断され続けている。GR-0260〜GR-0277、WB-0091〜WB-0092の20件すべてnotion_status=pendingのまま。環境の安定性を見極めるため、本サイクルも試行を見送った。",
+    "候補の繰り越しバックログは、intake-reservations.json全体で1367件に達しており、1日2〜3件のペースでは到底追いつかない規模まで拡大している。",
+    "PR #18〜#34（2026-10-10〜2026-12-02作成分）はすべてオープンのままマージされておらず、本パイプラインの成果物が1ヶ月半以上レビューされていない可能性が高い。"
+  ],
+  "cbs_production_sync": "not_applied_user_confirmation_required"
+}
