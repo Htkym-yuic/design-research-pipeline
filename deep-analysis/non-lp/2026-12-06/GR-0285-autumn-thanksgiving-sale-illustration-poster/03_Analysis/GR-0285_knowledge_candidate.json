@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0285",
+  "media_type": "GR",
+  "title": "秋の感謝祭SALE！イラストポスター",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/poster-template-26481",
+    "capture_url": "https://www.design-ac.net/free-template/poster-template-26481",
+    "official_url": "https://www.design-ac.net/free-template/poster-template-26481"
+  },
+  "analysis": {
+    "summary": "オレンジ〜黄色のグラデーション背景に白いクラウド型の情報枠を重ね、「SALE」「50%OFF」を最大サイズで強調するセール告知ポスター。切り株を囲む複数のリスのキャラクターイラストが割引訴求に温かみのある季節感を加える。「店内商品がすべて」という限定のない表現が対象範囲への疑念を払拭する。",
+    "score": {
+      "visual": 17,
+      "clarity": 18,
+      "originality": 10,
+      "reusability": 18,
+      "learning": 11,
+      "evidence": 6,
+      "total": 80
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "店内商品の秋の感謝祭セールを告知し、割引率を明確に伝える",
+        "reuse": "白クラウド型情報枠＋割引訴求の文字階層＋woodlandキャラクターイラストの組み合わせ",
+        "evidence": "GR-0285_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "セールの種別と緊急性を即座に確定する",
+        "reuse": "季節イベント名（中サイズ）＋普遍的訴求語（最大サイズ）の二段見出し構成",
+        "evidence": "GR-0285_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "開催期間と具体的な割引条件を提示する",
+        "reuse": "「対象範囲の限定なし」を明示する割引訴求文言＋開催期間の併記",
+        "evidence": "GR-0285_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "秋の季節感と温かみのある雰囲気を演出する",
+        "reuse": "複数の動物キャラクターが輪になって集まる構図による温かみの演出",
+        "evidence": "GR-0285_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "割引情報の視認性を最大化する情報領域を作る",
+        "reuse": "有機的な形状の白い情報枠で重要情報を際立たせる装飾手法",
+        "evidence": "GR-0285_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "該当なし（発行者情報を含まない汎用テンプレート）",
+        "reuse": "発行者情報を含まず、割引訴求に特化した汎用テンプレートとしての構成方針",
+        "evidence": "GR-0285_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "白クラウド枠による割引情報の高い視認性",
+    "「店内商品がすべて」という明快な対象範囲の提示",
+    "リスのキャラクターによる温かみのある季節感の演出"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "店舗名・会場情報がない",
+      "evidence": "画像内に発行主体の記載なし",
+      "fix": "店舗名・住所を小さく追記する",
+      "effect": "どこのセールかが明確になる",
+      "metric": "来店者数"
+    },
+    {
+      "priority": "P1",
+      "issue": "対象外商品の有無が不明",
+      "evidence": "「すべて」とあるが例外の記載なし",
+      "fix": "「一部対象外あり」等の注釈を追加する",
+      "effect": "来店後のトラブル防止",
+      "metric": "クレーム件数の減少"
+    },
+    {
+      "priority": "P2",
+      "issue": "営業時間の記載がない",
+      "evidence": "開催期間のみで時間帯の記載なし",
+      "fix": "「10:00〜19:00」等の時間帯を追加する",
+      "effect": "来店計画の立てやすさ向上",
+      "metric": "問い合わせ件数の減少"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "白クラウド型情報枠＋割引訴求の文字階層＋woodlandキャラクターイラストの組み合わせ",
+      "keep": "白枠情報領域＋文字階層＋キャラクターの構成",
+      "replace": "割引率、日付、キャラクター、配色"
+    },
+    {
+      "id": "C02",
+      "name": "季節イベント名（中サイズ）＋普遍的訴求語（最大サイズ）の二段見出し構成",
+      "keep": "二段見出しのサイズ対比構成",
+      "replace": "具体的なイベント名・訴求語"
+    },
+    {
+      "id": "C03",
+      "name": "「対象範囲の限定なし」を明示する割引訴求文言＋開催期間の併記",
+      "keep": "限定なし表現＋期間併記の構成",
+      "replace": "具体的な割引率・日付"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "リスのキャラクターイラストの具体的な図案、具体的な割引率「50%OFF」、日付範囲「10/13〜10/17」",
+    "reusable": "白枠情報領域＋文字階層＋キャラクターの構成、二段見出しのサイズ対比構成、限定なし表現＋期間併記の構成"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/poster-template-26481",
+      "GR-0285_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
