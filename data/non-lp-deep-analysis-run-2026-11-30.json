@@ -1,0 +1,33 @@
+{
+  "schema_version": "drs-weekly-run-1.0",
+  "run_date": "2026-11-30",
+  "run_mode": "daily_auto_deep_analysis_loop",
+  "scope_note": "日次自動実行（深い分析ループ）。2026-11-18収集分の最後に残った候補WB-0092（Web）1件を処理した。2026-11-18収集分（WB-0091・WB-0092）の処理をこれで完了した。",
+  "selected": [
+    {
+      "id": "WB-0092",
+      "title": "Tokyo Sky Corridor（KK線）『Roof Park Art Fes 2026』",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 88,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied",
+      "implementation_blueprint": "reviewed_pending_dropbox_sync",
+      "note": "「Roof Park Project」広域構想セクションがPC/SPいずれの取得画像でも低コントラスト表示になっており、スクロール連動フェードインが完全表示される前に撮影された可能性が高い。またMain InstallationカルーセルのPC/SPで1枚目の表示画像が一致しない事象を確認した。いずれも断定せず未確認として明記した。"
+    }
+  ],
+  "deferred_to_next_run": [
+    {"note": "2026-11-18収集分（WB-0091・WB-0092、GR-0266〜0268）の処理が本日で完了した。次回は2026-11-19収集分（GR-0269〜0273等）から着手する。2026-11-21〜30の新規収集分（GR-0279〜GR-0292等）、2026-09-27〜2026-11-16の間に収集された未分析の可能性があるGR/WB/PT/BN候補の全量は本セッションでは未監査。"}
+  ],
+  "excluded_out_of_scope": [],
+  "gaps": [
+    "Dropbox正本昇格は未実施（ユーザー確認待ち、絶対にしないことに該当するため）。",
+    "GitHub MCPサーバーが本セッション中に組織単位で廃止され、以降は`gh api`（REST）経由でのPR作成に切り替えた。GraphQL・porcelainコマンド（gh pr等）は使用不可のため、REST APIで作成する。",
+    "Elementorブループリントの実機検証（実DOMのコンテナ境界px値、カルーセルの初期表示ロジック、スクロール連動演出の最終状態）は未確認。すべて画像からの目視推定であり、04_Implementation_Blueprint内のガイドに明記した。",
+    "Notion更新は、2026-11-13頃から断続的に発生しているコンテナ/ワーカー再起動により本セッションでも複数回中断され続けている。GR-0260〜GR-0268、WB-0091〜WB-0092の11件すべてnotion_status=pendingのまま。環境の安定性を見極めるため、本サイクルも試行を見送った。",
+    "候補の繰り越しバックログは、intake-reservations.json全体で1353件超（2026-09-27収集分から存在）に達しており、1日2〜3件のペースでは到底追いつかない規模まで拡大している。",
+    "PR #18〜#31（2026-10-10〜2026-11-29作成分）はすべてオープンのままマージされておらず、本パイプラインの成果物が1ヶ月半以上レビューされていない可能性が高い。"
+  ],
+  "cbs_production_sync": "not_applied_user_confirmation_required"
+}
