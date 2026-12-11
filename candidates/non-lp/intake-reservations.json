@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:01:14.629Z",
+  "updatedAt": "2026-12-11T07:52:58.318Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -1305,6 +1305,18 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-10T06:01:14.629Z"
+    },
+    {
+      "id": "CV-0063",
+      "title": "Beige Minimalist Beauty Before After Collage Instagram Post",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAFzfsaNgNE/1/0/320w-Xm86ogJU-sM.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAFzfsaNgNE-beige-minimalist-beauty-before-after-collage-instagram-post/",
+      "imageUrl": "https://template.canva.com/EAFzfsaNgNE/1/0/320w-Xm86ogJU-sM.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-11T07:52:58.318Z"
     },
     {
       "id": "GR-0001",
@@ -9652,6 +9664,30 @@
       "reservedAt": "2026-12-10T06:01:14.629Z"
     },
     {
+      "id": "PAT-0120",
+      "title": "MIO DAIKANYAMA | 美は、はじまり。に見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://miodaikanyama.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/miodaikanyama/",
+      "imageUrl": null,
+      "materialId": "PAT-0120",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-11T07:52:58.318Z"
+    },
+    {
+      "id": "PAT-0121",
+      "title": "Beige Minimalist Beauty Before After Collage Instagram Postに見る反復可能なテンプレート構造",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Canva）",
+      "captureUrl": "https://template.canva.com/EAFzfsaNgNE/1/0/320w-Xm86ogJU-sM.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAFzfsaNgNE-beige-minimalist-beauty-before-after-collage-instagram-post/",
+      "imageUrl": null,
+      "materialId": "PAT-0121",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-11T07:52:58.318Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16539,6 +16575,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-10T06:01:14.629Z"
+    },
+    {
+      "id": "WB-0109",
+      "title": "MIO DAIKANYAMA | 美は、はじまり。",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://miodaikanyama.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/miodaikanyama/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/miodaikanyama_hqgm9_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-11T07:52:58.318Z"
+    },
+    {
+      "id": "WB-0110",
+      "title": "たぬきの道具 | 日本の職人さんとつくる、暮らしの縁起もの雑貨",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://dougu.tanukie.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/tanukiedougu/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/tanukiedougu_hapor_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-11T07:52:58.318Z"
     }
   ]
 }
