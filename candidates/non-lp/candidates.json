@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-11T07:52:58.318Z",
-  "candidateCount": 5,
+  "collectedAt": "2026-12-12T07:55:32.137Z",
+  "candidateCount": 3,
   "candidates": [
     {
-      "id": "WB-0109",
+      "id": "WB-0111",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "MIO DAIKANYAMA | 美は、はじまり。",
-      "captureUrl": "https://miodaikanyama.com/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/miodaikanyama_hqgm9_t-400x350.jpg",
+      "title": "学校法人子どもの森 | このまちと育てる、一生モノのつながり",
+      "captureUrl": "https://kodomono-mori.ed.jp/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/kodomonomori_aowvx_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/miodaikanyama/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/kodomonomori/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "MIO DAIKANYAMA | 美は、はじまり。",
+        "alt": "学校法人子どもの森 | このまちと育てる、一生モノのつながり",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0110",
+      "id": "WB-0112",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "たぬきの道具 | 日本の職人さんとつくる、暮らしの縁起もの雑貨",
-      "captureUrl": "https://dougu.tanukie.jp/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/tanukiedougu_hapor_t-400x350.jpg",
+      "title": "矢の口幼稚園･子どもの森矢の口保育園",
+      "captureUrl": "https://yanokuchi.ed.jp/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/yanokuchi_zw6t6_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/tanukiedougu/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/yanokuchi/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,53 +49,27 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "たぬきの道具 | 日本の職人さんとつくる、暮らしの縁起もの雑貨",
+        "alt": "矢の口幼稚園･子どもの森矢の口保育園",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "CV-0063",
-      "status": "candidate",
-      "mediaType": "Canva",
-      "sourceKey": "canva",
-      "title": "Beige Minimalist Beauty Before After Collage Instagram Post",
-      "captureUrl": "https://template.canva.com/EAFzfsaNgNE/1/0/320w-Xm86ogJU-sM.jpg",
-      "imageUrl": "https://template.canva.com/EAFzfsaNgNE/1/0/320w-Xm86ogJU-sM.jpg",
-      "landingUrl": null,
-      "sourceName": "Canva",
-      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
-      "sourceDetailUrl": "https://www.canva.com/templates/EAFzfsaNgNE-beige-minimalist-beauty-before-after-collage-instagram-post/",
-      "library": "Canva_Research_Library",
-      "notionEnv": "NOTION_CANVA_DATA_SOURCE_ID",
-      "saveImage": true,
-      "materialId": null,
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "width": 299,
-        "height": 374,
-        "alt": "Beige Minimalist Beauty Before After Collage Instagram Post",
-        "subtype": null,
-        "subtypeLabel": null
-      }
-    },
-    {
-      "id": "PAT-0120",
+      "id": "PAT-0122",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "MIO DAIKANYAMA | 美は、はじまり。に見るPC・SPの情報優先順位",
-      "captureUrl": "https://miodaikanyama.com/",
+      "title": "学校法人子どもの森 | このまちと育てる、一生モノのつながりに見るPC・SPの情報優先順位",
+      "captureUrl": "https://kodomono-mori.ed.jp/",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/miodaikanyama/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/kodomonomori/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0120",
+      "materialId": "PAT-0122",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -108,40 +82,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0109"
-        ]
-      }
-    },
-    {
-      "id": "PAT-0121",
-      "status": "candidate",
-      "mediaType": "Pattern",
-      "sourceKey": "patterns",
-      "title": "Beige Minimalist Beauty Before After Collage Instagram Postに見る反復可能なテンプレート構造",
-      "captureUrl": "https://template.canva.com/EAFzfsaNgNE/1/0/320w-Xm86ogJU-sM.jpg",
-      "imageUrl": null,
-      "landingUrl": null,
-      "sourceName": "日次収集から抽出（Canva）",
-      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
-      "sourceDetailUrl": "https://www.canva.com/templates/EAFzfsaNgNE-beige-minimalist-beauty-before-after-collage-instagram-post/",
-      "library": "Pattern_Research_Library",
-      "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
-      "saveImage": false,
-      "materialId": "PAT-0121",
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "collectionMode": "derived_pattern",
-        "patternType": "反復",
-        "targetMedia": [
-          "Canva",
-          "Graphic",
-          "SNS"
-        ],
-        "rule": "画像枠・見出し・補足情報の位置を固定し、素材を差し替えても情報階層が崩れない構造を作る。",
-        "cautions": "テンプレートの複製ではなく、グリッド・余白・主従関係のみを参考にする。",
-        "evidenceIds": [
-          "CV-0063"
+          "WB-0111"
         ]
       }
     }
@@ -150,8 +91,11 @@
     {
       "key": "banner",
       "sourceName": "バナー広場",
-      "status": "failed",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://banner-hiroba.com/\", waiting until \"domcontentloaded\"\n"
+      "status": "collected",
+      "found": 48,
+      "accepted": 0,
+      "reason": null,
+      "diagnostic": null
     },
     {
       "key": "web",
@@ -241,7 +185,7 @@
       "key": "parts",
       "sourceName": "Parts.",
       "status": "collected",
-      "found": 175,
+      "found": 180,
       "accepted": 0,
       "reason": null,
       "diagnostic": null
@@ -250,47 +194,47 @@
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 39,
-      "accepted": 1,
+      "found": 30,
+      "accepted": 0,
       "reason": null,
       "diagnostic": null
     },
     {
       "key": "illustrationAc",
       "sourceName": "イラストAC",
-      "status": "unavailable",
+      "status": "blocked",
       "found": 0,
       "accepted": 0,
-      "reason": "対象画像を取得できませんでした。次回再試行します。",
+      "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E5%A3%AB%E6%A5%AD",
-        "title": "Let's confirm you are human",
-        "bodyPreview": "Let's confirm you are human Complete the security check before continuing. This step verifies that you are not a bot, which helps to protect your account and prevent spam. Begin Select language العربية Čeština Dansk Deutsch English Español Français Bahasa Indonesia Italiano 日本語 한국어 Nederlands Polski Português Svenska ไทย Türkçe 中文 Apply",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E6%8E%A1%E7%94%A8",
+        "title": "ERROR: The request could not be satisfied",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: eXEtkZV6VTgpUnc1UEvc_nv0JcMfQD64lBgRfGzfiM5Hi",
         "figureCount": 0,
-        "imageCount": 3
+        "imageCount": 0
       }
     },
     {
       "key": "photoAc",
       "sourceName": "写真AC",
-      "status": "unavailable",
+      "status": "blocked",
       "found": 0,
       "accepted": 0,
-      "reason": "対象画像を取得できませんでした。次回再試行します。",
+      "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E5%A3%AB%E6%A5%AD",
-        "title": "Let's confirm you are human",
-        "bodyPreview": "Let's confirm you are human Complete the security check before continuing. This step verifies that you are not a bot, which helps to protect your account and prevent spam. Begin Select language العربية Čeština Dansk Deutsch English Español Français Bahasa Indonesia Italiano 日本語 한국어 Nederlands Polski Português Svenska ไทย Türkçe 中文 Apply",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E6%8E%A1%E7%94%A8",
+        "title": "ERROR: The request could not be satisfied",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: lFMyjuv7aeik5A3jbAGIhn9Mb0miZky2MGFw4bbBloEqx",
         "figureCount": 0,
-        "imageCount": 3
+        "imageCount": 0
       }
     },
     {
       "key": "patterns",
       "sourceName": "日次収集から抽出",
       "status": "collected",
-      "found": 2,
-      "accepted": 2,
+      "found": 1,
+      "accepted": 1,
       "reason": null,
       "diagnostic": null
     }

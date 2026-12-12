@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:52:58.318Z",
+  "updatedAt": "2026-12-12T07:55:32.137Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9688,6 +9688,18 @@
       "reservedAt": "2026-12-11T07:52:58.318Z"
     },
     {
+      "id": "PAT-0122",
+      "title": "学校法人子どもの森 | このまちと育てる、一生モノのつながりに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://kodomono-mori.ed.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/kodomonomori/",
+      "imageUrl": null,
+      "materialId": "PAT-0122",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-12T07:55:32.137Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16599,6 +16611,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-11T07:52:58.318Z"
+    },
+    {
+      "id": "WB-0111",
+      "title": "学校法人子どもの森 | このまちと育てる、一生モノのつながり",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://kodomono-mori.ed.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/kodomonomori/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/kodomonomori_aowvx_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-12T07:55:32.137Z"
+    },
+    {
+      "id": "WB-0112",
+      "title": "矢の口幼稚園･子どもの森矢の口保育園",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://yanokuchi.ed.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/yanokuchi/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/yanokuchi_zw6t6_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-12T07:55:32.137Z"
     }
   ]
 }
