@@ -17820,6 +17820,52 @@
       "reviewPoints": "テンプレートの複製ではなく、グリッド・余白・主従関係のみを参考にする。",
       "deepDivePriority": "中",
       "generatedAt": "2026-12-11T07:53:38.765Z"
+    },
+    "WB-0111": {
+      "analysisMode": "automated_daily_first_pass",
+      "overview": "SANKOU!から収集したWeb参考。学校法人子どもの森 | このまちと育てる、一生モノのつながり。",
+      "selectionReason": "SANKOU!の新規候補として重複確認を通過。PC/SPのファーストビューとページ構成を比較し、情報優先順位とレスポンシブ差を学べるため。",
+      "visualSummary": "暖色・黄橙系。400×350の掲載画像を基準に確認。",
+      "usefulPoints": "PC/SPのFV・全体構成を比較可能",
+      "reviewPoints": "コピー・権利・正確な訴求分類は週末レビューで確認する。",
+      "deepDivePriority": "中",
+      "generatedAt": "2026-12-12T07:55:55.846Z",
+      "implementationBlueprint": {
+        "pngPath": "screenshots/non-lp-candidates/WB-0111-untitled/03_Implementation_Blueprint/WB-0111_elementor_brain_implementation.png",
+        "notionPath": "screenshots/non-lp-candidates/WB-0111-untitled/03_Implementation_Blueprint/WB-0111_elementor_brain_implementation_notion.jpg",
+        "jsonPath": "screenshots/non-lp-candidates/WB-0111-untitled/03_Implementation_Blueprint/WB-0111_elementor_implementation.json",
+        "markdownPath": "screenshots/non-lp-candidates/WB-0111-untitled/03_Implementation_Blueprint/WB-0111_elementor_implementation_guide.md",
+        "sections": 8,
+        "status": "generated_daily_provisional"
+      }
+    },
+    "WB-0112": {
+      "analysisMode": "automated_daily_first_pass",
+      "overview": "SANKOU!から収集したWeb参考。矢の口幼稚園･子どもの森矢の口保育園。",
+      "selectionReason": "SANKOU!の新規候補として重複確認を通過。PC/SPのファーストビューとページ構成を比較し、情報優先順位とレスポンシブ差を学べるため。",
+      "visualSummary": "緑・青緑系。400×350の掲載画像を基準に確認。",
+      "usefulPoints": "PC/SPのFV・全体構成を比較可能",
+      "reviewPoints": "コピー・権利・正確な訴求分類は週末レビューで確認する。",
+      "deepDivePriority": "中",
+      "generatedAt": "2026-12-12T07:55:55.854Z",
+      "implementationBlueprint": {
+        "pngPath": "screenshots/non-lp-candidates/WB-0112-untitled/03_Implementation_Blueprint/WB-0112_elementor_brain_implementation.png",
+        "notionPath": "screenshots/non-lp-candidates/WB-0112-untitled/03_Implementation_Blueprint/WB-0112_elementor_brain_implementation_notion.jpg",
+        "jsonPath": "screenshots/non-lp-candidates/WB-0112-untitled/03_Implementation_Blueprint/WB-0112_elementor_implementation.json",
+        "markdownPath": "screenshots/non-lp-candidates/WB-0112-untitled/03_Implementation_Blueprint/WB-0112_elementor_implementation_guide.md",
+        "sections": 8,
+        "status": "generated_daily_provisional"
+      }
+    },
+    "PAT-0122": {
+      "analysisMode": "automated_daily_first_pass",
+      "overview": "日次収集から抽出（SANKOU!）から収集したPattern参考。学校法人子どもの森 | このまちと育てる、一生モノのつながりに見るPC・SPの情報優先順位。",
+      "selectionReason": "日次収集から抽出（SANKOU!）の新規候補として重複確認を通過。複数の収集事例に共通するデザイン原則を、再利用可能な判断基準として残すため。",
+      "visualSummary": "メタ情報のみ。?×?の掲載画像を基準に確認。",
+      "usefulPoints": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。 根拠候補: WB-0111",
+      "reviewPoints": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
+      "deepDivePriority": "中",
+      "generatedAt": "2026-12-12T07:55:55.854Z"
     }
   }
 }
