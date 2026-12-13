@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-12T07:55:32.137Z",
+  "collectedAt": "2026-12-13T06:06:34.071Z",
   "candidateCount": 3,
   "candidates": [
     {
-      "id": "WB-0111",
+      "id": "WB-0113",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "学校法人子どもの森 | このまちと育てる、一生モノのつながり",
-      "captureUrl": "https://kodomono-mori.ed.jp/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/kodomonomori_aowvx_t-400x350.jpg",
+      "title": "FANCL RECRUIT",
+      "captureUrl": "https://www.fancl.jp/recruit/fresh/index.html",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/fanclrecruit_2b3y7_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/kodomonomori/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/fancl-recruit/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "学校法人子どもの森 | このまちと育てる、一生モノのつながり",
+        "alt": "FANCL RECRUIT",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0112",
+      "id": "WB-0114",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "矢の口幼稚園･子どもの森矢の口保育園",
-      "captureUrl": "https://yanokuchi.ed.jp/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/yanokuchi_zw6t6_t-400x350.jpg",
+      "title": "｢関係性｣の引力と効力を考え続ける | giftee for Business 10周年",
+      "captureUrl": "https://giftee-biz-10th.com/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/gifteebiz10th_3tobr_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/yanokuchi/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/gifteebiz-10th/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,27 +49,27 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "矢の口幼稚園･子どもの森矢の口保育園",
+        "alt": "｢関係性｣の引力と効力を考え続ける | giftee for Business 10周年",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0122",
+      "id": "PAT-0123",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "学校法人子どもの森 | このまちと育てる、一生モノのつながりに見るPC・SPの情報優先順位",
-      "captureUrl": "https://kodomono-mori.ed.jp/",
+      "title": "FANCL RECRUITに見るPC・SPの情報優先順位",
+      "captureUrl": "https://www.fancl.jp/recruit/fresh/index.html",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/kodomonomori/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/fancl-recruit/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0122",
+      "materialId": "PAT-0123",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -82,7 +82,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0111"
+          "WB-0113"
         ]
       }
     }
@@ -91,11 +91,8 @@
     {
       "key": "banner",
       "sourceName": "バナー広場",
-      "status": "collected",
-      "found": 48,
-      "accepted": 0,
-      "reason": null,
-      "diagnostic": null
+      "status": "failed",
+      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://banner-hiroba.com/\", waiting until \"domcontentloaded\"\n"
     },
     {
       "key": "web",
@@ -184,17 +181,14 @@
     {
       "key": "parts",
       "sourceName": "Parts.",
-      "status": "collected",
-      "found": 180,
-      "accepted": 0,
-      "reason": null,
-      "diagnostic": null
+      "status": "failed",
+      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://partsdesign.net/\", waiting until \"domcontentloaded\"\n"
     },
     {
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 30,
+      "found": 41,
       "accepted": 0,
       "reason": null,
       "diagnostic": null
@@ -207,9 +201,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E6%8E%A1%E7%94%A8",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E5%AE%B6%E6%97%8F",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: eXEtkZV6VTgpUnc1UEvc_nv0JcMfQD64lBgRfGzfiM5Hi",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: Ei2hJc3JW5pKPShR6O7cNyzMm4U35SIUjr8He7CIjJxxS",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -222,9 +216,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E6%8E%A1%E7%94%A8",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E5%AE%B6%E6%97%8F",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: lFMyjuv7aeik5A3jbAGIhn9Mb0miZky2MGFw4bbBloEqx",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: YQnpaj_XcuWadPPkmi5MSgJX_UMDAMOMGuomZ1SLQFy56",
         "figureCount": 0,
         "imageCount": 0
       }

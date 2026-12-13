@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:55:32.137Z",
+  "updatedAt": "2026-12-13T06:06:34.071Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9700,6 +9700,18 @@
       "reservedAt": "2026-12-12T07:55:32.137Z"
     },
     {
+      "id": "PAT-0123",
+      "title": "FANCL RECRUITに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://www.fancl.jp/recruit/fresh/index.html",
+      "sourceDetailUrl": "https://sankoudesign.com/web/fancl-recruit/",
+      "imageUrl": null,
+      "materialId": "PAT-0123",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-13T06:06:34.071Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16635,6 +16647,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-12T07:55:32.137Z"
+    },
+    {
+      "id": "WB-0113",
+      "title": "FANCL RECRUIT",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.fancl.jp/recruit/fresh/index.html",
+      "sourceDetailUrl": "https://sankoudesign.com/web/fancl-recruit/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/fanclrecruit_2b3y7_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-13T06:06:34.071Z"
+    },
+    {
+      "id": "WB-0114",
+      "title": "｢関係性｣の引力と効力を考え続ける | giftee for Business 10周年",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://giftee-biz-10th.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/gifteebiz-10th/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/gifteebiz10th_3tobr_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-13T06:06:34.071Z"
     }
   ]
 }
