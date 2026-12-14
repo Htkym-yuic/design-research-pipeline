@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-13T06:06:34.071Z",
+  "collectedAt": "2026-12-14T05:57:53.976Z",
   "candidateCount": 3,
   "candidates": [
     {
-      "id": "WB-0113",
+      "id": "WB-0115",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "FANCL RECRUIT",
-      "captureUrl": "https://www.fancl.jp/recruit/fresh/index.html",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/fanclrecruit_2b3y7_t-400x350.jpg",
+      "title": "イラストレーターユニットURAMABUTA",
+      "captureUrl": "https://uramabuta.com/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/uramabuta_q07at_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/fancl-recruit/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/uramabuta/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "FANCL RECRUIT",
+        "alt": "イラストレーターユニットURAMABUTA",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0114",
+      "id": "WB-0116",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "｢関係性｣の引力と効力を考え続ける | giftee for Business 10周年",
-      "captureUrl": "https://giftee-biz-10th.com/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/gifteebiz10th_3tobr_t-400x350.jpg",
+      "title": "MOYOKO | 名古屋のWebデザイナー（Webサイト･LP･ロゴ制作）— Chromatica Design",
+      "captureUrl": "https://chromatica-design.com/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/chromaticadesign_8hr7k_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/gifteebiz-10th/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/chromaticadesign/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,27 +49,27 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "｢関係性｣の引力と効力を考え続ける | giftee for Business 10周年",
+        "alt": "MOYOKO | 名古屋のWebデザイナー（Webサイト･LP･ロゴ制作）— Chromatica Design",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0123",
+      "id": "PAT-0124",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "FANCL RECRUITに見るPC・SPの情報優先順位",
-      "captureUrl": "https://www.fancl.jp/recruit/fresh/index.html",
+      "title": "イラストレーターユニットURAMABUTAに見るPC・SPの情報優先順位",
+      "captureUrl": "https://uramabuta.com/",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/fancl-recruit/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/uramabuta/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0123",
+      "materialId": "PAT-0124",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -82,7 +82,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0113"
+          "WB-0115"
         ]
       }
     }
@@ -98,7 +98,7 @@
       "key": "web",
       "sourceName": "SANKOU!",
       "status": "collected",
-      "found": 29,
+      "found": 27,
       "accepted": 2,
       "reason": null,
       "diagnostic": null
@@ -181,14 +181,17 @@
     {
       "key": "parts",
       "sourceName": "Parts.",
-      "status": "failed",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://partsdesign.net/\", waiting until \"domcontentloaded\"\n"
+      "status": "collected",
+      "found": 180,
+      "accepted": 0,
+      "reason": null,
+      "diagnostic": null
     },
     {
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 41,
+      "found": 42,
       "accepted": 0,
       "reason": null,
       "diagnostic": null
@@ -196,31 +199,31 @@
     {
       "key": "illustrationAc",
       "sourceName": "イラストAC",
-      "status": "blocked",
+      "status": "unavailable",
       "found": 0,
       "accepted": 0,
-      "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
+      "reason": "対象画像を取得できませんでした。次回再試行します。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E5%AE%B6%E6%97%8F",
-        "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: Ei2hJc3JW5pKPShR6O7cNyzMm4U35SIUjr8He7CIjJxxS",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E3%82%B7%E3%83%8B%E3%82%A2",
+        "title": "Let's confirm you are human",
+        "bodyPreview": "Let's confirm you are human Complete the security check before continuing. This step verifies that you are not a bot, which helps to protect your account and prevent spam. Begin Select language العربية Čeština Dansk Deutsch English Español Français Bahasa Indonesia Italiano 日本語 한국어 Nederlands Polski Português Svenska ไทย Türkçe 中文 Apply",
         "figureCount": 0,
-        "imageCount": 0
+        "imageCount": 3
       }
     },
     {
       "key": "photoAc",
       "sourceName": "写真AC",
-      "status": "blocked",
+      "status": "unavailable",
       "found": 0,
       "accepted": 0,
-      "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
+      "reason": "対象画像を取得できませんでした。次回再試行します。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E5%AE%B6%E6%97%8F",
-        "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: YQnpaj_XcuWadPPkmi5MSgJX_UMDAMOMGuomZ1SLQFy56",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E3%82%B7%E3%83%8B%E3%82%A2",
+        "title": "Let's confirm you are human",
+        "bodyPreview": "Let's confirm you are human Complete the security check before continuing. This step verifies that you are not a bot, which helps to protect your account and prevent spam. Begin Select language العربية Čeština Dansk Deutsch English Español Français Bahasa Indonesia Italiano 日本語 한국어 Nederlands Polski Português Svenska ไทย Türkçe 中文 Apply",
         "figureCount": 0,
-        "imageCount": 0
+        "imageCount": 3
       }
     },
     {

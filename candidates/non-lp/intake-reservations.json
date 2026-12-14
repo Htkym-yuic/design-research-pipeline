@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:06:34.071Z",
+  "updatedAt": "2026-12-14T05:57:53.976Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9712,6 +9712,18 @@
       "reservedAt": "2026-12-13T06:06:34.071Z"
     },
     {
+      "id": "PAT-0124",
+      "title": "イラストレーターユニットURAMABUTAに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://uramabuta.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/uramabuta/",
+      "imageUrl": null,
+      "materialId": "PAT-0124",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-14T05:57:53.976Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16671,6 +16683,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-13T06:06:34.071Z"
+    },
+    {
+      "id": "WB-0115",
+      "title": "イラストレーターユニットURAMABUTA",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://uramabuta.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/uramabuta/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/uramabuta_q07at_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-14T05:57:53.976Z"
+    },
+    {
+      "id": "WB-0116",
+      "title": "MOYOKO | 名古屋のWebデザイナー（Webサイト･LP･ロゴ制作）— Chromatica Design",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://chromatica-design.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/chromaticadesign/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/chromaticadesign_8hr7k_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-14T05:57:53.976Z"
     }
   ]
 }
