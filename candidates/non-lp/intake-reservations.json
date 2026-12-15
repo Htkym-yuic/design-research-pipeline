@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:57:53.976Z",
+  "updatedAt": "2026-12-15T12:18:04.543Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9724,6 +9724,18 @@
       "reservedAt": "2026-12-14T05:57:53.976Z"
     },
     {
+      "id": "PAT-0125",
+      "title": "障がいのある方へ | NTT 西日本 採用WEBサイトに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://www.ntt-west.co.jp/challenged/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/nttwest-challenged/",
+      "imageUrl": null,
+      "materialId": "PAT-0125",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-15T12:18:04.543Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16707,6 +16719,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-14T05:57:53.976Z"
+    },
+    {
+      "id": "WB-0117",
+      "title": "障がいのある方へ | NTT 西日本 採用WEBサイト",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.ntt-west.co.jp/challenged/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/nttwest-challenged/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nttwestchallenged_5l16i_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-15T12:18:04.543Z"
+    },
+    {
+      "id": "WB-0118",
+      "title": "NTT西日本 新卒採用WEBサイト",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.ntt-west.co.jp/newgrad/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/nttwest-newgrad/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nttwestnewgrad_rq8wo_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-15T12:18:04.543Z"
     }
   ]
 }

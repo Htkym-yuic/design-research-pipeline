@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-14T05:57:53.976Z",
+  "collectedAt": "2026-12-15T12:18:04.543Z",
   "candidateCount": 3,
   "candidates": [
     {
-      "id": "WB-0115",
+      "id": "WB-0117",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "イラストレーターユニットURAMABUTA",
-      "captureUrl": "https://uramabuta.com/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/uramabuta_q07at_t-400x350.jpg",
+      "title": "障がいのある方へ | NTT 西日本 採用WEBサイト",
+      "captureUrl": "https://www.ntt-west.co.jp/challenged/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nttwestchallenged_5l16i_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/uramabuta/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/nttwest-challenged/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "イラストレーターユニットURAMABUTA",
+        "alt": "障がいのある方へ | NTT 西日本 採用WEBサイト",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0116",
+      "id": "WB-0118",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "MOYOKO | 名古屋のWebデザイナー（Webサイト･LP･ロゴ制作）— Chromatica Design",
-      "captureUrl": "https://chromatica-design.com/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/chromaticadesign_8hr7k_t-400x350.jpg",
+      "title": "NTT西日本 新卒採用WEBサイト",
+      "captureUrl": "https://www.ntt-west.co.jp/newgrad/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nttwestnewgrad_rq8wo_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/chromaticadesign/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/nttwest-newgrad/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,27 +49,27 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "MOYOKO | 名古屋のWebデザイナー（Webサイト･LP･ロゴ制作）— Chromatica Design",
+        "alt": "NTT西日本 新卒採用WEBサイト",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0124",
+      "id": "PAT-0125",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "イラストレーターユニットURAMABUTAに見るPC・SPの情報優先順位",
-      "captureUrl": "https://uramabuta.com/",
+      "title": "障がいのある方へ | NTT 西日本 採用WEBサイトに見るPC・SPの情報優先順位",
+      "captureUrl": "https://www.ntt-west.co.jp/challenged/",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/uramabuta/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/nttwest-challenged/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0124",
+      "materialId": "PAT-0125",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -82,7 +82,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0115"
+          "WB-0117"
         ]
       }
     }
@@ -91,8 +91,11 @@
     {
       "key": "banner",
       "sourceName": "バナー広場",
-      "status": "failed",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://banner-hiroba.com/\", waiting until \"domcontentloaded\"\n"
+      "status": "collected",
+      "found": 48,
+      "accepted": 0,
+      "reason": null,
+      "diagnostic": null
     },
     {
       "key": "web",
@@ -199,31 +202,31 @@
     {
       "key": "illustrationAc",
       "sourceName": "イラストAC",
-      "status": "unavailable",
+      "status": "blocked",
       "found": 0,
       "accepted": 0,
-      "reason": "対象画像を取得できませんでした。次回再試行します。",
+      "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E3%82%B7%E3%83%8B%E3%82%A2",
-        "title": "Let's confirm you are human",
-        "bodyPreview": "Let's confirm you are human Complete the security check before continuing. This step verifies that you are not a bot, which helps to protect your account and prevent spam. Begin Select language العربية Čeština Dansk Deutsch English Español Français Bahasa Indonesia Italiano 日本語 한국어 Nederlands Polski Português Svenska ไทย Türkçe 中文 Apply",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC",
+        "title": "ERROR: The request could not be satisfied",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: BVJIRBMVkLs3EGbrLY2Cn5JRDEguGuVaDCWZxZ3iRuH60",
         "figureCount": 0,
-        "imageCount": 3
+        "imageCount": 0
       }
     },
     {
       "key": "photoAc",
       "sourceName": "写真AC",
-      "status": "unavailable",
+      "status": "blocked",
       "found": 0,
       "accepted": 0,
-      "reason": "対象画像を取得できませんでした。次回再試行します。",
+      "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E3%82%B7%E3%83%8B%E3%82%A2",
-        "title": "Let's confirm you are human",
-        "bodyPreview": "Let's confirm you are human Complete the security check before continuing. This step verifies that you are not a bot, which helps to protect your account and prevent spam. Begin Select language العربية Čeština Dansk Deutsch English Español Français Bahasa Indonesia Italiano 日本語 한국어 Nederlands Polski Português Svenska ไทย Türkçe 中文 Apply",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC",
+        "title": "ERROR: The request could not be satisfied",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: BlvqcIYImuyteRk_6tEzCxGWYews106bPP7vmuDtF91hg",
         "figureCount": 0,
-        "imageCount": 3
+        "imageCount": 0
       }
     },
     {
