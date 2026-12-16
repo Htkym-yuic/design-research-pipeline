@@ -18096,6 +18096,52 @@
       "reviewPoints": "テンプレートの複製ではなく、グリッド・余白・主従関係のみを参考にする。",
       "deepDivePriority": "中",
       "generatedAt": "2026-12-16T07:39:25.552Z"
+    },
+    "WB-0121": {
+      "analysisMode": "automated_daily_first_pass",
+      "overview": "SANKOU!から収集したWeb参考。整え時間のための養生茶 茶仁颯燕（サニンサエン）茶仁颯燕ブランドサイト。",
+      "selectionReason": "SANKOU!の新規候補として重複確認を通過。PC/SPのファーストビューとページ構成を比較し、情報優先順位とレスポンシブ差を学べるため。",
+      "visualSummary": "明色・白基調。400×350の掲載画像を基準に確認。",
+      "usefulPoints": "PC/SPのFV・全体構成を比較可能",
+      "reviewPoints": "コピー・権利・正確な訴求分類は週末レビューで確認する。",
+      "deepDivePriority": "中",
+      "generatedAt": "2026-12-16T22:51:26.136Z",
+      "implementationBlueprint": {
+        "pngPath": "screenshots/non-lp-candidates/WB-0121-untitled/03_Implementation_Blueprint/WB-0121_elementor_brain_implementation.png",
+        "notionPath": "screenshots/non-lp-candidates/WB-0121-untitled/03_Implementation_Blueprint/WB-0121_elementor_brain_implementation_notion.jpg",
+        "jsonPath": "screenshots/non-lp-candidates/WB-0121-untitled/03_Implementation_Blueprint/WB-0121_elementor_implementation.json",
+        "markdownPath": "screenshots/non-lp-candidates/WB-0121-untitled/03_Implementation_Blueprint/WB-0121_elementor_implementation_guide.md",
+        "sections": 8,
+        "status": "generated_daily_provisional"
+      }
+    },
+    "WB-0122": {
+      "analysisMode": "automated_daily_first_pass",
+      "overview": "SANKOU!から収集したWeb参考。THE FIRST MOVE PROJECT | 一人の移動が、社会の前進に。。",
+      "selectionReason": "SANKOU!の新規候補として重複確認を通過。PC/SPのファーストビューとページ構成を比較し、情報優先順位とレスポンシブ差を学べるため。",
+      "visualSummary": "寒色・青紫系。400×350の掲載画像を基準に確認。",
+      "usefulPoints": "PC/SPのFV・全体構成を比較可能",
+      "reviewPoints": "コピー・権利・正確な訴求分類は週末レビューで確認する。",
+      "deepDivePriority": "中",
+      "generatedAt": "2026-12-16T22:51:26.147Z",
+      "implementationBlueprint": {
+        "pngPath": "screenshots/non-lp-candidates/WB-0122-the-first-move-project/03_Implementation_Blueprint/WB-0122_elementor_brain_implementation.png",
+        "notionPath": "screenshots/non-lp-candidates/WB-0122-the-first-move-project/03_Implementation_Blueprint/WB-0122_elementor_brain_implementation_notion.jpg",
+        "jsonPath": "screenshots/non-lp-candidates/WB-0122-the-first-move-project/03_Implementation_Blueprint/WB-0122_elementor_implementation.json",
+        "markdownPath": "screenshots/non-lp-candidates/WB-0122-the-first-move-project/03_Implementation_Blueprint/WB-0122_elementor_implementation_guide.md",
+        "sections": 8,
+        "status": "generated_daily_provisional"
+      }
+    },
+    "PAT-0128": {
+      "analysisMode": "automated_daily_first_pass",
+      "overview": "日次収集から抽出（SANKOU!）から収集したPattern参考。整え時間のための養生茶 茶仁颯燕（サニンサエン）茶仁颯燕ブランドサイトに見るPC・SPの情報優先順位。",
+      "selectionReason": "日次収集から抽出（SANKOU!）の新規候補として重複確認を通過。複数の収集事例に共通するデザイン原則を、再利用可能な判断基準として残すため。",
+      "visualSummary": "メタ情報のみ。?×?の掲載画像を基準に確認。",
+      "usefulPoints": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。 根拠候補: WB-0121",
+      "reviewPoints": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
+      "deepDivePriority": "中",
+      "generatedAt": "2026-12-16T22:51:26.147Z"
     }
   }
 }
