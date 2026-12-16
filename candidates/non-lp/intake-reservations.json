@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:38:45.725Z",
+  "updatedAt": "2026-12-16T22:50:51.675Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9772,6 +9772,18 @@
       "reservedAt": "2026-12-16T07:38:45.725Z"
     },
     {
+      "id": "PAT-0128",
+      "title": "整え時間のための養生茶 茶仁颯燕（サニンサエン）茶仁颯燕ブランドサイトに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://brand.saninsaen.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/saninsaen/",
+      "imageUrl": null,
+      "materialId": "PAT-0128",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-16T22:50:51.675Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16815,6 +16827,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-16T07:38:45.725Z"
+    },
+    {
+      "id": "WB-0121",
+      "title": "整え時間のための養生茶 茶仁颯燕（サニンサエン）茶仁颯燕ブランドサイト",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://brand.saninsaen.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/saninsaen/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/saninsaen_jbi2t_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-16T22:50:51.675Z"
+    },
+    {
+      "id": "WB-0122",
+      "title": "THE FIRST MOVE PROJECT | 一人の移動が、社会の前進に。",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://thefirstmove.heralbony.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/thefirstmoveproject/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/thefirstmoveproject_4gghf_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-16T22:50:51.675Z"
     }
   ]
 }
