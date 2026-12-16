@@ -24,11 +24,11 @@
   },
   "web": {
     "prefix": "WB",
-    "existingMax": 118,
-    "nextNumber": 119,
+    "existingMax": 120,
+    "nextNumber": 121,
     "digits": 4,
     "sourceOfTruth": "Notion 03｜Webサイトリサーチライブラリー",
-    "lastReservationAt": "2026-12-15T12:18:04.544Z"
+    "lastReservationAt": "2026-12-16T07:38:45.726Z"
   },
   "graphic": {
     "prefix": "GR",
@@ -40,27 +40,27 @@
   },
   "parts": {
     "prefix": "PT",
-    "existingMax": 184,
-    "nextNumber": 185,
+    "existingMax": 185,
+    "nextNumber": 186,
     "digits": 4,
     "sourceOfTruth": "Notion 05｜デザインパーツライブラリ",
-    "lastReservationAt": "2026-11-25T00:10:40.691Z"
+    "lastReservationAt": "2026-12-16T07:38:45.726Z"
   },
   "patterns": {
     "prefix": "PAT",
-    "existingMax": 125,
-    "nextNumber": 126,
+    "existingMax": 127,
+    "nextNumber": 128,
     "digits": 4,
     "sourceOfTruth": "Notion 06｜デザイン原則・パターン",
-    "lastReservationAt": "2026-12-15T12:18:04.543Z"
+    "lastReservationAt": "2026-12-16T07:38:45.725Z"
   },
   "canva": {
     "prefix": "CV",
-    "existingMax": 63,
-    "nextNumber": 64,
+    "existingMax": 64,
+    "nextNumber": 65,
     "digits": 4,
     "sourceOfTruth": "Notion 07｜Canvaリサーチライブラリー",
-    "lastReservationAt": "2026-12-11T07:52:58.319Z"
+    "lastReservationAt": "2026-12-16T07:38:45.726Z"
   },
   "illustrationAc": {
     "prefix": "ILAC",

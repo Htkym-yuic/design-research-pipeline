@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:18:04.543Z",
+  "updatedAt": "2026-12-16T07:38:45.725Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -1317,6 +1317,18 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-11T07:52:58.318Z"
+    },
+    {
+      "id": "CV-0064",
+      "title": "Blue Yellow Beige Minimalist Photo Dump Collage Instagram Post",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAHLnn_Bnjs/1/0/320w-0p85hNActps.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHLnn_Bnjs-blue-yellow-beige-minimalist-photo-dump-collage-instagram-post/",
+      "imageUrl": "https://template.canva.com/EAHLnn_Bnjs/1/0/320w-0p85hNActps.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-16T07:38:45.725Z"
     },
     {
       "id": "GR-0001",
@@ -9736,6 +9748,30 @@
       "reservedAt": "2026-12-15T12:18:04.543Z"
     },
     {
+      "id": "PAT-0126",
+      "title": "NIKKEI KAI プロフェッショナル向け生成AIサービスに見るセクション内の役割集約",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Parts.）",
+      "captureUrl": "https://partsdesign.net/wp-content/uploads/2026/12/nikkeikai_00001.png",
+      "sourceDetailUrl": "https://partsdesign.net/archives/7389",
+      "imageUrl": null,
+      "materialId": "PAT-0126",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-16T07:38:45.725Z"
+    },
+    {
+      "id": "PAT-0127",
+      "title": "Blue Yellow Beige Minimalist Photo Dump Collage Instagram Postに見る反復可能なテンプレート構造",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Canva）",
+      "captureUrl": "https://template.canva.com/EAHLnn_Bnjs/1/0/320w-0p85hNActps.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHLnn_Bnjs-blue-yellow-beige-minimalist-photo-dump-collage-instagram-post/",
+      "imageUrl": null,
+      "materialId": "PAT-0127",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-16T07:38:45.725Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -15333,6 +15369,18 @@
       "reservedAt": "2026-11-25T00:10:40.690Z"
     },
     {
+      "id": "PT-0185",
+      "title": "NIKKEI KAI プロフェッショナル向け生成AIサービス",
+      "mediaType": "Parts",
+      "sourceName": "Parts.",
+      "captureUrl": "https://partsdesign.net/wp-content/uploads/2026/12/nikkeikai_00001.png",
+      "sourceDetailUrl": "https://partsdesign.net/archives/7389",
+      "imageUrl": "https://partsdesign.net/wp-content/uploads/2026/12/nikkeikai_00001.png",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-16T07:38:45.725Z"
+    },
+    {
       "id": "WB-0001",
       "title": "コーディング代行･外注サービスならくまWeb",
       "mediaType": "Web",
@@ -16743,6 +16791,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-15T12:18:04.543Z"
+    },
+    {
+      "id": "WB-0119",
+      "title": "NEW inc.",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://new-design.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/new/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/new_r4bxo_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-16T07:38:45.725Z"
+    },
+    {
+      "id": "WB-0120",
+      "title": "PLANTHINK",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://planthink.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/planthink/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/planthink_mwl2q_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-16T07:38:45.725Z"
     }
   ]
 }
