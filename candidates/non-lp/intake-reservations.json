@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:50:51.675Z",
+  "updatedAt": "2026-12-17T20:13:05.770Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -1329,6 +1329,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-16T07:38:45.725Z"
+    },
+    {
+      "id": "CV-0065",
+      "title": "Feminine Aesthetic Film Frame Photo Collage Instagram Post",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAFX9N0WxaU/3/0/320w-aEQ9eh7etFo.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAFX9N0WxaU-feminine-aesthetic-film-frame-photo-collage-instagram-post/",
+      "imageUrl": "https://template.canva.com/EAFX9N0WxaU/3/0/320w-aEQ9eh7etFo.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-17T20:13:05.770Z"
+    },
+    {
+      "id": "CV-0066",
+      "title": "Passport Photo Size Instagram Post in Blue Black Neo Digital Style",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAHZSIq7dkU/1/0/320w-74lsBlM53og.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHZSIq7dkU-passport-photo-size-instagram-post-in-blue-black-neo-digital-style/",
+      "imageUrl": "https://template.canva.com/EAHZSIq7dkU/1/0/320w-74lsBlM53og.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-17T20:13:05.770Z"
     },
     {
       "id": "GR-0001",
@@ -9784,6 +9808,30 @@
       "reservedAt": "2026-12-16T22:50:51.675Z"
     },
     {
+      "id": "PAT-0129",
+      "title": "Feminine Aesthetic Film Frame Photo Collage Instagram Postに見る反復可能なテンプレート構造",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Canva）",
+      "captureUrl": "https://template.canva.com/EAFX9N0WxaU/3/0/320w-aEQ9eh7etFo.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAFX9N0WxaU-feminine-aesthetic-film-frame-photo-collage-instagram-post/",
+      "imageUrl": null,
+      "materialId": "PAT-0129",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-17T20:13:05.770Z"
+    },
+    {
+      "id": "PAT-0130",
+      "title": "FAIRY TAIL 20周年特設サイトに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://sp.shonenmagazine.com/fairytail20th/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/fairytail-20th/",
+      "imageUrl": null,
+      "materialId": "PAT-0130",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-17T20:13:05.770Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16851,6 +16899,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-16T22:50:51.675Z"
+    },
+    {
+      "id": "WB-0123",
+      "title": "FAIRY TAIL 20周年特設サイト",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://sp.shonenmagazine.com/fairytail20th/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/fairytail-20th/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/fairytail20th_3zpzd_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-17T20:13:05.770Z"
+    },
+    {
+      "id": "WB-0124",
+      "title": "ギョニポ | GOOD FOODS for YOU! | ニッスイ",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.nissui.co.jp/goodfoods_foryou/gyonipo/index.html",
+      "sourceDetailUrl": "https://sankoudesign.com/contentpage/gyonipo/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/gyonipo_x8nsf_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-17T20:13:05.770Z"
     }
   ]
 }
