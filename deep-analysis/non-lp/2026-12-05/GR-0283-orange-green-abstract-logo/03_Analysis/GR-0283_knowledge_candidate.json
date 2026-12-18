@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0283",
+  "media_type": "GR",
+  "title": "オレンジと緑の抽象的なロゴ",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/logo-template-3004",
+    "capture_url": "https://www.design-ac.net/free-template/logo-template-3004",
+    "official_url": "https://www.design-ac.net/free-template/logo-template-3004"
+  },
+  "analysis": {
+    "summary": "ダークネイビー背景にティール系グラデーションの曲線とオレンジ〜黄色のグラデーション円形を重ねた抽象的な渦巻きロゴ。候補タイトルは「オレンジと緑」だが、目視確認した実際の配色はオレンジとティール（青緑）であり、この差異を未確認事項として記録している。",
+    "score": {
+      "visual": 16,
+      "clarity": 14,
+      "originality": 10,
+      "reusability": 16,
+      "learning": 10,
+      "evidence": 4,
+      "total": 70
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "抽象的なブランドロゴとして、先進的・創造的なイメージを印象づけ、社名を記憶させる",
+        "reuse": "ティール×オレンジのグラデーション渦巻きロゴ＋社名＋スロガンの構成",
+        "evidence": "GR-0283_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "ブランドイメージを視覚的に示す主役要素",
+        "reuse": "2色のグラデーションを重ね合わせた渦巻き状の抽象マーク",
+        "evidence": "GR-0283_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "社名を明示し、スロガンで補足する",
+        "reuse": "社名を白、スロガンをマークの一部と同系色にする配色構成",
+        "evidence": "GR-0283_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "該当なし",
+        "reuse": "具象モチーフを含まない、純粋に抽象的な曲線・グラデーションのみで構成する方針",
+        "evidence": "GR-0283_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "ロゴマークのグラデーションを引き立てる土台となる",
+        "reuse": "暗色背景でグラデーションマークの発色を際立たせる配色原則",
+        "evidence": "GR-0283_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "ブランドの視覚的アイデンティティそのものを提供する",
+        "reuse": "ロゴマーク＋社名＋スロガンの三要素構成",
+        "evidence": "GR-0283_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "グラデーションによる洗練された立体感・質感の表現",
+    "暗色背景によるマークの発色の最大化",
+    "具象モチーフに頼らない汎用的な抽象デザイン"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "明るい背景バリエーションがない",
+      "evidence": "ダークネイビー背景のみの提示",
+      "fix": "白・ライトグレー背景のバリエーションを追加する",
+      "effect": "印刷物等への展開のしやすさ向上",
+      "metric": "テンプレート選択率"
+    },
+    {
+      "priority": "P1",
+      "issue": "抽象マークのため業種が伝わらない",
+      "evidence": "具象モチーフが一切ない",
+      "fix": "業種別の活用例（Web制作会社、コンサル等）を併記する",
+      "effect": "導入検討時のイメージのしやすさ向上",
+      "metric": "テンプレート選択率"
+    },
+    {
+      "priority": "P2",
+      "issue": "モノクロ版の提示がない",
+      "evidence": "グラデーションカラー版のみの掲載",
+      "fix": "単色・白黒版のロゴバリエーションを追加する",
+      "effect": "印刷・用途に応じた使い分けが可能になる",
+      "metric": "印刷適性の向上"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "2色のグラデーションを重ね合わせた渦巻き状の抽象マーク",
+      "keep": "2色グラデーションの渦巻き構成",
+      "replace": "配色、形状の細部"
+    },
+    {
+      "id": "C02",
+      "name": "社名を白、スロガンをマークの一部と同系色にする配色構成",
+      "keep": "マーク同系色のスロガン配色",
+      "replace": "具体的な社名・スロガン"
+    },
+    {
+      "id": "C03",
+      "name": "暗色背景でグラデーションマークの発色を際立たせる配色原則",
+      "keep": "暗色背景＋鮮やかなグラデーションの組み合わせ",
+      "replace": "具体的な色相"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「COMPANY」「TAGLINE GOES HERE」のダミーテキスト、ロゴマークの具体的な形状・グラデーション配合",
+    "reusable": "2色グラデーションの渦巻き構成、マーク同系色のスロガン配色、暗色背景＋鮮やかなグラデーションの組み合わせ"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/logo-template-3004",
+      "GR-0283_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}

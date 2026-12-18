@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0281",
+  "media_type": "GR",
+  "title": "くすみカラーでちぎり模様の秋食向けバナー",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/banner-template-16296",
+    "capture_url": "https://www.design-ac.net/free-template/banner-template-16296",
+    "official_url": "https://www.design-ac.net/free-template/banner-template-16296"
+  },
+  "analysis": {
+    "summary": "くすんだモーブ系の背景にちぎり紙風の模様を重ね、四隅に異なる料理写真4点を配置した秋の食フェアバナー。和文趣旨説明＋英字ブランド見出し（autumn food fair）の二層構成と、曜日付き日付レンジ表示＋会場名のフッターで、上品な世界観と実務情報を両立する。",
+    "score": {
+      "visual": 18,
+      "clarity": 17,
+      "originality": 11,
+      "reusability": 18,
+      "learning": 12,
+      "evidence": 7,
+      "total": 83
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "商業施設内の秋の食フェアを訴求し、具体的なメニューイメージを伝える",
+        "reuse": "四隅写真＋ちぎり紙模様＋中央見出し＋日付・会場の情報設計",
+        "evidence": "GR-0281_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "イベントのテーマと名称を示す",
+        "reuse": "和文趣旨説明（上）＋英字ブランド見出し（下）の二層見出し構成",
+        "evidence": "GR-0281_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "開催期間と会場を示す",
+        "reuse": "開始日・終了日を曜日付きでセット表示する日付表記形式＋会場名を画像最下部に配置する構成",
+        "evidence": "GR-0281_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "秋の食フェアで楽しめる具体的なメニューイメージを伝える",
+        "reuse": "四隅に異なる料理写真を配置し、中央の文字情報を囲む構成",
+        "evidence": "GR-0281_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "上品で季節感のある世界観の土台を作る",
+        "reuse": "ちぎり紙風の模様を四隅から重ねる、くすみカラーの上品な装飾手法",
+        "evidence": "GR-0281_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "該当なし（発行者ロゴの代わりに会場名のみを明示）",
+        "reuse": "発行者ロゴの代わりに会場名のみを明示する設計方針",
+        "evidence": "GR-0281_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "4点の料理写真による具体的なメニューイメージの提示",
+    "くすみカラーによる上品な世界観の演出",
+    "開始・終了日をセットで示す明確な日付表記"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "入場料・価格帯の記載がない",
+      "evidence": "画像内に金額の記載なし",
+      "fix": "「入場無料」等の一言を追加する",
+      "effect": "来場へのハードル低下",
+      "metric": "来場者数"
+    },
+    {
+      "priority": "P1",
+      "issue": "主催企業名・問い合わせ先がない",
+      "evidence": "会場名のみで企業名の記載なし",
+      "fix": "主催企業名を小さく追記する",
+      "effect": "ブランド認知の明確化",
+      "metric": "ブランド認知率"
+    },
+    {
+      "priority": "P2",
+      "issue": "営業時間の記載がない",
+      "evidence": "開催日のみで時間帯の記載なし",
+      "fix": "「11:00〜20:00」等の時間帯を追加する",
+      "effect": "来場計画の立てやすさ向上",
+      "metric": "問い合わせ件数の減少"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "四隅写真＋ちぎり紙模様＋中央見出し＋日付・会場の情報設計",
+      "keep": "四隅写真＋ちぎり紙背景＋中央見出しの構成",
+      "replace": "写真内容、会場名、配色"
+    },
+    {
+      "id": "C02",
+      "name": "和文趣旨説明（上）＋英字ブランド見出し（下）の二層見出し構成",
+      "keep": "和文説明＋英字見出しの二層構成",
+      "replace": "具体的な文言"
+    },
+    {
+      "id": "C03",
+      "name": "開始日・終了日を曜日付きでセット表示する日付表記形式＋会場名を画像最下部に配置する構成",
+      "keep": "日付表記形式＋会場名配置の構成",
+      "replace": "具体的な日付・会場名"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "4点の料理写真、具体的な会場名「PLAZA 7F特設会場」、ちぎり紙模様の具体的な形状",
+    "reusable": "四隅写真＋ちぎり紙背景＋中央見出しの構成、和文説明＋英字見出しの二層構成、日付表記形式＋会場名配置の構成"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/banner-template-16296",
+      "GR-0281_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
