@@ -1,0 +1,55 @@
+{
+  "schema_version": "drs-weekly-run-1.0",
+  "run_date": "2026-12-02",
+  "run_mode": "daily_auto_deep_analysis_loop",
+  "scope_note": "日次自動実行（深い分析ループ）。2026-11-19収集分の残り2件GR-0272・GR-0273を処理し2026-11-19収集分を完了。続けて2026-11-20収集分の最も古い候補GR-0274を処理した。",
+  "selected": [
+    {
+      "id": "GR-0272",
+      "title": "ミニマルな縦長ビジネス名刺デザイン",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 73,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    },
+    {
+      "id": "GR-0273",
+      "title": "紫とピンクの正方形のロゴ",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 69,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied",
+      "note": "候補タイトルがGR-0268（2026-11-28分析済み）と同一だが、画像内容は全く異なる別デザイン（ダイヤモンド背景＋白縁取り抽象図形）であることを目視確認し、重複ではないことを確認した上で分析した。"
+    },
+    {
+      "id": "GR-0274",
+      "title": "シニア向け健康講座と体操教室の案内チラシ",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 85,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    }
+  ],
+  "deferred_to_next_run": [
+    {"id": "GR-0275", "title": "秋の本日臨時休業のお知らせポスター", "reservedAt": "2026-11-20T16:34:14.379Z"},
+    {"id": "GR-0276", "title": "灰色ベースにポップなワンポイント効果の入った秋食向けバナー", "reservedAt": "2026-11-20T16:34:14.379Z"},
+    {"id": "GR-0277", "title": "シンプルな横長ビジネス名刺デザイン", "reservedAt": "2026-11-20T16:34:14.379Z"},
+    {"id": "GR-0278", "title": "三角形の不動産ロゴ", "reservedAt": "2026-11-20T16:34:14.379Z"},
+    {"note": "GR-0275〜0278は2026-11-20収集分の残り4件で、次回優先的に処理する。2026-11-21以降の収集分（WB-0093〜、GR-0279〜等）もすべて未着手。2026-09-27〜2026-11-16の間に収集された、まだ深い分析が完了していない可能性のあるGR/WB/PT/BN候補の全量は本セッションでは未監査。"}
+  ],
+  "excluded_out_of_scope": [],
+  "gaps": [
+    "Dropbox正本昇格は未実施（ユーザー確認待ち、絶対にしないことに該当するため）。",
+    "GitHub MCPサーバーが組織単位で廃止されたため、PR作成は`gh api`（REST）経由で継続している。",
+    "Notion更新は、2026-11-13頃から断続的に発生しているコンテナ/ワーカー再起動により本セッションでも複数回中断され続けている。GR-0260〜GR-0274、WB-0091〜WB-0092の17件すべてnotion_status=pendingのまま。環境の安定性を見極めるため、本サイクルも試行を見送った。",
+    "候補の繰り越しバックログは、intake-reservations.json全体で1353件超（2026-09-27収集分から存在）に達しており、1日2〜3件のペースでは到底追いつかない規模まで拡大している。",
+    "PR #18〜#33（2026-10-10〜2026-12-01作成分）はすべてオープンのままマージされておらず、本パイプラインの成果物が1ヶ月半以上レビューされていない可能性が高い。"
+  ],
+  "cbs_production_sync": "not_applied_user_confirmation_required"
+}
