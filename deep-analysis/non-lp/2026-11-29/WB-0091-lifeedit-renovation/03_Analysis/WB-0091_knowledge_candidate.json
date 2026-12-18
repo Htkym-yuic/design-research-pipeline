@@ -1,0 +1,143 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "WB-0091",
+  "media_type": "WB",
+  "title": "Life Edit Renovation | MAJOR SCALE × PICNIC MOTEL",
+  "source": {
+    "source_name": "SANKOU!",
+    "source_detail_url": "https://sankoudesign.com/web/majorscale-lifeeditrenovation/",
+    "capture_url": "https://major-scale.jp/life-edit-renovation/",
+    "official_url": "https://major-scale.jp/life-edit-renovation/"
+  },
+  "analysis": {
+    "summary": "不動産会社とライフスタイルブランドの協業プロジェクトサイト。完成済みリノベーション物件の購入とフルリノベーション依頼という2つの事業導線を、暮らしの場面起点のFeature紹介とアーチ型コンセプトパネルで統一感を持たせて提示する。Feature写真領域はフルページ画像内で空白のため内容未確認。",
+    "score": {
+      "visual": 17,
+      "clarity": 16,
+      "originality": 12,
+      "reusability": 17,
+      "learning": 13,
+      "evidence": 7,
+      "total": 82
+    },
+    "units": [
+      {
+        "name": "ファーストビュー",
+        "role": "ブランドの世界観とプロジェクト名を一瞬で印象づける",
+        "reuse": "全幅写真＋ブランド連名＋大型タイトルという1枚完結型のブランドFV、SPのタブ型アンカーナビ",
+        "evidence": "WB-0091_SITE_PC_full.pngおよびWB-0091_SITE_SP_full.pngの目視確認"
+      },
+      {
+        "name": "ナビゲーション",
+        "role": "発行主体を示す最小限のブランディング要素として機能する",
+        "reuse": "最小限のロゴ表示のみに絞ったナビゲーション（プロジェクト単体訴求サイト向け）",
+        "evidence": "WB-0091_SITE_PC_full.pngおよびWB-0091_SITE_SP_full.pngの目視確認"
+      },
+      {
+        "name": "主要コンテンツ",
+        "role": "プロジェクトの背景・コンセプトと具体的な物件事例を通じて提供価値を伝える",
+        "reuse": "アーチ型コンセプトパネル、物件概要＋キャッチコピーの型、Feature単位の物件紹介フォーマット、SPでのカルーセル化",
+        "evidence": "WB-0091_SITE_PC_full.pngおよびWB-0091_SITE_SP_full.pngの目視確認"
+      },
+      {
+        "name": "証拠・事例",
+        "role": "物件の信頼性・具体性を裏付ける詳細データを提示する",
+        "reuse": "物件情報テーブル＋リノベーション内容リスト＋家具・備品一覧という3層の詳細情報構成、SPでのアコーディオン化",
+        "evidence": "WB-0091_SITE_PC_full.pngおよびWB-0091_SITE_SP_full.pngの目視確認"
+      },
+      {
+        "name": "問い合わせ・コンバージョン",
+        "role": "2つの異なるサービスそれぞれへの問い合わせを促す",
+        "reuse": "サービスごとに専用の見出し＋本文＋行動喚起文を用意する2系統CTA構成",
+        "evidence": "WB-0091_SITE_PC_full.pngおよびWB-0091_SITE_SP_full.pngの目視確認"
+      },
+      {
+        "name": "フッター",
+        "role": "ブランドの再掲と関連サイトへの導線、著作権表示を示す",
+        "reuse": "FVのブランディング要素をフッターで再現する構成、矢印アイコン付きの外部リンク表記",
+        "evidence": "WB-0091_SITE_PC_full.pngおよびWB-0091_SITE_SP_full.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "暮らしの場面を起点にしたFeature紹介で物件を具体的にイメージさせる",
+    "アーチ型コンセプトパネルによる独自の世界観演出",
+    "物件情報テーブルの網羅性による信頼形成"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "CTAボタンの視認性・遷移先が不明確",
+      "evidence": "画像内でボタン要素が確認できず文章表現のみ",
+      "fix": "明確なCTAボタン（色・形状）を各問い合わせ訴求の直下に配置する",
+      "effect": "問い合わせ転換率の向上",
+      "metric": "問い合わせフォーム到達率"
+    },
+    {
+      "priority": "P1",
+      "issue": "物件実績がvol.1のみで実績の広がりが見えない",
+      "evidence": "本画面内で他の物件事例が確認できない",
+      "fix": "過去の施工事例・物件一覧へのリンクを追加する",
+      "effect": "ブランドへの信頼感向上",
+      "metric": "事例一覧ページの閲覧率"
+    },
+    {
+      "priority": "P2",
+      "issue": "グローバルナビゲーションがなく回遊性が低い",
+      "evidence": "ロゴ以外のナビ要素が確認できない",
+      "fix": "ページ内アンカーナビ（SP同様の仕組み）をPCにも追加する",
+      "effect": "ページ内回遊・滞在時間の向上",
+      "metric": "スクロール到達率"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "アーチ型コンセプトパネル＋和文英文併記のコンセプト説明",
+      "keep": "アーチ型パネルの形状＋テキスト配置",
+      "replace": "具体的なコンセプト文言・配色"
+    },
+    {
+      "id": "C02",
+      "name": "Feature単位（場面見出し＋本文＋写真）の物件紹介フォーマット",
+      "keep": "場面見出し＋本文の構成、SPカルーセル化",
+      "replace": "具体的な物件・写真・コピー"
+    },
+    {
+      "id": "C03",
+      "name": "物件情報テーブル＋リノベーション内容＋家具一覧の3層詳細情報構成",
+      "keep": "3層構成＋SPアコーディオン化",
+      "replace": "具体的な物件データ・ブランド名"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「MAJOR SCALE」「PICNIC MOTEL」「Life Edit Renovation」のブランド名・ロゴ、「広尾マンション403」の物件情報、Feature本文の具体的なコピー、家具ブランド名、物件写真・室内写真",
+    "reusable": "アーチ型コンセプトパネルの構造、Feature単位の物件紹介フォーマット、3層の詳細情報構成とSPアコーディオン化、FVブランディングのフッター再現"
+  },
+  "evidence": {
+    "files": [
+      "https://major-scale.jp/life-edit-renovation/",
+      "WB-0091_SITE_PC_full.png",
+      "WB-0091_SITE_SP_full.png",
+      "WB-0091_elementor_brain_implementation.png"
+    ],
+    "unknowns": [
+      "section_index_not_generated_separately",
+      "content_detail_unverified",
+      "asset_license_unverified"
+    ]
+  },
+  "implementationBlueprint": {
+    "status": "reviewed_pending_dropbox_sync",
+    "path": "04_Implementation_Blueprint/elementor-blueprint.json",
+    "diagram": "04_Implementation_Blueprint/WB-0091_elementor_brain_implementation.png",
+    "notionDiagram": "04_Implementation_Blueprint/WB-0091_elementor_brain_implementation_notion.jpg",
+    "guide": "04_Implementation_Blueprint/WB-0091_elementor_blueprint.md",
+    "note": "29章分析で確定した実際のSection構成に基づきsections y/heightを更新した確定版。Feature写真領域は画像欠落のため推定区切り。Dropboxへの同期は未実施。"
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
