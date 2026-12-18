@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:13:05.770Z",
+  "updatedAt": "2026-12-18T20:05:54.495Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9832,6 +9832,30 @@
       "reservedAt": "2026-12-17T20:13:05.770Z"
     },
     {
+      "id": "PAT-0131",
+      "title": "開けて楽しい、食べておいしい。 | きびだんごの山方永寿堂に見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://www.eijudo.co.jp/lp/standard/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/yamagataeijudo-kibidango/",
+      "imageUrl": null,
+      "materialId": "PAT-0131",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-18T20:05:54.495Z"
+    },
+    {
+      "id": "PAT-0132",
+      "title": "(ふつうの)ショップに見るセクション内の役割集約",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Parts.）",
+      "captureUrl": "https://partsdesign.net/wp-content/uploads/2026/12/futsuno_00002.png",
+      "sourceDetailUrl": "https://partsdesign.net/archives/7416",
+      "imageUrl": null,
+      "materialId": "PAT-0132",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-18T20:05:54.495Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -15441,6 +15465,30 @@
       "reservedAt": "2026-12-16T07:38:45.725Z"
     },
     {
+      "id": "PT-0186",
+      "title": "(ふつうの)ショップ",
+      "mediaType": "Parts",
+      "sourceName": "Parts.",
+      "captureUrl": "https://partsdesign.net/wp-content/uploads/2026/12/futsuno_00002.png",
+      "sourceDetailUrl": "https://partsdesign.net/archives/7416",
+      "imageUrl": "https://partsdesign.net/wp-content/uploads/2026/12/futsuno_00002.png",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-18T20:05:54.495Z"
+    },
+    {
+      "id": "PT-0187",
+      "title": "Solvvy株式会社",
+      "mediaType": "Parts",
+      "sourceName": "Parts.",
+      "captureUrl": "https://partsdesign.net/wp-content/uploads/2026/12/solvvy_2_00008.png",
+      "sourceDetailUrl": "https://partsdesign.net/archives/7351",
+      "imageUrl": "https://partsdesign.net/wp-content/uploads/2026/12/solvvy_2_00008.png",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-18T20:05:54.495Z"
+    },
+    {
       "id": "WB-0001",
       "title": "コーディング代行･外注サービスならくまWeb",
       "mediaType": "Web",
@@ -16923,6 +16971,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-17T20:13:05.770Z"
+    },
+    {
+      "id": "WB-0125",
+      "title": "開けて楽しい、食べておいしい。 | きびだんごの山方永寿堂",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.eijudo.co.jp/lp/standard/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/yamagataeijudo-kibidango/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/yamagataeijudokibidango_gd727_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-18T20:05:54.495Z"
+    },
+    {
+      "id": "WB-0126",
+      "title": "共栄木材",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.kyoei-lumber.co.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/kyoeilumber/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/kyoeilumber_7ovcm_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-18T20:05:54.495Z"
     }
   ]
 }
