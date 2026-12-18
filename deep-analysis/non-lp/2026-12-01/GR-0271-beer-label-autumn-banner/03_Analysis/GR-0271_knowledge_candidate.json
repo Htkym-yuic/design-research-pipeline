@@ -1,0 +1,133 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0271",
+  "media_type": "GR",
+  "title": "ビールラベル的な秋食向けバナー",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/banner-template-16298",
+    "capture_url": "https://www.design-ac.net/free-template/banner-template-16298",
+    "official_url": "https://www.design-ac.net/free-template/banner-template-16298"
+  },
+  "analysis": {
+    "summary": "ビールボトルのラベルを模したスキャロップ型バッジに「秋呑」を大きく配置し、円形の料理・ビール写真と手書き風の呼びかけコピーを組み合わせた秋季飲食キャンペーンバナー。発行主体・対象商品の記載はなく、日付もプレースホルダーのまま。",
+    "score": {
+      "visual": 16,
+      "clarity": 14,
+      "originality": 10,
+      "reusability": 17,
+      "learning": 11,
+      "evidence": 7,
+      "total": 75
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "秋の飲食・飲酒キャンペーンへの興味を喚起する",
+        "reuse": "円形写真（左）＋ラベル型バッジ（中央）＋手書き風コピー＋矢印（右）の三分割構成",
+        "evidence": "GR-0271_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "キャンペーンの核心訴求を一つの視覚的な塊として提示する",
+        "reuse": "ビールラベル型（スキャロップ輪郭）のバッジに見出し・アクセント・英字ラベルを縦に積む構成",
+        "evidence": "GR-0271_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "キャンペーン期間を示し親しみやすい呼びかけで行動を促す",
+        "reuse": "ラベル内の期間表記＋バッジ外の手書き風呼びかけコピー＋矢印という組み合わせ",
+        "evidence": "GR-0271_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "食欲・飲酒欲求を視覚的に喚起する",
+        "reuse": "円形マスクによる複数写真の縦積み配置",
+        "evidence": "GR-0271_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "バッジと写真を引き立てる中立的な土台となる",
+        "reuse": "中立色の背景に彩度の高いバッジを配置するコントラスト設計",
+        "evidence": "GR-0271_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "該当なし（発行主体の記載が画像内に確認できない）",
+        "reuse": "該当なし",
+        "evidence": "GR-0271_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "ビールラベル型バッジで商材（お酒）を直感的に伝える",
+    "円形写真で食欲・飲酒欲求を喚起",
+    "手書き風コピーで親しみやすさを演出"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "発行主体の記載が一切ない",
+      "evidence": "画像内に店舗名・ブランド名の記載なし",
+      "fix": "店舗名・ロゴを小さく追加する",
+      "effect": "どの店舗のキャンペーンか明確になる",
+      "metric": "来店数・問い合わせ数"
+    },
+    {
+      "priority": "P1",
+      "issue": "日付がプレースホルダーのまま",
+      "evidence": "「0000.00.00 FRI - 00 TUE」の未入力表示",
+      "fix": "実際のキャンペーン期間を明記する",
+      "effect": "広告としての実用性確保",
+      "metric": "キャンペーン認知率"
+    },
+    {
+      "priority": "P2",
+      "issue": "対象商品・価格帯が不明",
+      "evidence": "画像内に具体的な商品情報がない",
+      "fix": "対象メニューや割引率を一言追加する",
+      "effect": "来店前の期待値形成",
+      "metric": "クリック率"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "ビールラベル型バッジに見出し・アクセント・英字ラベルを縦に積む構成",
+      "keep": "ラベル型バッジの輪郭＋縦積み構成",
+      "replace": "具体的なコピー・配色"
+    },
+    {
+      "id": "C02",
+      "name": "円形マスクによる複数写真の縦積み配置",
+      "keep": "円形マスク＋縦積み配置",
+      "replace": "具体的な写真"
+    },
+    {
+      "id": "C03",
+      "name": "中立色の背景に彩度の高いバッジを配置するコントラスト設計",
+      "keep": "背景とバッジの彩度差",
+      "replace": "具体的な配色"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "具体的な料理写真、ラベル型バッジの輪郭形状の正確な比率",
+    "reusable": "ビールラベル型バッジの縦積み構成、円形マスクによる写真の縦積み配置、中立背景とバッジのコントラスト設計"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/banner-template-16298",
+      "GR-0271_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}

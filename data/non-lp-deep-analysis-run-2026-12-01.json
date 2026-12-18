@@ -1,0 +1,53 @@
+{
+  "schema_version": "drs-weekly-run-1.0",
+  "run_date": "2026-12-01",
+  "run_mode": "daily_auto_deep_analysis_loop",
+  "scope_note": "日次自動実行（深い分析ループ）。2026-11-19収集分の候補のうち予約日時が最も古い3件（いずれもグラフィック）GR-0269・GR-0270・GR-0271を処理した。",
+  "selected": [
+    {
+      "id": "GR-0269",
+      "title": "親子と大人向け講座のイベント案内チラシ",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 79,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    },
+    {
+      "id": "GR-0270",
+      "title": "秋の臨時休業のお知らせポスター",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 74,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    },
+    {
+      "id": "GR-0271",
+      "title": "ビールラベル的な秋食向けバナー",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 75,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied",
+      "note": "発行主体（店舗名・ブランド名）の記載が画像内に一切なく、汎用的なキャンペーンテンプレートとしての性格が強いことを明記して分析した。"
+    }
+  ],
+  "deferred_to_next_run": [
+    {"id": "GR-0272", "title": "ミニマルな縦長ビジネス名刺デザイン", "reservedAt": "2026-11-19T16:18:04.792Z"},
+    {"id": "GR-0273", "title": "紫とピンクの正方形のロゴ", "reservedAt": "2026-11-19T16:18:04.792Z"},
+    {"note": "GR-0272・GR-0273は2026-11-19収集分の残り2件で、次回優先的に処理する。2026-11-20以降の収集分（GR-0274〜、WB-0093〜等）、2026-11-21〜12-01の新規収集分（GR-0279〜GR-0292等）もすべて未着手。2026-09-27〜2026-11-16の間に収集された、まだ深い分析が完了していない可能性のあるGR/WB/PT/BN候補の全量は本セッションでは未監査。"}
+  ],
+  "excluded_out_of_scope": [],
+  "gaps": [
+    "Dropbox正本昇格は未実施（ユーザー確認待ち、絶対にしないことに該当するため）。",
+    "GitHub MCPサーバーが組織単位で廃止されたため、PR作成は`gh api`（REST）経由で継続している。",
+    "Notion更新は、2026-11-13頃から断続的に発生しているコンテナ/ワーカー再起動により本セッションでも複数回中断され続けている。GR-0260〜GR-0271、WB-0091〜WB-0092の14件すべてnotion_status=pendingのまま。環境の安定性を見極めるため、本サイクルも試行を見送った。",
+    "候補の繰り越しバックログは、intake-reservations.json全体で1353件超（2026-09-27収集分から存在）に達しており、1日2〜3件のペースでは到底追いつかない規模まで拡大している。",
+    "PR #18〜#32（2026-10-10〜2026-11-30作成分）はすべてオープンのままマージされておらず、本パイプラインの成果物が1ヶ月半以上レビューされていない可能性が高い。"
+  ],
+  "cbs_production_sync": "not_applied_user_confirmation_required"
+}
