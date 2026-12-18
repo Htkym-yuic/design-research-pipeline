@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0267",
+  "media_type": "GR",
+  "title": "おしゃれな横長ビジネス名刺デザイン",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/business-card-template-29015",
+    "capture_url": "https://www.design-ac.net/free-template/business-card-template-29015",
+    "official_url": "https://www.design-ac.net/free-template/business-card-template-29015"
+  },
+  "analysis": {
+    "summary": "上半分を占める重なり合うオリーブグリーンの円形装飾の中に氏名を白抜きで配置し、下半分は会社名・連絡先6項目を整然と並べる名刺デザイン。候補タイトルは「横長」だが掲載画像自体は縦長フォーマットで提供されている点を明記。",
+    "score": {
+      "visual": 16,
+      "clarity": 15,
+      "originality": 9,
+      "reusability": 17,
+      "learning": 11,
+      "evidence": 7,
+      "total": 75
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "氏名・肩書・会社名・連絡先を印象的かつ整然と伝える",
+        "reuse": "重なり合う円形装飾＋氏名＋肩書＋連絡先ブロックの上下2分割配置",
+        "evidence": "GR-0267_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "発行主体（個人）の氏名と肩書を示す",
+        "reuse": "肩書（小）＋氏名・和文（大）＋氏名・ローマ字（小）の三段構成",
+        "evidence": "GR-0267_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "発行主体（会社）と具体的な連絡手段を提供する",
+        "reuse": "会社名＋6項目連絡先ブロックの縦並び構成",
+        "evidence": "GR-0267_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "該当なし（写真・イラスト要素は使用されていない）",
+        "reuse": "幾何学装飾のみで構成するミニマルな名刺の原則",
+        "evidence": "GR-0267_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "視覚的インパクトと柔らかい印象を作る",
+        "reuse": "塗りつぶし円形（上半分）＋輪郭線のみの円弧（下半分）という強弱のある装飾構成",
+        "evidence": "GR-0267_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "名刺デザインの完成イメージを示す",
+        "reuse": "円形装飾＋氏名＋会社情報という名刺デザインの基本構成",
+        "evidence": "GR-0267_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "重なり合う円形装飾で強い第一印象を作る",
+    "氏名を和文・ローマ字の2段で表記し国内外に配慮",
+    "連絡先6項目を網羅し実務的"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "業種・取扱サービスの記載がない",
+      "evidence": "「肩書〇〇〇」のみで具体的な業務内容が不明",
+      "fix": "具体的な職種・サービス内容を明記する",
+      "effect": "初対面での業務理解の促進",
+      "metric": "会話のきっかけ増加"
+    },
+    {
+      "priority": "P1",
+      "issue": "ロゴ・ブランド要素がない",
+      "evidence": "カード内にロゴ図版が確認できない",
+      "fix": "会社ロゴを小さく配置する",
+      "effect": "ブランド認知の強化",
+      "metric": "再来店・再連絡率"
+    },
+    {
+      "priority": "P2",
+      "issue": "実際の名刺の縦横比が不明確",
+      "evidence": "掲載画像が縦長でタイトルは「横長」表記",
+      "fix": "印刷用の正しい仕様（縦横比）を別途確認する",
+      "effect": "発注時の仕様誤解防止",
+      "metric": "発注後の修正依頼件数"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "重なり合う円形装飾＋氏名＋肩書＋連絡先ブロックの上下2分割配置",
+      "keep": "上下2分割の構成原則",
+      "replace": "具体的な配色・氏名・会社情報"
+    },
+    {
+      "id": "C02",
+      "name": "肩書（小）＋氏名・和文（大）＋氏名・ローマ字（小）の三段構成",
+      "keep": "三段の文字サイズ階層",
+      "replace": "具体的な氏名・肩書"
+    },
+    {
+      "id": "C03",
+      "name": "塗りつぶし円形（上半分）＋輪郭線のみの円弧（下半分）という強弱のある装飾構成",
+      "keep": "強弱のある装飾の配置原則",
+      "replace": "具体的な配色・円の比率"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「名刺太郎」「〇〇〇会社」等の氏名・会社名プレースホルダー、具体的な住所・連絡先情報、円形の具体的な配色・重なり比率",
+    "reusable": "上下2分割の名刺レイアウト構成、三段の氏名表記階層、強弱のある幾何学装飾の構成原則"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/business-card-template-29015",
+      "GR-0267_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}

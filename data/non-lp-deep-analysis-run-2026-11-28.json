@@ -1,0 +1,52 @@
+{
+  "schema_version": "drs-weekly-run-1.0",
+  "run_date": "2026-11-28",
+  "run_mode": "daily_auto_deep_analysis_loop",
+  "scope_note": "日次自動実行（深い分析ループ）。2026-11-18収集分の候補のうち予約日時が最も古い3件（いずれもグラフィック）GR-0266・GR-0267・GR-0268を処理した。",
+  "selected": [
+    {
+      "id": "GR-0266",
+      "title": "黄色ベースの華やかな秋食向けバナー",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 77,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    },
+    {
+      "id": "GR-0267",
+      "title": "おしゃれな横長ビジネス名刺デザイン",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 75,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied",
+      "note": "候補タイトルは「横長」だが、収集された掲載画像自体は242x400pxの縦長フォーマットであり、実際の名刺本体の縦横比は本画像のみからは断定できないことを分析内で明記した。"
+    },
+    {
+      "id": "GR-0268",
+      "title": "紫とピンクの正方形のロゴ",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 68,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    }
+  ],
+  "deferred_to_next_run": [
+    {"id": "WB-0091", "title": "Life Edit Renovation | MAJOR SCALE × PICNIC MOTEL", "reservedAt": "2026-11-18T16:26:18.551Z"},
+    {"id": "WB-0092", "title": "Tokyo Sky Corridor（KK線）『Roof Park Art Fes 2026』", "reservedAt": "2026-11-18T16:26:18.551Z"},
+    {"note": "WB-0091・WB-0092は2026-11-18収集分の最後の残りで、次回はWeb候補としてElementorブループリント作成工程を伴う。2026-11-19以降の収集分（GR-0269〜、WB-0093〜等）、2026-11-21〜28の新規収集分（GR-0279〜GR-0292等）もすべて未着手。2026-09-27〜2026-11-16の間に収集された、まだ深い分析が完了していない可能性のあるGR/WB/PT/BN候補の全量は本セッションでは未監査。"}
+  ],
+  "excluded_out_of_scope": [],
+  "gaps": [
+    "Dropbox正本昇格は未実施（ユーザー確認待ち、絶対にしないことに該当するため）。",
+    "Notion更新は、2026-11-13頃から断続的に発生しているコンテナ/ワーカー再起動により本セッションでも複数回中断され続けている。GR-0260〜GR-0268の9件すべてnotion_status=pendingのまま。前回サイクル(2026-11-27)以降、環境の安定性を見極めるため試行を一時見送っている。",
+    "候補の繰り越しバックログは、intake-reservations.json全体で1353件超（2026-09-27収集分から存在）に達しており、1日2〜3件のペースでは到底追いつかない規模まで拡大している。本セッションでは2026-11-17〜19収集分の範囲内でのみ処理を継続しており、それ以前（2026-09-27〜2026-11-16）の収集分でまだ未分析のものが残っている可能性を排除できていない。",
+    "PR #18〜#29（2026-10-10〜2026-11-27作成分）はすべてオープンのままマージされておらず、本パイプラインの成果物が1ヶ月半以上レビューされていない可能性が高い。"
+  ],
+  "cbs_production_sync": "not_applied_user_confirmation_required"
+}
