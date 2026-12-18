@@ -1,0 +1,30 @@
+{
+  "schema_version": "drs-deep-1.0",
+  "id": "GR-0276",
+  "mode": "analysis",
+  "selected_for_deep_analysis": true,
+  "selection_reason": "2026-11-20収集分の候補のうち予約日時が古く、グレー×黄色の配色対比と対角配置構成が他の秋季バナー候補と差別化された再利用価値を持つため選定した。",
+  "checks": {
+    "first_line": "Yes",
+    "chapters": "Yes",
+    "unit_headings": "Yes",
+    "unit_fields": "Yes",
+    "image_slots": "Yes",
+    "image_evidence": "Yes",
+    "candidate_parity": "Yes",
+    "rights": "Yes",
+    "unknowns": "Yes",
+    "sources": "Yes",
+    "run_record": "Yes",
+    "analysis_complete": "Yes"
+  },
+  "notion": {
+    "status": "pending",
+    "page_url": null
+  },
+  "dropbox": {
+    "status": "not_promoted_user_confirmation_required",
+    "path": "/design/Design_Research_Library/Graphic_Research_Library/99_Needs_Review/2026-11-21/daily-intake/GR-0276"
+  },
+  "cbs": "not_synced_user_approval_required"
+}
