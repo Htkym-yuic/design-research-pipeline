@@ -1,0 +1,34 @@
+{
+  "schema_version": "drs-deep-1.0",
+  "id": "WB-0092",
+  "mode": "analysis",
+  "selected_for_deep_analysis": true,
+  "selection_reason": "2026-11-18収集分の最後に残った候補。象徴的な発光モチーフの一貫性とチケット・アクセス情報の網羅性が、イベント公式サイトの構成として再利用価値が高いため選定した。",
+  "checks": {
+    "first_line": "Yes",
+    "chapters": "Yes",
+    "unit_headings": "Yes",
+    "unit_fields": "Yes",
+    "image_slots": "Yes",
+    "image_evidence": "Yes",
+    "candidate_parity": "Yes",
+    "rights": "Yes",
+    "unknowns": "Yes",
+    "sources": "Yes",
+    "run_record": "Yes",
+    "analysis_complete": "Yes"
+  },
+  "notion": {
+    "status": "pending",
+    "page_url": null
+  },
+  "dropbox": {
+    "status": "not_promoted_user_confirmation_required",
+    "path": "/design/Design_Research_Library/Web_Research_Library/99_Needs_Review/2026-11-19/daily-intake/WB-0092"
+  },
+  "implementation_blueprint": {
+    "status": "reviewed_pending_dropbox_sync",
+    "note": "29章分析で確定したSection構成(10区分)に基づきsections y/heightを更新した確定版PNG/JPG/JSONを04_Implementation_Blueprintに作成。Roof Park Projectセクションは低コントラスト表示のため推定区切り。"
+  },
+  "cbs": "not_synced_user_approval_required"
+}
