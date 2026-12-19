@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:05:54.495Z",
+  "updatedAt": "2026-12-19T19:35:06.704Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9856,6 +9856,18 @@
       "reservedAt": "2026-12-18T20:05:54.495Z"
     },
     {
+      "id": "PAT-0133",
+      "title": "Teaflex 公式サイト | 機能性ウェルネスティーに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://teaflex.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/teaflex-jp/",
+      "imageUrl": null,
+      "materialId": "PAT-0133",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-19T19:35:06.704Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -16995,6 +17007,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-18T20:05:54.495Z"
+    },
+    {
+      "id": "WB-0127",
+      "title": "Teaflex 公式サイト | 機能性ウェルネスティー",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://teaflex.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/teaflex-jp/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/teaflex_yi5fg_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-19T19:35:06.704Z"
+    },
+    {
+      "id": "WB-0128",
+      "title": "スタンスラジオ | 福岡のデザイン会社スタンスのPodcast",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://radio.stans.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/stansradio/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/stansradio_tbrua_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-19T19:35:06.704Z"
     }
   ]
 }

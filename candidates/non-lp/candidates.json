@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-18T20:05:54.495Z",
-  "candidateCount": 6,
+  "collectedAt": "2026-12-19T19:35:06.704Z",
+  "candidateCount": 3,
   "candidates": [
     {
-      "id": "WB-0125",
+      "id": "WB-0127",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "開けて楽しい、食べておいしい。 | きびだんごの山方永寿堂",
-      "captureUrl": "https://www.eijudo.co.jp/lp/standard/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/yamagataeijudokibidango_gd727_t-400x350.jpg",
+      "title": "Teaflex 公式サイト | 機能性ウェルネスティー",
+      "captureUrl": "https://teaflex.jp/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/teaflex_yi5fg_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/yamagataeijudo-kibidango/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/teaflex-jp/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "開けて楽しい、食べておいしい。 | きびだんごの山方永寿堂",
+        "alt": "Teaflex 公式サイト | 機能性ウェルネスティー",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0126",
+      "id": "WB-0128",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "共栄木材",
-      "captureUrl": "https://www.kyoei-lumber.co.jp/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/kyoeilumber_7ovcm_t-400x350.jpg",
+      "title": "スタンスラジオ | 福岡のデザイン会社スタンスのPodcast",
+      "captureUrl": "https://radio.stans.jp/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/stansradio_tbrua_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/kyoeilumber/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/stansradio/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,79 +49,27 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "共栄木材",
+        "alt": "スタンスラジオ | 福岡のデザイン会社スタンスのPodcast",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PT-0186",
-      "status": "candidate",
-      "mediaType": "Parts",
-      "sourceKey": "parts",
-      "title": "(ふつうの)ショップ",
-      "captureUrl": "https://partsdesign.net/wp-content/uploads/2026/12/futsuno_00002.png",
-      "imageUrl": "https://partsdesign.net/wp-content/uploads/2026/12/futsuno_00002.png",
-      "landingUrl": null,
-      "sourceName": "Parts.",
-      "sourceUrl": "https://partsdesign.net/",
-      "sourceDetailUrl": "https://partsdesign.net/archives/7416",
-      "library": "Parts_Research_Library",
-      "notionEnv": "NOTION_PARTS_DATA_SOURCE_ID",
-      "saveImage": true,
-      "materialId": null,
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "width": 1676,
-        "height": 833,
-        "alt": null,
-        "subtype": null,
-        "subtypeLabel": null
-      }
-    },
-    {
-      "id": "PT-0187",
-      "status": "candidate",
-      "mediaType": "Parts",
-      "sourceKey": "parts",
-      "title": "Solvvy株式会社",
-      "captureUrl": "https://partsdesign.net/wp-content/uploads/2026/12/solvvy_2_00008.png",
-      "imageUrl": "https://partsdesign.net/wp-content/uploads/2026/12/solvvy_2_00008.png",
-      "landingUrl": null,
-      "sourceName": "Parts.",
-      "sourceUrl": "https://partsdesign.net/",
-      "sourceDetailUrl": "https://partsdesign.net/archives/7351",
-      "library": "Parts_Research_Library",
-      "notionEnv": "NOTION_PARTS_DATA_SOURCE_ID",
-      "saveImage": true,
-      "materialId": null,
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "width": 1672,
-        "height": 1269,
-        "alt": null,
-        "subtype": null,
-        "subtypeLabel": null
-      }
-    },
-    {
-      "id": "PAT-0131",
+      "id": "PAT-0133",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "開けて楽しい、食べておいしい。 | きびだんごの山方永寿堂に見るPC・SPの情報優先順位",
-      "captureUrl": "https://www.eijudo.co.jp/lp/standard/",
+      "title": "Teaflex 公式サイト | 機能性ウェルネスティーに見るPC・SPの情報優先順位",
+      "captureUrl": "https://teaflex.jp/",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/yamagataeijudo-kibidango/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/teaflex-jp/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0131",
+      "materialId": "PAT-0133",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -134,40 +82,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0125"
-        ]
-      }
-    },
-    {
-      "id": "PAT-0132",
-      "status": "candidate",
-      "mediaType": "Pattern",
-      "sourceKey": "patterns",
-      "title": "(ふつうの)ショップに見るセクション内の役割集約",
-      "captureUrl": "https://partsdesign.net/wp-content/uploads/2026/12/futsuno_00002.png",
-      "imageUrl": null,
-      "landingUrl": null,
-      "sourceName": "日次収集から抽出（Parts.）",
-      "sourceUrl": "https://partsdesign.net/",
-      "sourceDetailUrl": "https://partsdesign.net/archives/7416",
-      "library": "Pattern_Research_Library",
-      "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
-      "saveImage": false,
-      "materialId": "PAT-0132",
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "collectionMode": "derived_pattern",
-        "patternType": "構成",
-        "targetMedia": [
-          "Parts",
-          "Web",
-          "LP"
-        ],
-        "rule": "一つのセクション内で見出し・説明・証拠・行動導線の役割を整理し、他案件へ転用可能な単位として捉える。",
-        "cautions": "切り出し範囲が広すぎないか、前後セクションへの依存がないかを確認する。",
-        "evidenceIds": [
-          "PT-0186"
+          "WB-0127"
         ]
       }
     }
@@ -176,14 +91,17 @@
     {
       "key": "banner",
       "sourceName": "バナー広場",
-      "status": "failed",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://banner-hiroba.com/\", waiting until \"domcontentloaded\"\n"
+      "status": "collected",
+      "found": 48,
+      "accepted": 0,
+      "reason": null,
+      "diagnostic": null
     },
     {
       "key": "web",
       "sourceName": "SANKOU!",
       "status": "collected",
-      "found": 30,
+      "found": 27,
       "accepted": 2,
       "reason": null,
       "diagnostic": null
@@ -268,7 +186,7 @@
       "sourceName": "Parts.",
       "status": "collected",
       "found": 180,
-      "accepted": 2,
+      "accepted": 0,
       "reason": null,
       "diagnostic": null
     },
@@ -276,7 +194,7 @@
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 31,
+      "found": 41,
       "accepted": 0,
       "reason": null,
       "diagnostic": null
@@ -289,7 +207,7 @@
       "accepted": 0,
       "reason": "対象画像を取得できませんでした。次回再試行します。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E5%8C%BB%E7%99%82",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E4%BB%8B%E8%AD%B7",
         "title": "サービス停止のお知らせ | ACworks",
         "bodyPreview": "現在、運営サイトを一時停止しております。 平素より弊社サービスをご利用いただき、誠にありがとうございます。 12月2日より実施しております緊急メンテナンスにつきまして、 安全にサービスを再開するための対応に引き続き時間を要しており、運営サイトの一時停止を継続させていただいております。当該メンテナンスは、第三者による不正アクセスとこれに伴う個人情報の漏えいに起因するものです。 お客様におかれましては、多大なるご不便とご迷惑をおかけしておりますこと、深くお詫び申し上げます。 12月16日（水）11:00 発表 ■今後の見通しについて 安全性の確認を優先するため、一部の機能を制限しながら、段階的に復旧いたします。 来週中を目処に、第一段階として ・イラストACの検索、ダウンロードを中心とした一部機能の復旧 を予定しております。 再開日時および詳細につきましては、確定し次第、改めてお知らせいたします。 本件の詳細はこちらをご確認ください。",
         "figureCount": 0,
@@ -299,24 +217,24 @@
     {
       "key": "photoAc",
       "sourceName": "写真AC",
-      "status": "unavailable",
+      "status": "blocked",
       "found": 0,
       "accepted": 0,
-      "reason": "対象画像を取得できませんでした。次回再試行します。",
+      "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E5%8C%BB%E7%99%82",
-        "title": "Let's confirm you are human",
-        "bodyPreview": "Let's confirm you are human Complete the security check before continuing. This step verifies that you are not a bot, which helps to protect your account and prevent spam. Begin Select language العربية Čeština Dansk Deutsch English Español Français Bahasa Indonesia Italiano 日本語 한국어 Nederlands Polski Português Svenska ไทย Türkçe 中文 Apply",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E4%BB%8B%E8%AD%B7",
+        "title": "ERROR: The request could not be satisfied",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: DDNvN-AsfQDgT6OX0pYYzbcqqTWw8g8pfPDZxHNDM8F23",
         "figureCount": 0,
-        "imageCount": 3
+        "imageCount": 0
       }
     },
     {
       "key": "patterns",
       "sourceName": "日次収集から抽出",
       "status": "collected",
-      "found": 2,
-      "accepted": 2,
+      "found": 1,
+      "accepted": 1,
       "reason": null,
       "diagnostic": null
     }
