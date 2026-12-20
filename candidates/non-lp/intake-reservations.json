@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:35:06.704Z",
+  "updatedAt": "2026-12-20T19:39:09.639Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9868,6 +9868,18 @@
       "reservedAt": "2026-12-19T19:35:06.704Z"
     },
     {
+      "id": "PAT-0134",
+      "title": "65周年記念サイト | 敷島住宅株式会社に見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://www.shikishima-j.co.jp/65th-anniversary/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/shikishima-65th/",
+      "imageUrl": null,
+      "materialId": "PAT-0134",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-20T19:39:09.639Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -17031,6 +17043,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-19T19:35:06.704Z"
+    },
+    {
+      "id": "WB-0129",
+      "title": "65周年記念サイト | 敷島住宅株式会社",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.shikishima-j.co.jp/65th-anniversary/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/shikishima-65th/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/shikishima65th_pts1w_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-20T19:39:09.639Z"
+    },
+    {
+      "id": "WB-0130",
+      "title": "月岡温泉 いま井 – 五感を満たす、静寂の宿へ。",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://imai-tsukioka.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/imai/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/imai_o69rd_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-20T19:39:09.639Z"
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-19T19:35:06.704Z",
+  "collectedAt": "2026-12-20T19:39:09.639Z",
   "candidateCount": 3,
   "candidates": [
     {
-      "id": "WB-0127",
+      "id": "WB-0129",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "Teaflex 公式サイト | 機能性ウェルネスティー",
-      "captureUrl": "https://teaflex.jp/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/teaflex_yi5fg_t-400x350.jpg",
+      "title": "65周年記念サイト | 敷島住宅株式会社",
+      "captureUrl": "https://www.shikishima-j.co.jp/65th-anniversary/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/shikishima65th_pts1w_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/teaflex-jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/shikishima-65th/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "Teaflex 公式サイト | 機能性ウェルネスティー",
+        "alt": "65周年記念サイト | 敷島住宅株式会社",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0128",
+      "id": "WB-0130",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "スタンスラジオ | 福岡のデザイン会社スタンスのPodcast",
-      "captureUrl": "https://radio.stans.jp/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/stansradio_tbrua_t-400x350.jpg",
+      "title": "月岡温泉 いま井 – 五感を満たす、静寂の宿へ。",
+      "captureUrl": "https://imai-tsukioka.com/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/imai_o69rd_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/stansradio/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/imai/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,27 +49,27 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "スタンスラジオ | 福岡のデザイン会社スタンスのPodcast",
+        "alt": "月岡温泉 いま井 – 五感を満たす、静寂の宿へ。",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0133",
+      "id": "PAT-0134",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "Teaflex 公式サイト | 機能性ウェルネスティーに見るPC・SPの情報優先順位",
-      "captureUrl": "https://teaflex.jp/",
+      "title": "65周年記念サイト | 敷島住宅株式会社に見るPC・SPの情報優先順位",
+      "captureUrl": "https://www.shikishima-j.co.jp/65th-anniversary/",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/teaflex-jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/shikishima-65th/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0133",
+      "materialId": "PAT-0134",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -82,7 +82,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0127"
+          "WB-0129"
         ]
       }
     }
@@ -194,7 +194,7 @@
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 41,
+      "found": 31,
       "accepted": 0,
       "reason": null,
       "diagnostic": null
@@ -202,16 +202,16 @@
     {
       "key": "illustrationAc",
       "sourceName": "イラストAC",
-      "status": "unavailable",
+      "status": "blocked",
       "found": 0,
       "accepted": 0,
-      "reason": "対象画像を取得できませんでした。次回再試行します。",
+      "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E4%BB%8B%E8%AD%B7",
-        "title": "サービス停止のお知らせ | ACworks",
-        "bodyPreview": "現在、運営サイトを一時停止しております。 平素より弊社サービスをご利用いただき、誠にありがとうございます。 12月2日より実施しております緊急メンテナンスにつきまして、 安全にサービスを再開するための対応に引き続き時間を要しており、運営サイトの一時停止を継続させていただいております。当該メンテナンスは、第三者による不正アクセスとこれに伴う個人情報の漏えいに起因するものです。 お客様におかれましては、多大なるご不便とご迷惑をおかけしておりますこと、深くお詫び申し上げます。 12月16日（水）11:00 発表 ■今後の見通しについて 安全性の確認を優先するため、一部の機能を制限しながら、段階的に復旧いたします。 来週中を目処に、第一段階として ・イラストACの検索、ダウンロードを中心とした一部機能の復旧 を予定しております。 再開日時および詳細につきましては、確定し次第、改めてお知らせいたします。 本件の詳細はこちらをご確認ください。",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E6%95%99%E8%82%B2",
+        "title": "ERROR: The request could not be satisfied",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: o0zjOd-POatZMInUOc6SKZSUauULPtHjFWXOFgsVWOVus",
         "figureCount": 0,
-        "imageCount": 1
+        "imageCount": 0
       }
     },
     {
@@ -222,9 +222,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E4%BB%8B%E8%AD%B7",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E6%95%99%E8%82%B2",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: DDNvN-AsfQDgT6OX0pYYzbcqqTWw8g8pfPDZxHNDM8F23",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: 5Vu3rJr-AEiU3WdVbR1J4bAkaeraiXPyViAlGhLc-saC3",
         "figureCount": 0,
         "imageCount": 0
       }
