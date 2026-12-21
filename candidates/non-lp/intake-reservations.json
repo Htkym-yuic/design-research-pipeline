@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:39:09.639Z",
+  "updatedAt": "2026-12-21T22:48:49.130Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -1353,6 +1353,18 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-17T20:13:05.770Z"
+    },
+    {
+      "id": "CV-0067",
+      "title": "Blank Instagram Post in Cream Black Minimalist Style",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAHZf-yRIqA/1/0/320w-97h_gH2yMCc.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHZf-yRIqA-blank-instagram-post-in-cream-black-minimalist-style/",
+      "imageUrl": "https://template.canva.com/EAHZf-yRIqA/1/0/320w-97h_gH2yMCc.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-21T22:48:49.130Z"
     },
     {
       "id": "GR-0001",
@@ -9880,6 +9892,30 @@
       "reservedAt": "2026-12-20T19:39:09.639Z"
     },
     {
+      "id": "PAT-0135",
+      "title": "Blank Instagram Post in Cream Black Minimalist Styleに見る反復可能なテンプレート構造",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Canva）",
+      "captureUrl": "https://template.canva.com/EAHZf-yRIqA/1/0/320w-97h_gH2yMCc.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHZf-yRIqA-blank-instagram-post-in-cream-black-minimalist-style/",
+      "imageUrl": null,
+      "materialId": "PAT-0135",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-21T22:48:49.130Z"
+    },
+    {
+      "id": "PAT-0136",
+      "title": "NELL ブランドリニューアル | NELL マットレス 公式サイトに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://nell.life/brand-renewal",
+      "sourceDetailUrl": "https://sankoudesign.com/contentpage/nell-brandrenewal/",
+      "imageUrl": null,
+      "materialId": "PAT-0136",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-21T22:48:49.130Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -17067,6 +17103,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-20T19:39:09.639Z"
+    },
+    {
+      "id": "WB-0131",
+      "title": "NELL ブランドリニューアル | NELL マットレス 公式サイト",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://nell.life/brand-renewal",
+      "sourceDetailUrl": "https://sankoudesign.com/contentpage/nell-brandrenewal/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nellbrandrenewal_umqid_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-21T22:48:49.130Z"
+    },
+    {
+      "id": "WB-0132",
+      "title": "NELL マットレス | 【公式】寝返りを科学した、あたらしいマットレス",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://nell.life/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/nell/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nell_9fe9r_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-21T22:48:49.130Z"
     }
   ]
 }

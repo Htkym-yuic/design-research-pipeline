@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-20T19:39:09.639Z",
-  "candidateCount": 3,
+  "collectedAt": "2026-12-21T22:48:49.130Z",
+  "candidateCount": 5,
   "candidates": [
     {
-      "id": "WB-0129",
+      "id": "WB-0131",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "65周年記念サイト | 敷島住宅株式会社",
-      "captureUrl": "https://www.shikishima-j.co.jp/65th-anniversary/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/shikishima65th_pts1w_t-400x350.jpg",
+      "title": "NELL ブランドリニューアル | NELL マットレス 公式サイト",
+      "captureUrl": "https://nell.life/brand-renewal",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nellbrandrenewal_umqid_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/shikishima-65th/",
+      "sourceDetailUrl": "https://sankoudesign.com/contentpage/nell-brandrenewal/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "65周年記念サイト | 敷島住宅株式会社",
+        "alt": "NELL ブランドリニューアル | NELL マットレス 公式サイト",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0130",
+      "id": "WB-0132",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "月岡温泉 いま井 – 五感を満たす、静寂の宿へ。",
-      "captureUrl": "https://imai-tsukioka.com/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/imai_o69rd_t-400x350.jpg",
+      "title": "NELL マットレス | 【公式】寝返りを科学した、あたらしいマットレス",
+      "captureUrl": "https://nell.life/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nell_9fe9r_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/imai/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/nell/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,27 +49,86 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "月岡温泉 いま井 – 五感を満たす、静寂の宿へ。",
+        "alt": "NELL マットレス | 【公式】寝返りを科学した、あたらしいマットレス",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0134",
+      "id": "CV-0067",
+      "status": "candidate",
+      "mediaType": "Canva",
+      "sourceKey": "canva",
+      "title": "Blank Instagram Post in Cream Black Minimalist Style",
+      "captureUrl": "https://template.canva.com/EAHZf-yRIqA/1/0/320w-97h_gH2yMCc.jpg",
+      "imageUrl": "https://template.canva.com/EAHZf-yRIqA/1/0/320w-97h_gH2yMCc.jpg",
+      "landingUrl": null,
+      "sourceName": "Canva",
+      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHZf-yRIqA-blank-instagram-post-in-cream-black-minimalist-style/",
+      "library": "Canva_Research_Library",
+      "notionEnv": "NOTION_CANVA_DATA_SOURCE_ID",
+      "saveImage": true,
+      "materialId": null,
+      "authorProfileUrl": null,
+      "searchTerm": null,
+      "metadata": {
+        "width": 299,
+        "height": 374,
+        "alt": "Blank Instagram Post in Cream Black Minimalist Style",
+        "subtype": null,
+        "subtypeLabel": null
+      }
+    },
+    {
+      "id": "PAT-0135",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "65周年記念サイト | 敷島住宅株式会社に見るPC・SPの情報優先順位",
-      "captureUrl": "https://www.shikishima-j.co.jp/65th-anniversary/",
+      "title": "Blank Instagram Post in Cream Black Minimalist Styleに見る反復可能なテンプレート構造",
+      "captureUrl": "https://template.canva.com/EAHZf-yRIqA/1/0/320w-97h_gH2yMCc.jpg",
+      "imageUrl": null,
+      "landingUrl": null,
+      "sourceName": "日次収集から抽出（Canva）",
+      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHZf-yRIqA-blank-instagram-post-in-cream-black-minimalist-style/",
+      "library": "Pattern_Research_Library",
+      "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
+      "saveImage": false,
+      "materialId": "PAT-0135",
+      "authorProfileUrl": null,
+      "searchTerm": null,
+      "metadata": {
+        "collectionMode": "derived_pattern",
+        "patternType": "反復",
+        "targetMedia": [
+          "Canva",
+          "Graphic",
+          "SNS"
+        ],
+        "rule": "画像枠・見出し・補足情報の位置を固定し、素材を差し替えても情報階層が崩れない構造を作る。",
+        "cautions": "テンプレートの複製ではなく、グリッド・余白・主従関係のみを参考にする。",
+        "evidenceIds": [
+          "CV-0067"
+        ]
+      }
+    },
+    {
+      "id": "PAT-0136",
+      "status": "candidate",
+      "mediaType": "Pattern",
+      "sourceKey": "patterns",
+      "title": "NELL ブランドリニューアル | NELL マットレス 公式サイトに見るPC・SPの情報優先順位",
+      "captureUrl": "https://nell.life/brand-renewal",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/shikishima-65th/",
+      "sourceDetailUrl": "https://sankoudesign.com/contentpage/nell-brandrenewal/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0134",
+      "materialId": "PAT-0136",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -82,7 +141,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0129"
+          "WB-0131"
         ]
       }
     }
@@ -91,11 +150,8 @@
     {
       "key": "banner",
       "sourceName": "バナー広場",
-      "status": "collected",
-      "found": 48,
-      "accepted": 0,
-      "reason": null,
-      "diagnostic": null
+      "status": "failed",
+      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://banner-hiroba.com/\", waiting until \"domcontentloaded\"\n"
     },
     {
       "key": "web",
@@ -195,7 +251,7 @@
       "sourceName": "Canva",
       "status": "collected",
       "found": 31,
-      "accepted": 0,
+      "accepted": 1,
       "reason": null,
       "diagnostic": null
     },
@@ -207,9 +263,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E6%95%99%E8%82%B2",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E9%A3%B2%E9%A3%9F",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: o0zjOd-POatZMInUOc6SKZSUauULPtHjFWXOFgsVWOVus",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: NA_7EbZPMopwK3ffzythjsHHHDGBy1uWznNIR7Xphu1TG",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -222,9 +278,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E6%95%99%E8%82%B2",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E9%A3%B2%E9%A3%9F",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: 5Vu3rJr-AEiU3WdVbR1J4bAkaeraiXPyViAlGhLc-saC3",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: HgfH3hQjuAOZMiWAeoZNjoVPaXwOEc2xCdyqPf4zZl66P",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -233,8 +289,8 @@
       "key": "patterns",
       "sourceName": "日次収集から抽出",
       "status": "collected",
-      "found": 1,
-      "accepted": 1,
+      "found": 2,
+      "accepted": 2,
       "reason": null,
       "diagnostic": null
     }
