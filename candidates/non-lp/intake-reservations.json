@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:48:49.130Z",
+  "updatedAt": "2026-12-22T21:06:12.299Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -1365,6 +1365,18 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-21T22:48:49.130Z"
+    },
+    {
+      "id": "CV-0068",
+      "title": "Neutral Modern Daily Moments Photo Collage for Influencer Instagram Post",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAHBdJREVyY/1/0/320w-yXh4bQanvMs.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHBdJREVyY-neutral-modern-daily-moments-photo-collage-for-influencer-instagram-post/",
+      "imageUrl": "https://template.canva.com/EAHBdJREVyY/1/0/320w-yXh4bQanvMs.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-22T21:06:12.299Z"
     },
     {
       "id": "GR-0001",
@@ -9916,6 +9928,30 @@
       "reservedAt": "2026-12-21T22:48:49.130Z"
     },
     {
+      "id": "PAT-0137",
+      "title": "Studio.Drop | Webサイトを、AIとともに。に見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://drop.studio.design/ja/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/studiodrop/",
+      "imageUrl": null,
+      "materialId": "PAT-0137",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-22T21:06:12.299Z"
+    },
+    {
+      "id": "PAT-0138",
+      "title": "Neutral Modern Daily Moments Photo Collage for Influencer Instagram Poに見る反復可能なテンプレート構造",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Canva）",
+      "captureUrl": "https://template.canva.com/EAHBdJREVyY/1/0/320w-yXh4bQanvMs.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHBdJREVyY-neutral-modern-daily-moments-photo-collage-for-influencer-instagram-post/",
+      "imageUrl": null,
+      "materialId": "PAT-0138",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-22T21:06:12.299Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -17127,6 +17163,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-21T22:48:49.130Z"
+    },
+    {
+      "id": "WB-0133",
+      "title": "Studio.Drop | Webサイトを、AIとともに。",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://drop.studio.design/ja/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/studiodrop/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/studiodrop_gtitt_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-22T21:06:12.299Z"
+    },
+    {
+      "id": "WB-0134",
+      "title": "水中ドローン調査･点検サービス | 港湾･橋梁･ダムの水中調査なら東組",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.azumagumi.co.jp/underwater-drone/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/azumagumi-underwaterdrone/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/azumagumiunderwaterdrone_jy9gj_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-22T21:06:12.299Z"
     }
   ]
 }

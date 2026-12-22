@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-21T22:48:49.130Z",
+  "collectedAt": "2026-12-22T21:06:12.299Z",
   "candidateCount": 5,
   "candidates": [
     {
-      "id": "WB-0131",
+      "id": "WB-0133",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "NELL ブランドリニューアル | NELL マットレス 公式サイト",
-      "captureUrl": "https://nell.life/brand-renewal",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nellbrandrenewal_umqid_t-400x350.jpg",
+      "title": "Studio.Drop | Webサイトを、AIとともに。",
+      "captureUrl": "https://drop.studio.design/ja/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/studiodrop_gtitt_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/contentpage/nell-brandrenewal/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/studiodrop/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "NELL ブランドリニューアル | NELL マットレス 公式サイト",
+        "alt": "Studio.Drop | Webサイトを、AIとともに。",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0132",
+      "id": "WB-0134",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "NELL マットレス | 【公式】寝返りを科学した、あたらしいマットレス",
-      "captureUrl": "https://nell.life/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nell_9fe9r_t-400x350.jpg",
+      "title": "水中ドローン調査･点検サービス | 港湾･橋梁･ダムの水中調査なら東組",
+      "captureUrl": "https://www.azumagumi.co.jp/underwater-drone/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/azumagumiunderwaterdrone_jy9gj_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/nell/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/azumagumi-underwaterdrone/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,23 +49,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "NELL マットレス | 【公式】寝返りを科学した、あたらしいマットレス",
+        "alt": "水中ドローン調査･点検サービス | 港湾･橋梁･ダムの水中調査なら東組",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "CV-0067",
+      "id": "CV-0068",
       "status": "candidate",
       "mediaType": "Canva",
       "sourceKey": "canva",
-      "title": "Blank Instagram Post in Cream Black Minimalist Style",
-      "captureUrl": "https://template.canva.com/EAHZf-yRIqA/1/0/320w-97h_gH2yMCc.jpg",
-      "imageUrl": "https://template.canva.com/EAHZf-yRIqA/1/0/320w-97h_gH2yMCc.jpg",
+      "title": "Neutral Modern Daily Moments Photo Collage for Influencer Instagram Post",
+      "captureUrl": "https://template.canva.com/EAHBdJREVyY/1/0/320w-yXh4bQanvMs.jpg",
+      "imageUrl": "https://template.canva.com/EAHBdJREVyY/1/0/320w-yXh4bQanvMs.jpg",
       "landingUrl": null,
       "sourceName": "Canva",
       "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
-      "sourceDetailUrl": "https://www.canva.com/templates/EAHZf-yRIqA-blank-instagram-post-in-cream-black-minimalist-style/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHBdJREVyY-neutral-modern-daily-moments-photo-collage-for-influencer-instagram-post/",
       "library": "Canva_Research_Library",
       "notionEnv": "NOTION_CANVA_DATA_SOURCE_ID",
       "saveImage": true,
@@ -75,27 +75,59 @@
       "metadata": {
         "width": 299,
         "height": 374,
-        "alt": "Blank Instagram Post in Cream Black Minimalist Style",
+        "alt": "Neutral Modern Daily Moments Photo Collage for Influencer Instagram Post",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0135",
+      "id": "PAT-0137",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "Blank Instagram Post in Cream Black Minimalist Styleに見る反復可能なテンプレート構造",
-      "captureUrl": "https://template.canva.com/EAHZf-yRIqA/1/0/320w-97h_gH2yMCc.jpg",
+      "title": "Studio.Drop | Webサイトを、AIとともに。に見るPC・SPの情報優先順位",
+      "captureUrl": "https://drop.studio.design/ja/",
+      "imageUrl": null,
+      "landingUrl": null,
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "sourceUrl": "https://sankoudesign.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/studiodrop/",
+      "library": "Pattern_Research_Library",
+      "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
+      "saveImage": false,
+      "materialId": "PAT-0137",
+      "authorProfileUrl": null,
+      "searchTerm": null,
+      "metadata": {
+        "collectionMode": "derived_pattern",
+        "patternType": "情報設計",
+        "targetMedia": [
+          "Web",
+          "LP"
+        ],
+        "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
+        "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
+        "evidenceIds": [
+          "WB-0133"
+        ]
+      }
+    },
+    {
+      "id": "PAT-0138",
+      "status": "candidate",
+      "mediaType": "Pattern",
+      "sourceKey": "patterns",
+      "title": "Neutral Modern Daily Moments Photo Collage for Influencer Instagram Poに見る反復可能なテンプレート構造",
+      "captureUrl": "https://template.canva.com/EAHBdJREVyY/1/0/320w-yXh4bQanvMs.jpg",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（Canva）",
       "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
-      "sourceDetailUrl": "https://www.canva.com/templates/EAHZf-yRIqA-blank-instagram-post-in-cream-black-minimalist-style/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHBdJREVyY-neutral-modern-daily-moments-photo-collage-for-influencer-instagram-post/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0135",
+      "materialId": "PAT-0138",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -109,39 +141,7 @@
         "rule": "画像枠・見出し・補足情報の位置を固定し、素材を差し替えても情報階層が崩れない構造を作る。",
         "cautions": "テンプレートの複製ではなく、グリッド・余白・主従関係のみを参考にする。",
         "evidenceIds": [
-          "CV-0067"
-        ]
-      }
-    },
-    {
-      "id": "PAT-0136",
-      "status": "candidate",
-      "mediaType": "Pattern",
-      "sourceKey": "patterns",
-      "title": "NELL ブランドリニューアル | NELL マットレス 公式サイトに見るPC・SPの情報優先順位",
-      "captureUrl": "https://nell.life/brand-renewal",
-      "imageUrl": null,
-      "landingUrl": null,
-      "sourceName": "日次収集から抽出（SANKOU!）",
-      "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/contentpage/nell-brandrenewal/",
-      "library": "Pattern_Research_Library",
-      "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
-      "saveImage": false,
-      "materialId": "PAT-0136",
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "collectionMode": "derived_pattern",
-        "patternType": "情報設計",
-        "targetMedia": [
-          "Web",
-          "LP"
-        ],
-        "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
-        "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
-        "evidenceIds": [
-          "WB-0131"
+          "CV-0068"
         ]
       }
     }
@@ -250,7 +250,7 @@
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 31,
+      "found": 43,
       "accepted": 1,
       "reason": null,
       "diagnostic": null
@@ -263,9 +263,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E9%A3%B2%E9%A3%9F",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=EC+%E7%89%A9%E8%B2%A9",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: NA_7EbZPMopwK3ffzythjsHHHDGBy1uWznNIR7Xphu1TG",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: 8y4A_J8OVLrmlH2zW1I4ayFa791fxefchaITgUbLQ_IOK",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -278,9 +278,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E9%A3%B2%E9%A3%9F",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=EC+%E7%89%A9%E8%B2%A9",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: HgfH3hQjuAOZMiWAeoZNjoVPaXwOEc2xCdyqPf4zZl66P",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: N_EoBTU-boD2KbDLQWdu9qCc4YxiwvIS6T9HLppgiMr9g",
         "figureCount": 0,
         "imageCount": 0
       }
