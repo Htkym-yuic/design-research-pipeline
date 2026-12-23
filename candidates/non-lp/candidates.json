@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-22T21:06:12.299Z",
-  "candidateCount": 5,
+  "collectedAt": "2026-12-23T20:59:21.141Z",
+  "candidateCount": 3,
   "candidates": [
     {
-      "id": "WB-0133",
+      "id": "WB-0135",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "Studio.Drop | Webサイトを、AIとともに。",
-      "captureUrl": "https://drop.studio.design/ja/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/studiodrop_gtitt_t-400x350.jpg",
+      "title": "在校生に質問できる｢はてなポスト｣ | 大竹高等専修学校",
+      "captureUrl": "https://www.ohtake.ac.jp/bbs/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/ohtakebbs_5bv3b_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/studiodrop/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/ohtake-bbs/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "Studio.Drop | Webサイトを、AIとともに。",
+        "alt": "在校生に質問できる｢はてなポスト｣ | 大竹高等専修学校",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0134",
+      "id": "WB-0136",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "水中ドローン調査･点検サービス | 港湾･橋梁･ダムの水中調査なら東組",
-      "captureUrl": "https://www.azumagumi.co.jp/underwater-drone/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/azumagumiunderwaterdrone_jy9gj_t-400x350.jpg",
+      "title": "あさぎーにょ オフィシャルサイト",
+      "captureUrl": "https://asaginyo.com/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/asaginyo_reda9_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/azumagumi-underwaterdrone/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/asaginyo/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,53 +49,27 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "水中ドローン調査･点検サービス | 港湾･橋梁･ダムの水中調査なら東組",
+        "alt": "あさぎーにょ オフィシャルサイト",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "CV-0068",
-      "status": "candidate",
-      "mediaType": "Canva",
-      "sourceKey": "canva",
-      "title": "Neutral Modern Daily Moments Photo Collage for Influencer Instagram Post",
-      "captureUrl": "https://template.canva.com/EAHBdJREVyY/1/0/320w-yXh4bQanvMs.jpg",
-      "imageUrl": "https://template.canva.com/EAHBdJREVyY/1/0/320w-yXh4bQanvMs.jpg",
-      "landingUrl": null,
-      "sourceName": "Canva",
-      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
-      "sourceDetailUrl": "https://www.canva.com/templates/EAHBdJREVyY-neutral-modern-daily-moments-photo-collage-for-influencer-instagram-post/",
-      "library": "Canva_Research_Library",
-      "notionEnv": "NOTION_CANVA_DATA_SOURCE_ID",
-      "saveImage": true,
-      "materialId": null,
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "width": 299,
-        "height": 374,
-        "alt": "Neutral Modern Daily Moments Photo Collage for Influencer Instagram Post",
-        "subtype": null,
-        "subtypeLabel": null
-      }
-    },
-    {
-      "id": "PAT-0137",
+      "id": "PAT-0139",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "Studio.Drop | Webサイトを、AIとともに。に見るPC・SPの情報優先順位",
-      "captureUrl": "https://drop.studio.design/ja/",
+      "title": "在校生に質問できる｢はてなポスト｣ | 大竹高等専修学校に見るPC・SPの情報優先順位",
+      "captureUrl": "https://www.ohtake.ac.jp/bbs/",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/studiodrop/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/ohtake-bbs/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0137",
+      "materialId": "PAT-0139",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -108,40 +82,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0133"
-        ]
-      }
-    },
-    {
-      "id": "PAT-0138",
-      "status": "candidate",
-      "mediaType": "Pattern",
-      "sourceKey": "patterns",
-      "title": "Neutral Modern Daily Moments Photo Collage for Influencer Instagram Poに見る反復可能なテンプレート構造",
-      "captureUrl": "https://template.canva.com/EAHBdJREVyY/1/0/320w-yXh4bQanvMs.jpg",
-      "imageUrl": null,
-      "landingUrl": null,
-      "sourceName": "日次収集から抽出（Canva）",
-      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
-      "sourceDetailUrl": "https://www.canva.com/templates/EAHBdJREVyY-neutral-modern-daily-moments-photo-collage-for-influencer-instagram-post/",
-      "library": "Pattern_Research_Library",
-      "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
-      "saveImage": false,
-      "materialId": "PAT-0138",
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "collectionMode": "derived_pattern",
-        "patternType": "反復",
-        "targetMedia": [
-          "Canva",
-          "Graphic",
-          "SNS"
-        ],
-        "rule": "画像枠・見出し・補足情報の位置を固定し、素材を差し替えても情報階層が崩れない構造を作る。",
-        "cautions": "テンプレートの複製ではなく、グリッド・余白・主従関係のみを参考にする。",
-        "evidenceIds": [
-          "CV-0068"
+          "WB-0135"
         ]
       }
     }
@@ -150,8 +91,11 @@
     {
       "key": "banner",
       "sourceName": "バナー広場",
-      "status": "failed",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://banner-hiroba.com/\", waiting until \"domcontentloaded\"\n"
+      "status": "collected",
+      "found": 48,
+      "accepted": 0,
+      "reason": null,
+      "diagnostic": null
     },
     {
       "key": "web",
@@ -250,8 +194,8 @@
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 43,
-      "accepted": 1,
+      "found": 41,
+      "accepted": 0,
       "reason": null,
       "diagnostic": null
     },
@@ -263,9 +207,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=EC+%E7%89%A9%E8%B2%A9",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E4%BD%8F%E5%AE%85",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: 8y4A_J8OVLrmlH2zW1I4ayFa791fxefchaITgUbLQ_IOK",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: 8sge1lmk7mYvOyivWlwlaoIEMaHTUdgF7XZZbcjSHA1Ci",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -278,9 +222,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=EC+%E7%89%A9%E8%B2%A9",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E4%BD%8F%E5%AE%85",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: N_EoBTU-boD2KbDLQWdu9qCc4YxiwvIS6T9HLppgiMr9g",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: mLjloDPA2FdOMrmcyvtghqliTJddKVejIpdvFwQgOYuKT",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -289,8 +233,8 @@
       "key": "patterns",
       "sourceName": "日次収集から抽出",
       "status": "collected",
-      "found": 2,
-      "accepted": 2,
+      "found": 1,
+      "accepted": 1,
       "reason": null,
       "diagnostic": null
     }

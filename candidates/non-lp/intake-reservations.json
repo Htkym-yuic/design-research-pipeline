@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:06:12.299Z",
+  "updatedAt": "2026-12-23T20:59:21.141Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9952,6 +9952,18 @@
       "reservedAt": "2026-12-22T21:06:12.299Z"
     },
     {
+      "id": "PAT-0139",
+      "title": "在校生に質問できる｢はてなポスト｣ | 大竹高等専修学校に見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://www.ohtake.ac.jp/bbs/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/ohtake-bbs/",
+      "imageUrl": null,
+      "materialId": "PAT-0139",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-23T20:59:21.141Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -17187,6 +17199,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-22T21:06:12.299Z"
+    },
+    {
+      "id": "WB-0135",
+      "title": "在校生に質問できる｢はてなポスト｣ | 大竹高等専修学校",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.ohtake.ac.jp/bbs/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/ohtake-bbs/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/ohtakebbs_5bv3b_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-23T20:59:21.141Z"
+    },
+    {
+      "id": "WB-0136",
+      "title": "あさぎーにょ オフィシャルサイト",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://asaginyo.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/asaginyo/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/asaginyo_reda9_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-23T20:59:21.141Z"
     }
   ]
 }
