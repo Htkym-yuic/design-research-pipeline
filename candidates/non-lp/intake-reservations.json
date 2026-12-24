@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:59:21.141Z",
+  "updatedAt": "2026-12-24T21:03:57.463Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -9964,6 +9964,18 @@
       "reservedAt": "2026-12-23T20:59:21.141Z"
     },
     {
+      "id": "PAT-0140",
+      "title": "Kicetsに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://kicets.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/kicets/",
+      "imageUrl": null,
+      "materialId": "PAT-0140",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-24T21:03:57.463Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -17223,6 +17235,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-23T20:59:21.141Z"
+    },
+    {
+      "id": "WB-0137",
+      "title": "Kicets",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://kicets.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/kicets/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/kicets_zza4f_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-24T21:03:57.463Z"
+    },
+    {
+      "id": "WB-0138",
+      "title": "梅田で楽しむクリスマス | クリスマスギフト&スイーツはNU茶屋町",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://nu-chayamachi.com/christmasbook2026/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/nuchayamachi-christmasbook2026/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nuchayamachichristmasbook2026_ddl86_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-24T21:03:57.463Z"
     }
   ]
 }
