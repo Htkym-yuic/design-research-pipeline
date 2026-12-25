@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-24T21:03:57.463Z",
-  "candidateCount": 3,
+  "collectedAt": "2026-12-25T20:54:18.100Z",
+  "candidateCount": 6,
   "candidates": [
     {
-      "id": "WB-0137",
+      "id": "WB-0139",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "Kicets",
-      "captureUrl": "https://kicets.com/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/kicets_zza4f_t-400x350.jpg",
+      "title": "WANDER BISCUITS – Minimal – Bean to Bar Chocolate –",
+      "captureUrl": "https://mini-mal.tokyo/pages/wander-biscuits",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/wanderbiscuits_nomum_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/kicets/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/wanderbiscuits/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "Kicets",
+        "alt": "WANDER BISCUITS – Minimal – Bean to Bar Chocolate –",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0138",
+      "id": "WB-0140",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "梅田で楽しむクリスマス | クリスマスギフト&スイーツはNU茶屋町",
-      "captureUrl": "https://nu-chayamachi.com/christmasbook2026/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/nuchayamachichristmasbook2026_ddl86_t-400x350.jpg",
+      "title": "株式会社BUDDICA | 新車を作らず、愛車を作ろう。",
+      "captureUrl": "https://buddica.co.jp/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/buddica_hbg4q_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/nuchayamachi-christmasbook2026/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/buddica/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,27 +49,112 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "梅田で楽しむクリスマス | クリスマスギフト&スイーツはNU茶屋町",
+        "alt": "株式会社BUDDICA | 新車を作らず、愛車を作ろう。",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0140",
+      "id": "CV-0069",
+      "status": "candidate",
+      "mediaType": "Canva",
+      "sourceKey": "canva",
+      "title": "White Minimal Birthday Instagram Post",
+      "captureUrl": "https://template.canva.com/EAHEBt7SokQ/1/0/320w-OoM0SJMt-OY.jpg",
+      "imageUrl": "https://template.canva.com/EAHEBt7SokQ/1/0/320w-OoM0SJMt-OY.jpg",
+      "landingUrl": null,
+      "sourceName": "Canva",
+      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHEBt7SokQ-white-minimal-birthday-instagram-post/",
+      "library": "Canva_Research_Library",
+      "notionEnv": "NOTION_CANVA_DATA_SOURCE_ID",
+      "saveImage": true,
+      "materialId": null,
+      "authorProfileUrl": null,
+      "searchTerm": null,
+      "metadata": {
+        "width": 299,
+        "height": 374,
+        "alt": "White Minimal Birthday Instagram Post",
+        "subtype": null,
+        "subtypeLabel": null
+      }
+    },
+    {
+      "id": "CV-0070",
+      "status": "candidate",
+      "mediaType": "Canva",
+      "sourceKey": "canva",
+      "title": "Red and White Simple Retro Handwritten Christmas Hours Instagram Post",
+      "captureUrl": "https://template.canva.com/EAHZ8uY4cAA/1/0/320w-4icKB3_Tguk.jpg",
+      "imageUrl": "https://template.canva.com/EAHZ8uY4cAA/1/0/320w-4icKB3_Tguk.jpg",
+      "landingUrl": null,
+      "sourceName": "Canva",
+      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHZ8uY4cAA-red-and-white-simple-retro-handwritten-christmas-hours-instagram-post/",
+      "library": "Canva_Research_Library",
+      "notionEnv": "NOTION_CANVA_DATA_SOURCE_ID",
+      "saveImage": true,
+      "materialId": null,
+      "authorProfileUrl": null,
+      "searchTerm": null,
+      "metadata": {
+        "width": 299,
+        "height": 374,
+        "alt": "Red and White Simple Retro Handwritten Christmas Hours Instagram Post",
+        "subtype": null,
+        "subtypeLabel": null
+      }
+    },
+    {
+      "id": "PAT-0141",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "Kicetsに見るPC・SPの情報優先順位",
-      "captureUrl": "https://kicets.com/",
+      "title": "White Minimal Birthday Instagram Postに見る反復可能なテンプレート構造",
+      "captureUrl": "https://template.canva.com/EAHEBt7SokQ/1/0/320w-OoM0SJMt-OY.jpg",
+      "imageUrl": null,
+      "landingUrl": null,
+      "sourceName": "日次収集から抽出（Canva）",
+      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHEBt7SokQ-white-minimal-birthday-instagram-post/",
+      "library": "Pattern_Research_Library",
+      "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
+      "saveImage": false,
+      "materialId": "PAT-0141",
+      "authorProfileUrl": null,
+      "searchTerm": null,
+      "metadata": {
+        "collectionMode": "derived_pattern",
+        "patternType": "反復",
+        "targetMedia": [
+          "Canva",
+          "Graphic",
+          "SNS"
+        ],
+        "rule": "画像枠・見出し・補足情報の位置を固定し、素材を差し替えても情報階層が崩れない構造を作る。",
+        "cautions": "テンプレートの複製ではなく、グリッド・余白・主従関係のみを参考にする。",
+        "evidenceIds": [
+          "CV-0069"
+        ]
+      }
+    },
+    {
+      "id": "PAT-0142",
+      "status": "candidate",
+      "mediaType": "Pattern",
+      "sourceKey": "patterns",
+      "title": "WANDER BISCUITS – Minimal – Bean to Bar Chocolate –に見るPC・SPの情報優先順位",
+      "captureUrl": "https://mini-mal.tokyo/pages/wander-biscuits",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/kicets/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/wanderbiscuits/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0140",
+      "materialId": "PAT-0142",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -82,7 +167,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0137"
+          "WB-0139"
         ]
       }
     }
@@ -91,11 +176,8 @@
     {
       "key": "banner",
       "sourceName": "バナー広場",
-      "status": "collected",
-      "found": 45,
-      "accepted": 0,
-      "reason": null,
-      "diagnostic": null
+      "status": "failed",
+      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://banner-hiroba.com/\", waiting until \"domcontentloaded\"\n"
     },
     {
       "key": "web",
@@ -194,8 +276,8 @@
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 43,
-      "accepted": 0,
+      "found": 42,
+      "accepted": 2,
       "reason": null,
       "diagnostic": null
     },
@@ -207,9 +289,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E5%A3%AB%E6%A5%AD",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E6%8E%A1%E7%94%A8",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: 5VUheG20bfYZ4w0yhImNyOtrgopcwB6Z4nIK-EW_sBgi_",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: katArOCLNHmFavwL7DrGxav3ATyLs1HPUXMrLmUQbZut4",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -222,9 +304,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E5%A3%AB%E6%A5%AD",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E6%8E%A1%E7%94%A8",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: WZN6w5pYrNbL-b_YTYvu0fXM80SqScqgAfEwcRXtzST53",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: AlD1_aI9vA527w4DhV5v9uUK5hHJ8LR2-4I20n92ZMnWm",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -233,8 +315,8 @@
       "key": "patterns",
       "sourceName": "日次収集から抽出",
       "status": "collected",
-      "found": 1,
-      "accepted": 1,
+      "found": 2,
+      "accepted": 2,
       "reason": null,
       "diagnostic": null
     }
