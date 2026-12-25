@@ -1,0 +1,20 @@
+{
+  "schema_version": "drs-deep-1.0",
+  "id": "WB-0091",
+  "media_type": "WB",
+  "asset_type": "Web",
+  "title": "Life Edit Renovation | MAJOR SCALE × PICNIC MOTEL",
+  "source_name": "SANKOU!",
+  "source_detail_url": "https://sankoudesign.com/web/majorscale-lifeeditrenovation/",
+  "capture_url": "https://major-scale.jp/life-edit-renovation/",
+  "official_url": "https://major-scale.jp/life-edit-renovation/",
+  "analysis_status": "completed_and_validated",
+  "analysis_score": 82,
+  "notion_status": "pending",
+  "notion_page_url": null,
+  "dropbox_status": "not_promoted_user_confirmation_required",
+  "dropbox_path": "/design/Design_Research_Library/Web_Research_Library/99_Needs_Review/2026-11-19/daily-intake/WB-0091",
+  "cbs_status": "not_applied_user_confirmation_required",
+  "implementation_blueprint_status": "reviewed_pending_dropbox_sync",
+  "generated_at": "2026-11-29T17:10:00.000+09:00"
+}
