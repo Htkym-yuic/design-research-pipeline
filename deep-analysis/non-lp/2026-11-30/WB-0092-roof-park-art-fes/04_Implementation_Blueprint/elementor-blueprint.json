@@ -1,0 +1,124 @@
+{
+  "input": "../01_Normal_Images/WB-0092_SITE_PC_full.png",
+  "output": "WB-0092_elementor_brain_implementation.png",
+  "notionOutput": "WB-0092_elementor_brain_implementation_notion.jpg",
+  "railWidth": 620,
+  "sections": [
+    {
+      "y": 0,
+      "height": 950,
+      "label": "01｜Header＋FV",
+      "color": "#e8601c",
+      "lines": [
+        "ヘッダー: ロゴ／ニュースティッカー／Instagramアイコン／黄色Ticketsボタン",
+        "FV: 黒背景＋発光グラデーション円＋見出し＋開催日・会場ピル"
+      ]
+    },
+    {
+      "y": 950,
+      "height": 1850,
+      "label": "02｜タブナビ＋メインコピー導入",
+      "color": "#c94f17",
+      "lines": [
+        "Information/Program/Map/Newsのタブ型サブナビ",
+        "コンセプト説明（JP/EN併記）＋写真2点"
+      ]
+    },
+    {
+      "y": 2800,
+      "height": 950,
+      "label": "03｜Information",
+      "color": "#8a8a8a",
+      "lines": [
+        "会期／開催時間／会場＋Map／チケット＋バッジ／主催の定義リスト",
+        "注意書き（天候・出入口変更等）"
+      ]
+    },
+    {
+      "y": 3750,
+      "height": 3350,
+      "label": "04｜Program（Main Installation）",
+      "color": "#b23a2e",
+      "lines": [
+        "作品カルーセル（01/03ページネーション）",
+        "確認済み: オレンジの物体X／INVISIBLE-A signal of River-（YOSHIROTTEN）",
+        "【未確認】PC/SPで1枚目の表示画像が一致しない事象あり"
+      ]
+    },
+    {
+      "y": 7100,
+      "height": 1300,
+      "label": "05｜Special Performance",
+      "color": "#9b6b3c",
+      "lines": [
+        "白背景カード: SHIODOME SPACE-KK-RAFT（瀬戸内サーカスファクトリー）",
+        "日程・開場/開演時間・上演時間・会場の箇条書き"
+      ]
+    },
+    {
+      "y": 8400,
+      "height": 2800,
+      "label": "06｜Creative Team",
+      "color": "#6a6a6a",
+      "lines": [
+        "Artist(YOSHIROTTEN)／Special Music Contribution(Brian Eno)",
+        "Performer／Creative Director(齋藤精一)／Project Members×3",
+        "各人物写真＋役職ラベル＋氏名（和文/英字併記）"
+      ]
+    },
+    {
+      "y": 11200,
+      "height": 3400,
+      "label": "07｜Tickets",
+      "color": "#d9a400",
+      "lines": [
+        "インスタレーションチケット／スペシャルパフォーマンス付きチケットの2種",
+        "ピクトグラム（1名／ペア2名／車椅子ペア）＋平日・休日料金",
+        "日時指定制・キャンセル不可の注意書き＋黄色CTAバナー"
+      ]
+    },
+    {
+      "y": 14600,
+      "height": 2500,
+      "label": "08｜Map＋来場注意事項",
+      "color": "#7a7a7a",
+      "lines": [
+        "俯瞰マップ＋Main Installation/Special Performance入場口",
+        "一般来場者用／車椅子来場者用の個別アクセス情報",
+        "スロープ・荷物検査等の来場時注意事項＋黄色CTA"
+      ]
+    },
+    {
+      "y": 17100,
+      "height": 900,
+      "label": "09｜Roof Park Project＋ARTE TOKYO",
+      "color": "#555555",
+      "lines": [
+        "広域都市構想の紹介（JP/EN併記）",
+        "【未確認】取得画像内で低コントラスト表示（フェードイン演出途中の可能性）",
+        "ARTE TOKYOとの連携表示"
+      ]
+    },
+    {
+      "y": 18000,
+      "height": 1068,
+      "label": "10｜News＋Credits＋Footer",
+      "color": "#5a3c28",
+      "lines": [
+        "News: 告知3件（日付＋タイトル＋EN）",
+        "Credits: 主催ロゴ＋機材協力",
+        "フッター: クイックリンク／Contact／ブランド再掲"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "x": 20,
+      "y": 17100,
+      "width": 1160,
+      "height": 900,
+      "label": "低コントラスト表示（未確認）",
+      "labelWidth": 320
+    }
+  ]
+}

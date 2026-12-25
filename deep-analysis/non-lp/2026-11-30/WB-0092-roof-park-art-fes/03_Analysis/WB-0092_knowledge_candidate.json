@@ -1,0 +1,143 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "WB-0092",
+  "media_type": "WB",
+  "title": "Tokyo Sky Corridor（KK線）『Roof Park Art Fes 2026』",
+  "source": {
+    "source_name": "SANKOU!",
+    "source_detail_url": "https://sankoudesign.com/web/roofparkartfes2026/",
+    "capture_url": "https://sankoudesign.com/web/roofparkartfes2026/",
+    "official_url": "https://sankoudesign.com/web/roofparkartfes2026/"
+  },
+  "analysis": {
+    "summary": "旧東京高速道路(KK線)を舞台にした期間限定アートフェスティバルの公式サイト。黒背景に発光するオレンジのグラデーション円という象徴的なビジュアルモチーフを一貫使用し、チケット・アクセス・クリエイティブチーム情報を極めて網羅的に提供する。一部セクションは取得画像内で低コントラスト表示(フェードイン演出途中の可能性)。",
+    "score": {
+      "visual": 18,
+      "clarity": 18,
+      "originality": 13,
+      "reusability": 18,
+      "learning": 13,
+      "evidence": 8,
+      "total": 88
+    },
+    "units": [
+      {
+        "name": "ファーストビュー",
+        "role": "イベントの世界観を一瞬で印象づける",
+        "reuse": "黒背景＋象徴的な発光グラデーションモチーフ＋核心コピーのFV構成",
+        "evidence": "WB-0092_SITE_PC_full.pngおよびWB-0092_SITE_SP_full.pngの目視確認"
+      },
+      {
+        "name": "ナビゲーション",
+        "role": "サイト全体の回遊とセクション間ジャンプを両立させる",
+        "reuse": "ニュースティッカー付きヘッダー＋常時CTA＋タブ型サブナビ(PC/SP共通表示)",
+        "evidence": "WB-0092_SITE_PC_full.pngおよびWB-0092_SITE_SP_full.pngの目視確認"
+      },
+      {
+        "name": "主要コンテンツ",
+        "role": "作品・出演者・制作陣の紹介を通じて参加価値を伝える",
+        "reuse": "作品カルーセル(ページ送り表示)、役職ラベル＋人物写真＋氏名のクレジット表示形式",
+        "evidence": "WB-0092_SITE_PC_full.pngおよびWB-0092_SITE_SP_full.pngの目視確認"
+      },
+      {
+        "name": "証拠・事例",
+        "role": "購入・来場に必要な実務情報と主催の信頼性を裏付ける",
+        "reuse": "ピクトグラム付き複数チケット種別の料金比較表、入場口別(一般/車椅子)アクセス情報",
+        "evidence": "WB-0092_SITE_PC_full.pngおよびWB-0092_SITE_SP_full.pngの目視確認"
+      },
+      {
+        "name": "問い合わせ・コンバージョン",
+        "role": "チケット購入と問い合わせへの導線を提供する",
+        "reuse": "黄色統一のCTAバナー(文脈に応じて複数箇所に配置)",
+        "evidence": "WB-0092_SITE_PC_full.pngおよびWB-0092_SITE_SP_full.pngの目視確認"
+      },
+      {
+        "name": "フッター",
+        "role": "回遊導線の再提示と問い合わせ手段の集約、ブランドの再掲を行う",
+        "reuse": "クイックリンク＋Contact＋FVモチーフ再掲という3層フッター構成",
+        "evidence": "WB-0092_SITE_PC_full.pngおよびWB-0092_SITE_SP_full.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "象徴的な発光グラデーションモチーフの一貫使用",
+    "チケット・アクセス情報の極めて高い網羅性（車椅子対応含む）",
+    "黄色CTAバナーによる明確な行動導線"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "「Roof Park Project」セクションの表示状態が低コントラストになる可能性",
+      "evidence": "PC/SPいずれの画像でも薄暗く表示されていた",
+      "fix": "スクロール連動フェードインのタイミング・最終的な不透明度を実機で確認する",
+      "effect": "広域構想の訴求が確実に伝わる",
+      "metric": "セクション到達後のスクロール深度・滞在時間"
+    },
+    {
+      "priority": "P1",
+      "issue": "Main InstallationのPC/SPで表示画像が一致しない事象",
+      "evidence": "01/03の画像内容が媒体によって異なって見えた",
+      "fix": "カルーセルの初期表示ロジック・画像読み込みタイミングを実機で確認する",
+      "effect": "媒体間での情報一貫性の担保",
+      "metric": "両媒体での表示内容の一致率"
+    },
+    {
+      "priority": "P2",
+      "issue": "カルーセル3作品目が本画像だけでは確認できない",
+      "evidence": "01/03表示で2作品のみ確認できた",
+      "fix": "全作品を縦スクロールでも閲覧できる代替導線を用意する",
+      "effect": "全作品の訴求機会確保",
+      "metric": "カルーセル送り操作率"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "黒背景＋象徴的な発光グラデーションモチーフ＋核心コピーのFV構成",
+      "keep": "黒背景＋発光モチーフ＋コピー配置",
+      "replace": "具体的なモチーフの形状・色・コピー"
+    },
+    {
+      "id": "C02",
+      "name": "ピクトグラム付き複数チケット種別の料金比較表",
+      "keep": "ピクトグラム＋料金の対比構造",
+      "replace": "具体的な料金・対象条件"
+    },
+    {
+      "id": "C03",
+      "name": "黄色統一のCTAバナー（文脈に応じて複数箇所に配置）",
+      "keep": "単色CTAの統一的な配置原則",
+      "replace": "具体的な配色・文言"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「Roof Park Art Fes 2026」「KK線」の固有名、作品名・アーティスト名（YOSHIROTTEN、Brian Eno等）、出演団体名、人物写真、主催者ロゴ",
+    "reusable": "黒背景＋発光グラデーションモチーフのFV構成、ピクトグラム付きチケット比較表、黄色統一のCTAバナー配置、入場口別アクセス情報の提示形式"
+  },
+  "evidence": {
+    "files": [
+      "https://sankoudesign.com/web/roofparkartfes2026/",
+      "WB-0092_SITE_PC_full.png",
+      "WB-0092_SITE_SP_full.png",
+      "WB-0092_elementor_brain_implementation.png"
+    ],
+    "unknowns": [
+      "section_index_not_generated_separately",
+      "content_detail_unverified",
+      "asset_license_unverified"
+    ]
+  },
+  "implementationBlueprint": {
+    "status": "reviewed_pending_dropbox_sync",
+    "path": "04_Implementation_Blueprint/elementor-blueprint.json",
+    "diagram": "04_Implementation_Blueprint/WB-0092_elementor_brain_implementation.png",
+    "notionDiagram": "04_Implementation_Blueprint/WB-0092_elementor_brain_implementation_notion.jpg",
+    "guide": "04_Implementation_Blueprint/WB-0092_elementor_blueprint.md",
+    "note": "29章分析で確定した実際のSection構成（10区分）に基づきsections y/heightを更新した確定版。Roof Park Projectセクションは低コントラスト表示のため推定区切り。Dropboxへの同期は未実施。"
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
