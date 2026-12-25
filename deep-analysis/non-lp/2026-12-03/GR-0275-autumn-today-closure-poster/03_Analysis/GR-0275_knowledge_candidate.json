@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0275",
+  "media_type": "GR",
+  "title": "秋の本日臨時休業のお知らせポスター",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/poster-template-26497",
+    "capture_url": "https://www.design-ac.net/free-template/poster-template-26497",
+    "official_url": "https://www.design-ac.net/free-template/poster-template-26497"
+  },
+  "analysis": {
+    "summary": "紅葉の額縁装飾と白い角丸パネルで情報領域を分離し、「本日」固定表現により日付入力そのものを不要にした臨時休業告知ポスター。見出しを文章に組み込む一文構成と区切り線で分離した謝罪文が、緊急性の高い告知を丁寧に伝える。",
+    "score": {
+      "visual": 16,
+      "clarity": 17,
+      "originality": 9,
+      "reusability": 18,
+      "learning": 11,
+      "evidence": 6,
+      "total": 77
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "店舗の当日臨時休業を即座に告知する",
+        "reuse": "紅葉額縁＋白パネル＋「本日」固定表現による日付入力省略の構成",
+        "evidence": "GR-0275_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "ポスターの用件（臨時休業）を即座に確定する",
+        "reuse": "見出しをパネルの背景装飾と同系色にする配色手法",
+        "evidence": "GR-0275_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "いつの休業かを明確にし、謝罪の意を伝える",
+        "reuse": "見出しを文章に組み込む一文構成＋区切り線で分離した定型謝罪文",
+        "evidence": "GR-0275_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "秋の季節感を視覚的に演出する",
+        "reuse": "中央情報領域を囲む額縁型の季節モチーフ装飾",
+        "evidence": "GR-0275_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "紅葉装飾から情報領域を分離し、可読性を確保する",
+        "reuse": "紅葉額縁から独立させた白角丸パネルによる情報領域の分離",
+        "evidence": "GR-0275_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "発行主体（店舗）を示す",
+        "reuse": "パネル最下部中央への店舗名単独配置",
+        "evidence": "GR-0275_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "「本日」固定表現で日付入力ミスのリスクを排除",
+    "白パネルで情報領域を明確に分離",
+    "見出しを文章に組み込む自然な一文構成"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "再開予定日の記載がない",
+      "evidence": "画像内に翌日以降の営業予定の記載がない",
+      "fix": "「明日より通常営業いたします」等を追記する",
+      "effect": "来店者の計画が立てやすくなる",
+      "metric": "翌日以降の来店数"
+    },
+    {
+      "priority": "P1",
+      "issue": "問い合わせ先の記載がない",
+      "evidence": "画像内に連絡先の記載なし",
+      "fix": "電話番号・SNSアカウント等を一言追加する",
+      "effect": "緊急時の問い合わせ対応が可能になる",
+      "metric": "問い合わせ対応件数"
+    },
+    {
+      "priority": "P2",
+      "issue": "休業理由の記載がない",
+      "evidence": "「誠に勝手ながら」のみで理由が不明",
+      "fix": "差し支えない範囲で理由を明記する",
+      "effect": "来店者の納得感向上",
+      "metric": "問い合わせ件数の減少"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "紅葉額縁＋白パネル＋「本日」固定表現による日付入力省略の構成",
+      "keep": "額縁装飾＋白パネル＋「本日」固定語の構成",
+      "replace": "パターン、配色、店舗名"
+    },
+    {
+      "id": "C02",
+      "name": "見出しを文章に組み込む一文構成＋区切り線で分離した定型謝罪文",
+      "keep": "一文構成＋区切り線分離の原則",
+      "replace": "具体的な店舗名"
+    },
+    {
+      "id": "C03",
+      "name": "紅葉額縁から独立させた白角丸パネルによる情報領域の分離",
+      "keep": "額縁＋独立パネルの二層構成",
+      "replace": "具体的なモチーフの種類・配色"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「ACジョップ」の店舗名プレースホルダー、具体的な紅葉イラストの配色・配置",
+    "reusable": "紅葉額縁＋白パネル＋「本日」固定表現の構成、一文構成＋区切り線分離の謝罪文フォーマット、額縁＋独立パネルの二層構成"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/poster-template-26497",
+      "GR-0275_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
