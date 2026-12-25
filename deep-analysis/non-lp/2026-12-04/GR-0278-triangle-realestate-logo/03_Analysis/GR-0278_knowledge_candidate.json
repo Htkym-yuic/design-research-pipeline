@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0278",
+  "media_type": "GR",
+  "title": "三角形の不動産ロゴ",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/logo-template-3004",
+    "capture_url": "https://www.design-ac.net/free-template/logo-template-3004",
+    "official_url": "https://www.design-ac.net/free-template/logo-template-3004"
+  },
+  "analysis": {
+    "summary": "二重輪郭の三角形に家型シルエットの切り欠きを組み込んだ不動産業ロゴ。社名をマークと同系色にし、スロガンを別色で添える構成で、ペールピンク系の同系色濃淡によるブランドイメージを作る。",
+    "score": {
+      "visual": 14,
+      "clarity": 16,
+      "originality": 9,
+      "reusability": 16,
+      "learning": 10,
+      "evidence": 3,
+      "total": 68
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "不動産業のロゴとして、業種を直感的に示し、社名を記憶させる",
+        "reuse": "二重輪郭の三角形＋家型シルエット＋土台線のロゴマーク構成",
+        "evidence": "GR-0278_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "業種（不動産）を視覚的に示す主役要素",
+        "reuse": "二重輪郭の三角形＋家型シルエットの切り欠きという記号的表現",
+        "evidence": "GR-0278_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "社名を明示し、スロガンで補足する",
+        "reuse": "社名をマークと同系色にし、スロガンを別色の小さい文字で添える構成",
+        "evidence": "GR-0278_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "不動産業（住宅）を具体的に示唆する",
+        "reuse": "背景色と同系色の切り欠きによる「くり抜き」表現",
+        "evidence": "GR-0278_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "ロゴマークを引き立てる土台となる",
+        "reuse": "背景とロゴマークを同系色の濃淡で統一する配色原則",
+        "evidence": "GR-0278_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "ブランドの視覚的アイデンティティそのものを提供する",
+        "reuse": "ロゴマーク＋社名＋スロガンの三要素構成",
+        "evidence": "GR-0278_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "三角形＋家型シルエットで業種を直感的に示す記号性",
+    "同系色の濃淡による統一感のある配色",
+    "くり抜き表現によるシンプルな造形"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "配色バリエーションがない",
+      "evidence": "ペールピンク・コーラルピンクの一色展開のみ",
+      "fix": "ネイビー・グリーン等の配色バリエーションを追加提示する",
+      "effect": "業種イメージに応じた選択肢拡大",
+      "metric": "テンプレート選択率"
+    },
+    {
+      "priority": "P1",
+      "issue": "具体的な事業内容が伝わらない",
+      "evidence": "ロゴ単体に売買・賃貸等の区別がない",
+      "fix": "スロガン欄で事業内容を補足する運用を案内する",
+      "effect": "ブランドメッセージの明確化",
+      "metric": "問い合わせ時の業務内容理解度"
+    },
+    {
+      "priority": "P2",
+      "issue": "モノクロ版の提示がない",
+      "evidence": "カラー版のみの掲載",
+      "fix": "単色・白黒版のロゴバリエーションを追加する",
+      "effect": "印刷・用途に応じた使い分けが可能になる",
+      "metric": "印刷適性の向上"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "二重輪郭の三角形＋家型シルエットの切り欠きという記号的表現",
+      "keep": "二重輪郭三角形＋家型切り欠きの構成",
+      "replace": "配色、比率"
+    },
+    {
+      "id": "C02",
+      "name": "社名をマークと同系色にし、スロガンを別色の小さい文字で添える構成",
+      "keep": "マーク同系色の社名＋別色スロガンの構成",
+      "replace": "具体的な社名・スロガン"
+    },
+    {
+      "id": "C03",
+      "name": "背景とロゴマークを同系色の濃淡で統一する配色原則",
+      "keep": "同系色濃淡の配色原則",
+      "replace": "具体的な色相"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「LOREM IPSUM」「YOUR SLOGAN」のダミーテキスト、ロゴマークの具体的な形状・比率",
+    "reusable": "二重輪郭三角形＋家型切り欠きの構成、マーク同系色の社名＋別色スロガンの構成、同系色濃淡の配色原則"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/logo-template-3004",
+      "GR-0278_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}

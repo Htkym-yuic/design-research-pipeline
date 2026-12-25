@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0280",
+  "media_type": "GR",
+  "title": "忘年会新年会の予約案内ポスター",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/poster-template-26531",
+    "capture_url": "https://www.design-ac.net/free-template/poster-template-26531",
+    "official_url": "https://www.design-ac.net/free-template/poster-template-26531"
+  },
+  "analysis": {
+    "summary": "赤背景の超大型見出し「忘年会」「新年会」と乾杯写真で高い視認性と情緒的訴求を両立し、黒帯の店舗名＋QRコードで即時予約導線を提供する店頭掲示ポスター。2つの季節イベント名を併記することで長い販促期間をカバーする設計。",
+    "score": {
+      "visual": 17,
+      "clarity": 17,
+      "originality": 10,
+      "reusability": 18,
+      "learning": 12,
+      "evidence": 7,
+      "total": 81
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "忘年会・新年会シーズンの宴会予約を店頭で訴求する",
+        "reuse": "赤背景の大型見出し＋乾杯写真＋黒帯の店舗名＋QR予約導線の上下2層構成",
+        "evidence": "GR-0280_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "イベント種別（忘年会・新年会）を即座に確定する",
+        "reuse": "白抜き＋黒縁取りの超大型見出しを赤背景最上部に配置する構成、2つの季節イベント名を併記して販促期間を延ばす手法",
+        "evidence": "GR-0280_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "予約受付中であることを明示する",
+        "reuse": "イベント名見出しの直下に行動喚起文を続けて配置する構成",
+        "evidence": "GR-0280_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "宴会の楽しさ・高揚感を視覚的に伝える",
+        "reuse": "見出しと黒帯の間に乾杯・飲食シーンの写真を挟み込む構成",
+        "evidence": "GR-0280_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "視認性の高い配色で掲示物としての訴求力を確保する",
+        "reuse": "赤（訴求）・黒（実務情報）という2層の色分け構成",
+        "evidence": "GR-0280_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "発行主体（店舗）を示し、予約への導線を提供する",
+        "reuse": "黒帯内で店舗名（左）と予約QRバッジ（右）を左右に分割配置する構成",
+        "evidence": "GR-0280_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "赤背景の超大型見出しによる高い視認性",
+    "乾杯写真による情緒的な訴求",
+    "QRコードによる即時予約導線"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "QRコード以外の予約手段がない",
+      "evidence": "画像内に電話番号等の記載なし",
+      "fix": "電話番号を黒帯に併記する",
+      "effect": "スマートフォン操作に不慣れな層の取りこぼし防止",
+      "metric": "電話予約件数"
+    },
+    {
+      "priority": "P1",
+      "issue": "価格帯・コース情報がない",
+      "evidence": "画像内に金額の記載なし",
+      "fix": "「コース3,000円〜」等の一言を追加する",
+      "effect": "来店検討の判断材料の充実",
+      "metric": "QRコード読み取り率"
+    },
+    {
+      "priority": "P2",
+      "issue": "開催期間の記載がない",
+      "evidence": "忘年会・新年会の具体的な実施期間が不明",
+      "fix": "「12月〜1月末まで」等の期間表示を追加する",
+      "effect": "予約可能時期の明確化",
+      "metric": "問い合わせ件数の減少"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "赤背景の大型見出し＋乾杯写真＋黒帯の店舗名＋QR予約導線の上下2層構成",
+      "keep": "赤（訴求）・黒（実務情報）の2層構成",
+      "replace": "写真内容、店舗名、配色"
+    },
+    {
+      "id": "C02",
+      "name": "白抜き＋黒縁取りの超大型見出しを赤背景最上部に配置する構成",
+      "keep": "白抜き＋黒縁取りの見出し処理",
+      "replace": "具体的なイベント名"
+    },
+    {
+      "id": "C03",
+      "name": "黒帯内で店舗名（左）と予約QRバッジ（右）を左右に分割配置する構成",
+      "keep": "左右分割の店舗名・QR配置",
+      "replace": "具体的な店舗名、QRコードの符号内容"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「店舗名入れる」のプレースホルダー文言、乾杯写真の具体的な内容、QRコードの符号内容",
+    "reusable": "赤（訴求）・黒（実務情報）の2層構成、白抜き＋黒縁取りの見出し処理、左右分割の店舗名・QR配置"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/poster-template-26531",
+      "GR-0280_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
