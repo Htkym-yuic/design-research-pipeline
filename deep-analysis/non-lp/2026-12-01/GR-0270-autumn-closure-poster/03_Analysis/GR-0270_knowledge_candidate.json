@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0270",
+  "media_type": "GR",
+  "title": "秋の臨時休業のお知らせポスター",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/poster-template-26502",
+    "capture_url": "https://www.design-ac.net/free-template/poster-template-26502",
+    "official_url": "https://www.design-ac.net/free-template/poster-template-26502"
+  },
+  "analysis": {
+    "summary": "紅葉イラストの額縁装飾で秋らしい季節感を演出しつつ「臨時休業のお知らせ」を中央に大きく配置し、日付・謝罪文を簡潔にまとめた店舗向け休業告知ポスター。日付はプレースホルダーのまま、休業理由・再開日・問い合わせ先の記載はない。",
+    "score": {
+      "visual": 16,
+      "clarity": 16,
+      "originality": 8,
+      "reusability": 17,
+      "learning": 10,
+      "evidence": 7,
+      "total": 74
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "店舗の臨時休業を簡潔に告知する",
+        "reuse": "紅葉額縁＋中央集約の情報配置（見出し・日付・謝罪文・店舗名）",
+        "evidence": "GR-0270_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "ポスターの用件を即座に確定する",
+        "reuse": "「〇〇のお知らせ」という丁寧な告知見出しの型",
+        "evidence": "GR-0270_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "具体的な休業日と謝罪の意を伝える",
+        "reuse": "日付強調＋定型謝罪文という休業告知の基本フォーマット",
+        "evidence": "GR-0270_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "秋の季節感を視覚的に演出する",
+        "reuse": "中央情報領域を囲む額縁型の季節モチーフ装飾",
+        "evidence": "GR-0270_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "紅葉装飾と文字情報を引き立てる土台となる",
+        "reuse": "クリーム色の単色背景＋額縁装飾という基本構成",
+        "evidence": "GR-0270_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "発行主体（店舗）を示す",
+        "reuse": "最下部中央への店舗名単独配置",
+        "evidence": "GR-0270_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "紅葉額縁で秋らしい季節感と丁寧な印象を両立",
+    "情報を4要素に絞り簡潔",
+    "定型謝罪文で丁寧な印象を補強"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "再開日の記載がない",
+      "evidence": "画像内に休業日以降の営業再開情報がない",
+      "fix": "「◯月◯日より通常営業いたします」等を追記する",
+      "effect": "来店者の計画が立てやすくなる",
+      "metric": "再開後の来店数"
+    },
+    {
+      "priority": "P1",
+      "issue": "休業理由の記載がない",
+      "evidence": "「誠に勝手ながら」のみで理由が不明",
+      "fix": "「設備点検のため」等、差し支えない範囲で理由を明記する",
+      "effect": "来店者の納得感向上",
+      "metric": "問い合わせ件数の減少"
+    },
+    {
+      "priority": "P2",
+      "issue": "問い合わせ先の記載がない",
+      "evidence": "画像内に連絡先の記載なし",
+      "fix": "電話番号・SNSアカウント等を一言追加する",
+      "effect": "緊急時の問い合わせ対応が可能になる",
+      "metric": "問い合わせ対応件数"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "紅葉額縁＋中央集約の情報配置",
+      "keep": "額縁装飾＋中央情報領域の構成",
+      "replace": "パターン、配色"
+    },
+    {
+      "id": "C02",
+      "name": "日付強調＋定型謝罪文という休業告知の基本フォーマット",
+      "keep": "日付強調＋謝罪文の二段構成",
+      "replace": "具体的な日付"
+    },
+    {
+      "id": "C03",
+      "name": "中央情報領域を囲む額縁型の季節モチーフ装飾",
+      "keep": "額縁型装飾の配置原則",
+      "replace": "具体的なモチーフの種類・配色"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「ACショップ」の店舗名プレースホルダー、具体的な紅葉イラストの配色・配置、具体的な日付",
+    "reusable": "紅葉額縁＋中央集約の情報配置、日付強調＋定型謝罪文のフォーマット、額縁型季節モチーフ装飾の原則"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/poster-template-26502",
+      "GR-0270_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
