@@ -2238,3 +2238,35 @@ test("アーカイブ画像の取得: lp-archive の PC版・スマホ版を alt
   const legacy = `<script type="application/ld+json">{"contentUrl": "https://rdlp.jp/image/lp-archive/103545/full.jpg"}</script><img src="/image/lp-archive/103545/full.jpg.webp">`;
   assert.equal(parseArchiveFullImages(legacy, "https://rdlp.jp/archives/otherdesign/lp/229262").length, 1);
 });
+
+test("export-dis-layer: same_lp のみレコード化し、reserved_for_library は対象外にする", async () => {
+  const { toLayerRecord } = await import("./export-dis-layer.mjs");
+  const analysis = {
+    disId: "DIS-LP-9999", media: "lp", reviewState: "未レビュー", generatedAt: "2026-12-11T00:00:00.000Z",
+    caseSelection: { conversionGoal: "purchase", mindStage: "productAware", priceBand: "mid", considerationWeight: "medium", evidence: "e", confidence: "high" },
+    axes: [{ key: "purpose_fit", score: 4, evidence: "ev", confidence: "medium" }],
+    units: [{ id: "U1", sectionRef: "上部", lpSectionType: "hero", mustReplace: ["写真"], reuseStructure: "2カラム", confidence: "medium" }],
+    rights: { noReuse: ["ロゴ"] },
+  };
+  const sameLp = { disId: "DIS-LP-9999", relation: "same_lp", primaryId: "LP-0001" };
+  const rec = toLayerRecord(analysis, sameLp);
+  assert.equal(rec.primaryId, "LP-0001");
+  assert.equal(rec.relation, "same_lp");
+  assert.equal(rec.axes[0].label, "目的適合"); // AXES のラベルで補完される
+  assert.equal(rec.sections[0].lpSectionType, "hero");
+  assert.deepEqual(rec.rights, { noReuse: ["ロゴ"] });
+  const reserved = { disId: "DIS-LP-9999", relation: "reserved_for_library", primaryId: "LP-0245" };
+  assert.equal(toLayerRecord(analysis, reserved), null);
+  assert.equal(toLayerRecord(analysis, undefined), null);
+});
+
+test("export-dis-layer: ドライランで実データを集計できる（現状、same_lp と dis-2.1 分析の重なりは無い）", async () => {
+  const root = path.resolve(here, "../..");
+  const { stdout, status } = spawnSync(process.execPath, [path.join(root, "scripts/dis/export-dis-layer.mjs")], { encoding: "utf8" });
+  assert.equal(status, 0);
+  const report = JSON.parse(stdout);
+  assert.equal(report.mode, "dry-run");
+  assert.equal(report.v21FilesFound, 7);
+  assert.equal(report.recordCount, 0);
+  assert.equal(report.skippedNotSameLp.length, 7);
+});
