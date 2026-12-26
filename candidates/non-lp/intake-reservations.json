@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:54:18.100Z",
+  "updatedAt": "2026-12-26T19:44:06.266Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -1401,6 +1401,18 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-25T20:54:18.100Z"
+    },
+    {
+      "id": "CV-0071",
+      "title": "Red Black White Modern Editorial Minimalist Photo Instagram Post",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAHDkt9WwQQ/1/0/320w-qFzAh8oXaqw.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHDkt9WwQQ-red-black-white-modern-editorial-minimalist-photo-instagram-post/",
+      "imageUrl": "https://template.canva.com/EAHDkt9WwQQ/1/0/320w-qFzAh8oXaqw.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-26T19:44:06.266Z"
     },
     {
       "id": "GR-0001",
@@ -10024,6 +10036,30 @@
       "reservedAt": "2026-12-25T20:54:18.100Z"
     },
     {
+      "id": "PAT-0143",
+      "title": "喫茶くらや | くらやのてりんぬに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://kurayasoba.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/kurayasoba/",
+      "imageUrl": null,
+      "materialId": "PAT-0143",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-26T19:44:06.266Z"
+    },
+    {
+      "id": "PAT-0144",
+      "title": "Red Black White Modern Editorial Minimalist Photo Instagram Postに見る反復可能なテンプレート構造",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Canva）",
+      "captureUrl": "https://template.canva.com/EAHDkt9WwQQ/1/0/320w-qFzAh8oXaqw.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHDkt9WwQQ-red-black-white-modern-editorial-minimalist-photo-instagram-post/",
+      "imageUrl": null,
+      "materialId": "PAT-0144",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-26T19:44:06.266Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -17331,6 +17367,18 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-25T20:54:18.100Z"
+    },
+    {
+      "id": "WB-0141",
+      "title": "喫茶くらや | くらやのてりんぬ",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://kurayasoba.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/kurayasoba/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/kuraya_pstz5_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-26T19:44:06.266Z"
     }
   ]
 }
