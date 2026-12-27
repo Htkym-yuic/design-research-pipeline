@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:44:06.266Z",
+  "updatedAt": "2026-12-27T20:05:17.137Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -1413,6 +1413,18 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-26T19:44:06.266Z"
+    },
+    {
+      "id": "CV-0072",
+      "title": "Green Minimalist Simple Scrapbook Photo Frame Instagram Post",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAHJbqAYe04/1/0/320w-v2hw2MWWRZ8.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHJbqAYe04-green-minimalist-simple-scrapbook-photo-frame-instagram-post/",
+      "imageUrl": "https://template.canva.com/EAHJbqAYe04/1/0/320w-v2hw2MWWRZ8.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-27T20:05:17.137Z"
     },
     {
       "id": "GR-0001",
@@ -10060,6 +10072,30 @@
       "reservedAt": "2026-12-26T19:44:06.266Z"
     },
     {
+      "id": "PAT-0145",
+      "title": "Green Minimalist Simple Scrapbook Photo Frame Instagram Postに見る反復可能なテンプレート構造",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Canva）",
+      "captureUrl": "https://template.canva.com/EAHJbqAYe04/1/0/320w-v2hw2MWWRZ8.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHJbqAYe04-green-minimalist-simple-scrapbook-photo-frame-instagram-post/",
+      "imageUrl": null,
+      "materialId": "PAT-0145",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-27T20:05:17.137Z"
+    },
+    {
+      "id": "PAT-0146",
+      "title": "FDD by Logramに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://logram.co.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/fdd-logram/",
+      "imageUrl": null,
+      "materialId": "PAT-0146",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-27T20:05:17.137Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -17379,6 +17415,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-26T19:44:06.266Z"
+    },
+    {
+      "id": "WB-0142",
+      "title": "FDD by Logram",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://logram.co.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/fdd-logram/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/fdd_p1npx_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-27T20:05:17.137Z"
+    },
+    {
+      "id": "WB-0143",
+      "title": "URBAN RESEARCH 2026 Winter Holiday わたしにも ありがとう。 | URBAN RESEARCH公式ファッション通販",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.urban-research.jp/shop/pages/c-special-onlinestore-261127-holiday.aspx",
+      "sourceDetailUrl": "https://sankoudesign.com/web/urbanresearch-2026holiday/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/urbanresearchholiday_xx74z_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-27T20:05:17.137Z"
     }
   ]
 }

@@ -24,11 +24,11 @@
   },
   "web": {
     "prefix": "WB",
-    "existingMax": 141,
-    "nextNumber": 142,
+    "existingMax": 143,
+    "nextNumber": 144,
     "digits": 4,
     "sourceOfTruth": "Notion 03｜Webサイトリサーチライブラリー",
-    "lastReservationAt": "2026-12-26T19:44:06.267Z"
+    "lastReservationAt": "2026-12-27T20:05:17.138Z"
   },
   "graphic": {
     "prefix": "GR",
@@ -48,19 +48,19 @@
   },
   "patterns": {
     "prefix": "PAT",
-    "existingMax": 144,
-    "nextNumber": 145,
+    "existingMax": 146,
+    "nextNumber": 147,
     "digits": 4,
     "sourceOfTruth": "Notion 06｜デザイン原則・パターン",
-    "lastReservationAt": "2026-12-26T19:44:06.266Z"
+    "lastReservationAt": "2026-12-27T20:05:17.137Z"
   },
   "canva": {
     "prefix": "CV",
-    "existingMax": 71,
-    "nextNumber": 72,
+    "existingMax": 72,
+    "nextNumber": 73,
     "digits": 4,
     "sourceOfTruth": "Notion 07｜Canvaリサーチライブラリー",
-    "lastReservationAt": "2026-12-26T19:44:06.267Z"
+    "lastReservationAt": "2026-12-27T20:05:17.138Z"
   },
   "illustrationAc": {
     "prefix": "ILAC",
