@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:05:17.137Z",
+  "updatedAt": "2026-12-29T00:25:52.776Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -1425,6 +1425,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-27T20:05:17.137Z"
+    },
+    {
+      "id": "CV-0073",
+      "title": "Aesthetic Personal Vision Board Instagram Post",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAHaOUmFzC4/1/0/320w-8_97istVXPA.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHaOUmFzC4-aesthetic-personal-vision-board-instagram-post/",
+      "imageUrl": "https://template.canva.com/EAHaOUmFzC4/1/0/320w-8_97istVXPA.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-29T00:25:52.776Z"
+    },
+    {
+      "id": "CV-0074",
+      "title": "Brown and Beige Cozy Cafe Collage Instagram Post",
+      "mediaType": "Canva",
+      "sourceName": "Canva",
+      "captureUrl": "https://template.canva.com/EAHLrwzgnsc/1/0/320w-nSRWuEKKPVU.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHLrwzgnsc-brown-and-beige-cozy-cafe-collage-instagram-post/",
+      "imageUrl": "https://template.canva.com/EAHLrwzgnsc/1/0/320w-nSRWuEKKPVU.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-29T00:25:52.776Z"
     },
     {
       "id": "GR-0001",
@@ -10094,6 +10118,18 @@
       "materialId": "PAT-0146",
       "authorProfileUrl": null,
       "reservedAt": "2026-12-27T20:05:17.137Z"
+    },
+    {
+      "id": "PAT-0147",
+      "title": "Aesthetic Personal Vision Board Instagram Postに見る反復可能なテンプレート構造",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（Canva）",
+      "captureUrl": "https://template.canva.com/EAHaOUmFzC4/1/0/320w-8_97istVXPA.jpg",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHaOUmFzC4-aesthetic-personal-vision-board-instagram-post/",
+      "imageUrl": null,
+      "materialId": "PAT-0147",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-29T00:25:52.776Z"
     },
     {
       "id": "PHAC-0001",

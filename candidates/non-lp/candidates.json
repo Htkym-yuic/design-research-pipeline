@@ -1,71 +1,19 @@
 {
-  "collectedAt": "2026-12-27T20:05:17.137Z",
-  "candidateCount": 5,
+  "collectedAt": "2026-12-29T00:25:52.776Z",
+  "candidateCount": 3,
   "candidates": [
     {
-      "id": "WB-0142",
-      "status": "candidate",
-      "mediaType": "Web",
-      "sourceKey": "web",
-      "title": "FDD by Logram",
-      "captureUrl": "https://logram.co.jp/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/fdd_p1npx_t-400x350.jpg",
-      "landingUrl": null,
-      "sourceName": "SANKOU!",
-      "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/fdd-logram/",
-      "library": "Web_Research_Library",
-      "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
-      "saveImage": true,
-      "materialId": null,
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "width": 400,
-        "height": 350,
-        "alt": "FDD by Logram",
-        "subtype": null,
-        "subtypeLabel": null
-      }
-    },
-    {
-      "id": "WB-0143",
-      "status": "candidate",
-      "mediaType": "Web",
-      "sourceKey": "web",
-      "title": "URBAN RESEARCH 2026 Winter Holiday わたしにも ありがとう。 | URBAN RESEARCH公式ファッション通販",
-      "captureUrl": "https://www.urban-research.jp/shop/pages/c-special-onlinestore-261127-holiday.aspx",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/urbanresearchholiday_xx74z_t-400x350.jpg",
-      "landingUrl": null,
-      "sourceName": "SANKOU!",
-      "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/urbanresearch-2026holiday/",
-      "library": "Web_Research_Library",
-      "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
-      "saveImage": true,
-      "materialId": null,
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "width": 400,
-        "height": 350,
-        "alt": "URBAN RESEARCH 2026 Winter Holiday わたしにも ありがとう。 | URBAN RESEARCH公式ファッション通販",
-        "subtype": null,
-        "subtypeLabel": null
-      }
-    },
-    {
-      "id": "CV-0072",
+      "id": "CV-0073",
       "status": "candidate",
       "mediaType": "Canva",
       "sourceKey": "canva",
-      "title": "Green Minimalist Simple Scrapbook Photo Frame Instagram Post",
-      "captureUrl": "https://template.canva.com/EAHJbqAYe04/1/0/320w-v2hw2MWWRZ8.jpg",
-      "imageUrl": "https://template.canva.com/EAHJbqAYe04/1/0/320w-v2hw2MWWRZ8.jpg",
+      "title": "Aesthetic Personal Vision Board Instagram Post",
+      "captureUrl": "https://template.canva.com/EAHaOUmFzC4/1/0/320w-8_97istVXPA.jpg",
+      "imageUrl": "https://template.canva.com/EAHaOUmFzC4/1/0/320w-8_97istVXPA.jpg",
       "landingUrl": null,
       "sourceName": "Canva",
       "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
-      "sourceDetailUrl": "https://www.canva.com/templates/EAHJbqAYe04-green-minimalist-simple-scrapbook-photo-frame-instagram-post/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHaOUmFzC4-aesthetic-personal-vision-board-instagram-post/",
       "library": "Canva_Research_Library",
       "notionEnv": "NOTION_CANVA_DATA_SOURCE_ID",
       "saveImage": true,
@@ -75,27 +23,53 @@
       "metadata": {
         "width": 299,
         "height": 374,
-        "alt": "Green Minimalist Simple Scrapbook Photo Frame Instagram Post",
+        "alt": "Aesthetic Personal Vision Board Instagram Post",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0145",
+      "id": "CV-0074",
+      "status": "candidate",
+      "mediaType": "Canva",
+      "sourceKey": "canva",
+      "title": "Brown and Beige Cozy Cafe Collage Instagram Post",
+      "captureUrl": "https://template.canva.com/EAHLrwzgnsc/1/0/320w-nSRWuEKKPVU.jpg",
+      "imageUrl": "https://template.canva.com/EAHLrwzgnsc/1/0/320w-nSRWuEKKPVU.jpg",
+      "landingUrl": null,
+      "sourceName": "Canva",
+      "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHLrwzgnsc-brown-and-beige-cozy-cafe-collage-instagram-post/",
+      "library": "Canva_Research_Library",
+      "notionEnv": "NOTION_CANVA_DATA_SOURCE_ID",
+      "saveImage": true,
+      "materialId": null,
+      "authorProfileUrl": null,
+      "searchTerm": null,
+      "metadata": {
+        "width": 299,
+        "height": 374,
+        "alt": "Brown and Beige Cozy Cafe Collage Instagram Post",
+        "subtype": null,
+        "subtypeLabel": null
+      }
+    },
+    {
+      "id": "PAT-0147",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "Green Minimalist Simple Scrapbook Photo Frame Instagram Postに見る反復可能なテンプレート構造",
-      "captureUrl": "https://template.canva.com/EAHJbqAYe04/1/0/320w-v2hw2MWWRZ8.jpg",
+      "title": "Aesthetic Personal Vision Board Instagram Postに見る反復可能なテンプレート構造",
+      "captureUrl": "https://template.canva.com/EAHaOUmFzC4/1/0/320w-8_97istVXPA.jpg",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（Canva）",
       "sourceUrl": "https://www.canva.com/templates/search/instagram-posts/",
-      "sourceDetailUrl": "https://www.canva.com/templates/EAHJbqAYe04-green-minimalist-simple-scrapbook-photo-frame-instagram-post/",
+      "sourceDetailUrl": "https://www.canva.com/templates/EAHaOUmFzC4-aesthetic-personal-vision-board-instagram-post/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0145",
+      "materialId": "PAT-0147",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -109,39 +83,7 @@
         "rule": "画像枠・見出し・補足情報の位置を固定し、素材を差し替えても情報階層が崩れない構造を作る。",
         "cautions": "テンプレートの複製ではなく、グリッド・余白・主従関係のみを参考にする。",
         "evidenceIds": [
-          "CV-0072"
-        ]
-      }
-    },
-    {
-      "id": "PAT-0146",
-      "status": "candidate",
-      "mediaType": "Pattern",
-      "sourceKey": "patterns",
-      "title": "FDD by Logramに見るPC・SPの情報優先順位",
-      "captureUrl": "https://logram.co.jp/",
-      "imageUrl": null,
-      "landingUrl": null,
-      "sourceName": "日次収集から抽出（SANKOU!）",
-      "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/fdd-logram/",
-      "library": "Pattern_Research_Library",
-      "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
-      "saveImage": false,
-      "materialId": "PAT-0146",
-      "authorProfileUrl": null,
-      "searchTerm": null,
-      "metadata": {
-        "collectionMode": "derived_pattern",
-        "patternType": "情報設計",
-        "targetMedia": [
-          "Web",
-          "LP"
-        ],
-        "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
-        "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
-        "evidenceIds": [
-          "WB-0142"
+          "CV-0073"
         ]
       }
     }
@@ -160,8 +102,8 @@
       "key": "web",
       "sourceName": "SANKOU!",
       "status": "collected",
-      "found": 31,
-      "accepted": 2,
+      "found": 27,
+      "accepted": 0,
       "reason": null,
       "diagnostic": null
     },
@@ -253,8 +195,8 @@
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 43,
-      "accepted": 1,
+      "found": 42,
+      "accepted": 2,
       "reason": null,
       "diagnostic": null
     },
@@ -266,9 +208,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E3%82%B7%E3%83%8B%E3%82%A2",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: CSB0q2jb9g8QboF-iFLkHfFt4q8KAdb02Rez1bbiZHzxd",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: VTxvbhQZ58uEf6Gg3-5El6UnJUBCh5mh_f_hY-IQBTSJb",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -281,9 +223,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E3%82%B7%E3%83%8B%E3%82%A2",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: WANFmA6kavmFIlFqAdz0JTTHcR23lu7FwH97R2-IDiXYc",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: ZHJaxggObW69wDcBUppQI4uWnRalvxnFNOJNisZqC49nD",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -292,8 +234,8 @@
       "key": "patterns",
       "sourceName": "日次収集から抽出",
       "status": "collected",
-      "found": 2,
-      "accepted": 2,
+      "found": 1,
+      "accepted": 1,
       "reason": null,
       "diagnostic": null
     }
