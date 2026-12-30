@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0284",
+  "media_type": "GR",
+  "title": "秋の屋外イベントチラシテンプレート",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/flyer-template-25435",
+    "capture_url": "https://www.design-ac.net/free-template/flyer-template-25435",
+    "official_url": "https://www.design-ac.net/free-template/flyer-template-25435"
+  },
+  "analysis": {
+    "summary": "音楽ステージとものづくり広場という2つの屋外イベントコンテンツを上部2ボックスで具体的に紹介し、中央見出しでイベント名を確定、無料・予約不要・雨天時対応を明示した親子向け地域イベントチラシ。楽器を演奏する動物キャラクターイラストがプログラム内容と連動して親しみやすさを演出する。",
+    "score": {
+      "visual": 18,
+      "clarity": 18,
+      "originality": 11,
+      "reusability": 19,
+      "learning": 13,
+      "evidence": 6,
+      "total": 85
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "地域交流センター主催の親子向け屋外イベントへの参加を呼びかける",
+        "reuse": "2ブロックのプログラム紹介＋中央見出し＋動物キャラクター＋主催者・問い合わせの情報設計",
+        "evidence": "GR-0284_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "イベント名を確定する",
+        "reuse": "小見出し（ターゲット明示）＋複数プログラム名を接続詞で連結した大見出しの構成",
+        "evidence": "GR-0284_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "具体的な体験内容と参加に必要な実務情報を提供する",
+        "reuse": "左右2ボックスでの具体的プログラム紹介＋日時・会場＋参加条件・注意書きの三段構成",
+        "evidence": "GR-0284_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "秋の屋外イベントらしい季節感と親しみやすい雰囲気を演出する",
+        "reuse": "イベント内容と連動した動物キャラクターイラストを下部に配置する手法",
+        "evidence": "GR-0284_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "秋の屋外イベントらしい暖かみのある世界観の土台を作る",
+        "reuse": "オレンジ〜黄色のグラデーション背景による温かみの演出手法",
+        "evidence": "GR-0284_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "主催者と問い合わせ先を示す",
+        "reuse": "主催者名＋受付時間付きの電話番号＋メールアドレスという問い合わせ情報の構成",
+        "evidence": "GR-0284_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "具体的なプログラム内容の箇条書きによる参加判断のしやすさ",
+    "無料・予約不要・雨天時対応の明示による参加ハードルの低さ",
+    "イベント内容と連動した動物キャラクターによる親しみやすさ"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "定員・受付開始時刻が不明",
+      "evidence": "画像内に定員・受付時刻の記載なし",
+      "fix": "「定員〇名・受付10:00〜」等を追記する",
+      "effect": "混雑時の対応・来場計画の明確化",
+      "metric": "当日の混乱・問い合わせ件数の減少"
+    },
+    {
+      "priority": "P1",
+      "issue": "対象年齢の記載がない",
+      "evidence": "画像内に年齢の目安がない",
+      "fix": "「対象: 3歳〜小学生」等を追記する",
+      "effect": "参加判断の的確化",
+      "metric": "参加者満足度の向上"
+    },
+    {
+      "priority": "P2",
+      "issue": "駐車場・アクセス情報がない",
+      "evidence": "会場名のみでアクセス方法が不明",
+      "fix": "最寄り駅・駐車場の有無を追記する",
+      "effect": "来場のしやすさ向上",
+      "metric": "来場者数の増加"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "2ブロックのプログラム紹介＋中央見出し＋動物キャラクター＋主催者・問い合わせの情報設計",
+      "keep": "2ボックス紹介＋見出し＋キャラクター＋問い合わせの構成",
+      "replace": "具体的なプログラム内容、主催者名、キャラクター"
+    },
+    {
+      "id": "C02",
+      "name": "小見出し（ターゲット明示）＋複数プログラム名を接続詞で連結した大見出しの構成",
+      "keep": "小見出し＋複数プログラム連結見出しの構成",
+      "replace": "具体的なプログラム名"
+    },
+    {
+      "id": "C03",
+      "name": "左右2ボックスでの具体的プログラム紹介＋日時・会場＋参加条件・注意書きの三段構成",
+      "keep": "2ボックス紹介＋実務情報＋参加条件の三段構成",
+      "replace": "具体的なプログラム内容、日時、会場"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「芙蓉地域交流センター」の主催者名プレースホルダー、動物キャラクターイラストの具体的な図案、電話・メールのプレースホルダー、具体的なプログラム内容・日付・会場名",
+    "reusable": "2ボックス紹介＋見出し＋キャラクター＋問い合わせの構成、小見出し＋複数プログラム連結見出しの構成、2ボックス紹介＋実務情報＋参加条件の三段構成"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/flyer-template-25435",
+      "GR-0284_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}

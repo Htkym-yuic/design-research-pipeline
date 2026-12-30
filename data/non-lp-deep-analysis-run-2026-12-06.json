@@ -1,0 +1,53 @@
+{
+  "schema_version": "drs-weekly-run-1.0",
+  "run_date": "2026-12-06",
+  "run_mode": "daily_auto_deep_analysis_loop",
+  "scope_note": "日次自動実行（深い分析ループ）。2026-11-22収集分の最初の3件GR-0284・GR-0285・GR-0286を処理した。",
+  "selected": [
+    {
+      "id": "GR-0284",
+      "title": "秋の屋外イベントチラシテンプレート",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 85,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    },
+    {
+      "id": "GR-0285",
+      "title": "秋の感謝祭SALE！イラストポスター",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 80,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    },
+    {
+      "id": "GR-0286",
+      "title": "真ん中に枯れ葉イラストの入った秋食向けバナー",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 79,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied",
+      "note": "GR-0280・GR-0281と共通する唐揚げ・ビアグラス要素、同系統の日付表記形式を確認し、同一制作元のテンプレートシリーズの一環である可能性を記録した。"
+    }
+  ],
+  "deferred_to_next_run": [
+    {"id": "GR-0287", "title": "モダンな縦長ビジネス名刺デザイン", "reservedAt": "2026-11-22T16:18:17.451Z"},
+    {"id": "GR-0288", "title": "3つのひし形の組み合わせのロゴ", "reservedAt": "2026-11-22T16:18:17.451Z"},
+    {"note": "GR-0287〜0288は2026-11-22収集分の残り2件で、次回優先的に処理する。続けて2026-11-23収集分（GR-0289筋力アップ教室の案内チラシ以降）に着手する。2026-09-27〜2026-11-16の間に収集された、まだ深い分析が完了していない可能性のあるGR/WB/PT/BN候補の全量は本セッションでは未監査。"}
+  ],
+  "excluded_out_of_scope": [],
+  "gaps": [
+    "Dropbox正本昇格は未実施（ユーザー確認待ち、絶対にしないことに該当するため）。",
+    "GitHub MCPサーバーが組織単位で廃止されたため、PR作成は`gh api`（REST）経由で継続している。",
+    "Notion更新は、2026-11-13頃から断続的に発生しているコンテナ/ワーカー再起動により本セッションでも複数回中断され続けている。GR-0260〜GR-0286、WB-0091〜WB-0092の29件すべてnotion_status=pendingのまま。環境の安定性を見極めるため、本サイクルも試行を見送った。",
+    "候補の繰り越しバックログは、intake-reservations.json全体で1367件に達しており、1日2〜3件のペースでは到底追いつかない規模まで拡大している。",
+    "PR #18〜#38（2026-10-10〜2026-12-05作成分）はすべてオープンのままマージされておらず、本パイプラインの成果物が1ヶ月半以上レビューされていない可能性が高い。"
+  ],
+  "cbs_production_sync": "not_applied_user_confirmation_required"
+}
