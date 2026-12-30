@@ -1,0 +1,56 @@
+{
+  "schema_version": "drs-weekly-run-1.0",
+  "run_date": "2026-12-04",
+  "run_mode": "daily_auto_deep_analysis_loop",
+  "scope_note": "日次自動実行（深い分析ループ）。GR-0278を処理し2026-11-20収集分を完了。続けて2026-11-21収集分の最も古い2件GR-0279・GR-0280を処理した。",
+  "selected": [
+    {
+      "id": "GR-0278",
+      "title": "三角形の不動産ロゴ",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 68,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    },
+    {
+      "id": "GR-0279",
+      "title": "ヨガイベントチラシ",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 82,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    },
+    {
+      "id": "GR-0280",
+      "title": "忘年会新年会の予約案内ポスター",
+      "analysis": "completed",
+      "markdown_validation_warnings": 0,
+      "knowledge_json": "validated",
+      "score": 81,
+      "notion": "pending",
+      "cbs_production_sync": "not_applied"
+    }
+  ],
+  "deferred_to_next_run": [
+    {"id": "GR-0281", "title": "くすみカラーでちぎり模様の秋食向けバナー", "reservedAt": "2026-11-21T16:18:41.563Z"},
+    {"id": "GR-0282", "title": "スタイリッシュな縦長ビジネス名刺デザイン", "reservedAt": "2026-11-21T16:18:41.563Z"},
+    {"id": "GR-0283", "title": "オレンジと緑の抽象的なロゴ", "reservedAt": "2026-11-21T16:18:41.563Z"},
+    {"note": "GR-0281〜0283は2026-11-21収集分の残り3件で、次回優先的に処理する。2026-11-22以降の収集分もすべて未着手。2026-09-27〜2026-11-16の間に収集された、まだ深い分析が完了していない可能性のあるGR/WB/PT/BN候補の全量は本セッションでは未監査。"}
+  ],
+  "excluded_out_of_scope": [],
+  "corrections": [
+    "前回（2026-12-03）分析したGR-0275・GR-0276・GR-0277のmetadata.json / 00_Catalog監査ファイルで、Dropbox格納フォルダの日付を誤って2026-11-20と記録していたことが判明した。Dropbox実査により、これら3件は実際には99_Needs_Review/2026-11-21/daily-intake/配下に格納されていることを確認し、PR #35のブランチに修正コミットを追加した。収集予約日時(reservedAt)の翌日が実際のDropbox格納フォルダ日付になる規則性を確認した。"
+  ],
+  "gaps": [
+    "Dropbox正本昇格は未実施（ユーザー確認待ち、絶対にしないことに該当するため）。",
+    "GitHub MCPサーバーが組織単位で廃止されたため、PR作成は`gh api`（REST）経由で継続している。`gh`コマンドの可用性は実行環境ごとに変動するため、毎回`command -v gh`で確認している。",
+    "Notion更新は、2026-11-13頃から断続的に発生しているコンテナ/ワーカー再起動により本セッションでも複数回中断され続けている。GR-0260〜GR-0280、WB-0091〜WB-0092の23件すべてnotion_status=pendingのまま。環境の安定性を見極めるため、本サイクルも試行を見送った。",
+    "候補の繰り越しバックログは、intake-reservations.json全体で1367件に達しており、1日2〜3件のペースでは到底追いつかない規模まで拡大している。",
+    "PR #18〜#35（2026-10-10〜2026-12-03作成分）はすべてオープンのままマージされておらず、本パイプラインの成果物が1ヶ月半以上レビューされていない可能性が高い。"
+  ],
+  "cbs_production_sync": "not_applied_user_confirmation_required"
+}

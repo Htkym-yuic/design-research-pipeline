@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0279",
+  "media_type": "GR",
+  "title": "ヨガイベントチラシ",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/flyer-template-29953",
+    "capture_url": "https://www.design-ac.net/free-template/flyer-template-29953",
+    "official_url": "https://www.design-ac.net/free-template/flyer-template-29953"
+  },
+  "analysis": {
+    "summary": "蓮・曼荼羅柄の淡い背景にYOGA EVENTの大見出しと初心者歓迎バッジを配置し、日時・料金・講師紹介・持ち物案内・情緒的コピー・問い合わせ（電話/メール/QR）を一枚に統合したヨガイベントチラシ。実務情報と情緒的訴求のバランスが高く評価される。",
+    "score": {
+      "visual": 17,
+      "clarity": 17,
+      "originality": 11,
+      "reusability": 19,
+      "learning": 12,
+      "evidence": 6,
+      "total": 82
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "ヨガイベントへの参加を呼びかけ、問い合わせ・申込へ誘導する",
+        "reuse": "蓮柄背景＋見出し＋日時・料金＋講師紹介＋持ち物案内＋問い合わせ＋QRコードの情報設計",
+        "evidence": "GR-0279_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "イベントのテーマと種別を示す",
+        "reuse": "小見出し＋大見出し＋参加ハードルを下げる円形バッジの組み合わせ",
+        "evidence": "GR-0279_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "参加に必要な実務情報と情緒的な動機づけを提供する",
+        "reuse": "実務情報（上段）→持ち物案内（中段）→情緒的コピー（下段）の三段構成",
+        "evidence": "GR-0279_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "ヨガ・瞑想という世界観を演出し、講師の人柄を伝える",
+        "reuse": "テーマに直結した淡い背景イラスト＋丸い講師写真プレースホルダーの組み合わせ",
+        "evidence": "GR-0279_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "ヨガ・瞑想にふさわしい落ち着いた世界観の土台を作る",
+        "reuse": "単色背景に薄いテーマ柄を重ねる、可読性を損なわない装飾手法",
+        "evidence": "GR-0279_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "問い合わせ先と申込手段を示す",
+        "reuse": "電話・メールのテキスト情報とQRコードを左右に並置する問い合わせ導線",
+        "evidence": "GR-0279_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "実務情報と情緒的コピーのバランスの良い統合",
+    "講師紹介・初心者歓迎バッジによる安心材料の充実",
+    "電話・メール・QRコードを並置した多様な問い合わせ導線"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "事前予約の要否が不明",
+      "evidence": "画像内に予約方法の明示がない",
+      "fix": "「事前予約制」または「当日参加可」を明記する",
+      "effect": "参加者の不安解消・来場率向上",
+      "metric": "問い合わせ件数の減少"
+    },
+    {
+      "priority": "P1",
+      "issue": "定員情報がない",
+      "evidence": "画像内に定員の記載なし",
+      "fix": "定員人数を一言追加する",
+      "effect": "参加者の期待値調整",
+      "metric": "満席トラブルの減少"
+    },
+    {
+      "priority": "P2",
+      "issue": "雨天・荒天時の対応が不明",
+      "evidence": "屋内開催か不明瞭",
+      "fix": "開催可否の判断基準を追記する",
+      "effect": "当日の混乱防止",
+      "metric": "問い合わせ件数の減少"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "蓮柄背景＋見出し＋日時・料金＋講師紹介＋持ち物案内＋問い合わせ＋QRコードの情報設計",
+      "keep": "情報ブロックの順序と役割分担",
+      "replace": "具体的なコピー、柄、連絡先"
+    },
+    {
+      "id": "C02",
+      "name": "小見出し＋大見出し＋参加ハードルを下げる円形バッジの組み合わせ",
+      "keep": "見出し＋バッジの組み合わせ",
+      "replace": "具体的なイベント名・バッジ文言"
+    },
+    {
+      "id": "C03",
+      "name": "電話・メールのテキスト情報とQRコードを左右に並置する問い合わせ導線",
+      "keep": "テキストとQRコードの左右併置",
+      "replace": "具体的な連絡先内容"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「studio AC」「Eiko」の具体的な名称、連絡先情報、蓮・曼荼羅柄の具体的な図案、QRコードの符号内容",
+    "reusable": "情報ブロックの順序と役割分担、見出し＋バッジの組み合わせ、テキストとQRコードの左右併置"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/flyer-template-29953",
+      "GR-0279_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
