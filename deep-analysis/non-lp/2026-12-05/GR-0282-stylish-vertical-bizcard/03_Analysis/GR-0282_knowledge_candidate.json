@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0282",
+  "media_type": "GR",
+  "title": "スタイリッシュな縦長ビジネス名刺デザイン",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/businesscard-template-26488",
+    "capture_url": "https://www.design-ac.net/free-template/businesscard-template-26488",
+    "official_url": "https://www.design-ac.net/free-template/businesscard-template-26488"
+  },
+  "analysis": {
+    "summary": "ダークネイビー背景に1本の細い斜線のみを装飾として配置したミニマルな縦型ビジネス名刺。GR-0277（同じ参考元、ティール背景＋コーナーフレーム＋QRコード付き）と同系統だがQRコードを持たず、より装飾を削ぎ落としたバリエーション。氏名・肩書・ローマ字表記を上部に、会社名・連絡先6行を下部にまとめる。",
+    "score": {
+      "visual": 16,
+      "clarity": 16,
+      "originality": 9,
+      "reusability": 17,
+      "learning": 9,
+      "evidence": 4,
+      "total": 71
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "ビジネス名刺として、個人の氏名・肩書・所属・連絡先を簡潔に伝える",
+        "reuse": "単一斜線装飾＋氏名ブロック＋連絡先6行の縦型レイアウト",
+        "evidence": "GR-0282_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "名刺の主要情報である氏名を提示する",
+        "reuse": "氏名を肩書・ローマ字表記で挟み込む三段構成",
+        "evidence": "GR-0282_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "氏名を補足する肩書・ローマ字表記、および所属会社名を示す",
+        "reuse": "肩書・氏名・ローマ字表記・会社名を縦積みで一連のブロックとして配置する構成",
+        "evidence": "GR-0282_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "該当なし",
+        "reuse": "写真・イラストを使わず、線と文字のみで構成するミニマルデザインの方針",
+        "evidence": "GR-0282_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "ミニマルで洗練された印象を演出する",
+        "reuse": "単色背景に1本の斜線のみを装飾として配置するミニマルな手法",
+        "evidence": "GR-0282_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "所属先への具体的な連絡手段を示す",
+        "reuse": "郵便番号・住所・電話・携帯・Mail・URLの6行定型フォーマットを背景色の上に直接配置する構成",
+        "evidence": "GR-0282_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "装飾を極限まで削ぎ落としたミニマルで洗練された印象",
+    "氏名・肩書・ローマ字表記の明確な情報階層",
+    "連絡先情報を背景に直接配置する一体感のあるレイアウト"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "デジタル連絡先共有手段がない",
+      "evidence": "QRコード等の要素が存在しない",
+      "fix": "任意でQRコードを追加できるバリエーションを用意する",
+      "effect": "デジタル連絡先共有の利便性向上",
+      "metric": "QRコード付きバリエーションの選択率"
+    },
+    {
+      "priority": "P1",
+      "issue": "色調のバリエーションがない",
+      "evidence": "ダークネイビー単色のみの提示",
+      "fix": "同系統の配色バリエーションを複数提示する",
+      "effect": "利用者の選択肢拡大",
+      "metric": "テンプレート選択率"
+    },
+    {
+      "priority": "P2",
+      "issue": "斜線の向き・角度が固定",
+      "evidence": "左上から右下への1パターンのみ",
+      "fix": "斜線の向き違いのバリエーションを提示する",
+      "effect": "デザインの多様性向上",
+      "metric": "テンプレート選択率"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "単一斜線装飾＋氏名ブロック＋連絡先6行の縦型レイアウト",
+      "keep": "単一斜線＋氏名ブロック＋連絡先の縦型構成",
+      "replace": "配色、氏名、会社名、連絡先"
+    },
+    {
+      "id": "C02",
+      "name": "氏名を肩書・ローマ字表記で挟み込む三段構成",
+      "keep": "肩書→氏名→ローマ字表記の三段構成",
+      "replace": "具体的な氏名・肩書"
+    },
+    {
+      "id": "C03",
+      "name": "郵便番号・住所・電話・携帯・Mail・URLの6行定型フォーマットを背景色の上に直接配置する構成",
+      "keep": "6行定型フォーマットを背景に直接配置する構成",
+      "replace": "具体的な連絡先内容"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「肩書〇〇〇」「名刺太郎」「taro meishi」「〇〇〇会社」、具体的な連絡先プレースホルダー内容",
+    "reusable": "単一斜線＋氏名ブロック＋連絡先の縦型構成、肩書→氏名→ローマ字表記の三段構成、6行定型フォーマットを背景に直接配置する構成"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/businesscard-template-26488",
+      "GR-0282_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
