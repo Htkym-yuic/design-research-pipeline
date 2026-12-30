@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0272",
+  "media_type": "GR",
+  "title": "ミニマルな縦長ビジネス名刺デザイン",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/business-card-template-29014",
+    "capture_url": "https://www.design-ac.net/free-template/business-card-template-29014",
+    "official_url": "https://www.design-ac.net/free-template/business-card-template-29014"
+  },
+  "analysis": {
+    "summary": "白背景に縦の細い一本線とドットマーカーのみという、装飾を極限まで削ぎ落としたミニマルな名刺デザイン。ドットマーカーが氏名ブロックと連絡先ブロックという2つの情報グループの起点として機能する。氏名・会社名・連絡先はすべてプレースホルダー。",
+    "score": {
+      "visual": 15,
+      "clarity": 16,
+      "originality": 8,
+      "reusability": 16,
+      "learning": 10,
+      "evidence": 8,
+      "total": 73
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "氏名・肩書・会社名・連絡先を最小限の装飾で整然と伝える",
+        "reuse": "縦の一本線＋ドットマーカーによる情報グルーピング構成",
+        "evidence": "GR-0272_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "発行主体（個人）の氏名と肩書を示す",
+        "reuse": "肩書（小）＋氏名・和文（大）＋氏名・ローマ字（小）の三段構成",
+        "evidence": "GR-0272_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "発行主体（会社）と具体的な連絡手段を提供する",
+        "reuse": "会社名＋6項目連絡先ブロックの縦並び構成",
+        "evidence": "GR-0272_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "該当なし（写真・イラスト要素は使用されていない）",
+        "reuse": "線とドットのみの幾何学的装飾で構成する原則",
+        "evidence": "GR-0272_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "情報ブロックの構造的な軸とグルーピングの起点を作る",
+        "reuse": "縦の一本線＋ドットマーカーによる情報グルーピング手法",
+        "evidence": "GR-0272_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "ミニマル名刺デザインの完成イメージを示す",
+        "reuse": "縦の一本線を軸にした左寄せのミニマル名刺構成",
+        "evidence": "GR-0272_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "線とドットのみの極めてミニマルな装飾で洗練された印象を作る",
+    "氏名を和文・ローマ字の2段で表記し国内外に配慮",
+    "連絡先6項目を網羅し実務的"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "業種・取扱サービスの記載がない",
+      "evidence": "「肩書〇〇〇」のみで具体的な業務内容が不明",
+      "fix": "具体的な職種・サービス内容を明記する",
+      "effect": "初対面での業務理解の促進",
+      "metric": "会話のきっかけ増加"
+    },
+    {
+      "priority": "P1",
+      "issue": "業種・個性を示す視覚的要素がない",
+      "evidence": "線とドットのみの最小限の装飾",
+      "fix": "線の色・ドットの形状にブランドカラーを反映する",
+      "effect": "ブランド認知の強化",
+      "metric": "再来店・再連絡率"
+    },
+    {
+      "priority": "P2",
+      "issue": "ロゴ・会社ロゴマークがない",
+      "evidence": "カード内にロゴ図版が確認できない",
+      "fix": "会社ロゴを小さく配置する",
+      "effect": "企業としての信頼感向上",
+      "metric": "名刺交換後の企業認知率"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "縦の一本線＋ドットマーカーによる情報グルーピング構成",
+      "keep": "縦線＋ドットの配置原則",
+      "replace": "具体的な配色・氏名・会社情報"
+    },
+    {
+      "id": "C02",
+      "name": "肩書（小）＋氏名・和文（大）＋氏名・ローマ字（小）の三段構成",
+      "keep": "三段の文字サイズ階層",
+      "replace": "具体的な氏名・肩書"
+    },
+    {
+      "id": "C03",
+      "name": "会社名＋6項目連絡先ブロックの縦並び構成",
+      "keep": "6行の並び順・階層",
+      "replace": "具体的な会社名・連絡先情報"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「名刺太郎」「〇〇〇会社」等の氏名・会社名プレースホルダー、具体的な住所・連絡先情報",
+    "reusable": "縦の一本線＋ドットマーカーによる情報グルーピング構成、三段の氏名表記階層、6項目連絡先ブロックの並び順フォーマット"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/business-card-template-29014",
+      "GR-0272_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}

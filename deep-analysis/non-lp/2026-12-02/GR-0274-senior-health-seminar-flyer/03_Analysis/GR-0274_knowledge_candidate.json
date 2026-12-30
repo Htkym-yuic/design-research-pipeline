@@ -1,0 +1,134 @@
+{
+  "schema_version": "drs-non-lp-knowledge-1.0",
+  "id": "GR-0274",
+  "media_type": "GR",
+  "title": "シニア向け健康講座と体操教室の案内チラシ",
+  "source": {
+    "source_name": "デザインAC",
+    "source_detail_url": "https://www.design-ac.net/free-template/flyer-template-29978",
+    "capture_url": "https://www.design-ac.net/free-template/flyer-template-29978",
+    "official_url": "https://www.design-ac.net/free-template/flyer-template-29978"
+  },
+  "analysis": {
+    "summary": "「シニアのための健康づくり」と明確にターゲットを示し、講演とヨガ・体操教室の2プログラムを講師写真付きで紹介するチラシ。「無理なく」を繰り返す表現で体力的な不安を解消し、アイコン付き5項目情報＋地図＋QRコードで申込までを1枚で完結させる。日時はプレースホルダーのまま。",
+    "score": {
+      "visual": 17,
+      "clarity": 18,
+      "originality": 11,
+      "reusability": 18,
+      "learning": 13,
+      "evidence": 8,
+      "total": 85
+    },
+    "units": [
+      {
+        "name": "作品全体",
+        "role": "シニア向け健康講座・体操教室への参加を案内し申込を促す",
+        "reuse": "番号付き2プログラム＋アイコン付き実務情報5項目＋地図＋QRコードの配置",
+        "evidence": "GR-0274_reference.pngの目視確認"
+      },
+      {
+        "name": "タイトル・見出し",
+        "role": "イベントの対象層・テーマを一語で確定する",
+        "reuse": "対象層・テーマを明示する帯見出し＋安心感を伝えるタグラインの組み合わせ",
+        "evidence": "GR-0274_reference.pngの目視確認"
+      },
+      {
+        "name": "本文・補足",
+        "role": "講演とヨガ・体操教室という2つのプログラムの具体的内容を提示する",
+        "reuse": "番号＋プログラム名＋講師写真＋説明文のフォーマットを複数プログラム分繰り返す構成",
+        "evidence": "GR-0274_reference.pngの目視確認"
+      },
+      {
+        "name": "写真・イラスト",
+        "role": "各プログラムの講師の人物像を視覚的に伝える",
+        "reuse": "各プログラムに講師写真を添える構成",
+        "evidence": "GR-0274_reference.pngの目視確認"
+      },
+      {
+        "name": "装飾・背景",
+        "role": "健康的で親しみやすい第一印象を作る",
+        "reuse": "緑帯見出し＋白背景本文という健康・ウェルネス系チラシの基本配色構成",
+        "evidence": "GR-0274_reference.pngの目視確認"
+      },
+      {
+        "name": "ロゴ・発行情報",
+        "role": "参加条件・申込方法を整理して示し発行主体を明記する",
+        "reuse": "アイコン付き5項目情報＋地図＋QRコードによる行動支援フォーマット",
+        "evidence": "GR-0274_reference.pngの目視確認"
+      }
+    ]
+  },
+  "strengths": [
+    "ターゲット設定が明確で安心感を伝えるコピー",
+    "講演と体操教室という異なる性質のプログラムを両立",
+    "アイコン付き5項目情報で実務情報を整理"
+  ],
+  "improvements": [
+    {
+      "priority": "P0",
+      "issue": "日時がプレースホルダーのまま",
+      "evidence": "「20XX年〇月〇日(日)」の未入力表示",
+      "fix": "実際の開催日時を明記する",
+      "effect": "広告としての実用性確保",
+      "metric": "申込件数"
+    },
+    {
+      "priority": "P1",
+      "issue": "会場のバリアフリー情報がない",
+      "evidence": "画像内にエレベーター・多目的トイレ等の記載がない",
+      "fix": "「エレベーターあり」等のバリアフリー情報を追記する",
+      "effect": "身体的不安のあるシニア層の参加促進",
+      "metric": "参加者属性の拡大"
+    },
+    {
+      "priority": "P2",
+      "issue": "送迎の有無が不明",
+      "evidence": "画像内に交通手段の案内がない",
+      "fix": "最寄りバス停・送迎バスの有無を一言追加する",
+      "effect": "来場手段の不安解消",
+      "metric": "申込時の問い合わせ件数"
+    }
+  ],
+  "reusable_patterns": [
+    {
+      "id": "C01",
+      "name": "番号＋プログラム名＋講師写真＋説明文のフォーマットを複数プログラム分繰り返す構成",
+      "keep": "番号＋講師写真＋説明文の反復構造",
+      "replace": "具体的なプログラム名・講師・写真"
+    },
+    {
+      "id": "C02",
+      "name": "アイコン付き5項目情報＋地図＋QRコードによる行動支援フォーマット",
+      "keep": "アイコン＋短文のグリッド＋地図＋QRコードの配置",
+      "replace": "具体的な条件・地図・QRコード"
+    },
+    {
+      "id": "C03",
+      "name": "対象層・テーマを明示する帯見出し＋安心感を伝えるタグラインの組み合わせ",
+      "keep": "帯見出し＋タグラインの二段構成",
+      "replace": "具体的な対象層・テーマ・コピー"
+    }
+  ],
+  "rights": {
+    "status": "rights_unknown",
+    "excluded": "「〇〇区民センター」「〇〇市高齢者健康づくり協議会」のプレースホルダー、具体的な講師名・写真、地図・QRコード",
+    "reusable": "番号付き複数プログラム紹介の反復構造、アイコン付き実務情報＋地図＋QRコードの行動支援フォーマット、対象層明示の帯見出し＋タグライン構成"
+  },
+  "evidence": {
+    "files": [
+      "https://www.design-ac.net/free-template/flyer-template-29978",
+      "GR-0274_reference.png"
+    ],
+    "unknowns": [
+      "enlarged_typography_capture_missing",
+      "content_detail_unverified",
+      "print_mockup_missing",
+      "asset_license_unverified"
+    ]
+  },
+  "cbs_sync": {
+    "status": "candidate_pending_user_approval",
+    "production_synced": false
+  }
+}
