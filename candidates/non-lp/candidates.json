@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-31T00:03:02.473Z",
+  "collectedAt": "2026-12-31T21:38:03.985Z",
   "candidateCount": 3,
   "candidates": [
     {
-      "id": "WB-0144",
+      "id": "WB-0146",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "ST Spot Yokohama | アートの持つ力を現代社会に活かす",
-      "captureUrl": "https://stspot-yokohama.org/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/stspotyokohama_via21_t-400x350.jpg",
+      "title": "ファンテック | 企業の“ここぞ”に強いブランディングの企画技術チーム",
+      "captureUrl": "https://www.funtech.inc/ja/service",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/funtechservice_gyccm_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/stspotyokohama/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/funtech-service/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "ST Spot Yokohama | アートの持つ力を現代社会に活かす",
+        "alt": "ファンテック | 企業の“ここぞ”に強いブランディングの企画技術チーム",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0145",
+      "id": "WB-0147",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "社用車のドライバー管理なら『GO運転管理』",
-      "captureUrl": "https://go-drive-management.com/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/godrivemanagement_fa7ey_t-400x350.jpg",
+      "title": "浜上建築事務所 | 心地よさから考える、サステナブルな家づくり",
+      "captureUrl": "https://gami-archi.com/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/hamagamiarchitects_nyus2_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/godrivemanagement/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/hamagamiarchitects/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,27 +49,27 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "社用車のドライバー管理なら『GO運転管理』",
+        "alt": "浜上建築事務所 | 心地よさから考える、サステナブルな家づくり",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0148",
+      "id": "PAT-0149",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "ST Spot Yokohama | アートの持つ力を現代社会に活かすに見るPC・SPの情報優先順位",
-      "captureUrl": "https://stspot-yokohama.org/",
+      "title": "ファンテック | 企業の“ここぞ”に強いブランディングの企画技術チームに見るPC・SPの情報優先順位",
+      "captureUrl": "https://www.funtech.inc/ja/service",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/stspotyokohama/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/funtech-service/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0148",
+      "materialId": "PAT-0149",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -82,7 +82,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0144"
+          "WB-0146"
         ]
       }
     }
@@ -91,8 +91,11 @@
     {
       "key": "banner",
       "sourceName": "バナー広場",
-      "status": "failed",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://banner-hiroba.com/\", waiting until \"domcontentloaded\"\n"
+      "status": "collected",
+      "found": 48,
+      "accepted": 0,
+      "reason": null,
+      "diagnostic": null
     },
     {
       "key": "web",
@@ -204,9 +207,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E7%BE%8E%E5%AE%B9",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: jpFv-AkAy-JvHxUBEYNoejQDkCknrWdGfZ8utHfgmHqzl",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: 6A8t_fqJVFyf7JSVvkKoZhNBsbekthP_EAmTvXSaCnwaD",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -219,9 +222,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E7%BE%8E%E5%AE%B9",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: nccxDGd1up_55RZeIzhXfYt9_WnrgMk4EiTW4tPeSbjVX",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: J2WZVID9X1-Q1bXXm5s72rtW-C-EkZqFYak4mm_cmy2im",
         "figureCount": 0,
         "imageCount": 0
       }

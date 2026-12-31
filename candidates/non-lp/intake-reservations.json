@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:03:02.473Z",
+  "updatedAt": "2026-12-31T21:38:03.985Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -10144,6 +10144,18 @@
       "reservedAt": "2026-12-31T00:03:02.473Z"
     },
     {
+      "id": "PAT-0149",
+      "title": "ファンテック | 企業の“ここぞ”に強いブランディングの企画技術チームに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://www.funtech.inc/ja/service",
+      "sourceDetailUrl": "https://sankoudesign.com/web/funtech-service/",
+      "imageUrl": null,
+      "materialId": "PAT-0149",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-31T21:38:03.985Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -17511,6 +17523,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-31T00:03:02.473Z"
+    },
+    {
+      "id": "WB-0146",
+      "title": "ファンテック | 企業の“ここぞ”に強いブランディングの企画技術チーム",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://www.funtech.inc/ja/service",
+      "sourceDetailUrl": "https://sankoudesign.com/web/funtech-service/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/funtechservice_gyccm_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-31T21:38:03.985Z"
+    },
+    {
+      "id": "WB-0147",
+      "title": "浜上建築事務所 | 心地よさから考える、サステナブルな家づくり",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://gami-archi.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/hamagamiarchitects/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/hamagamiarchitects_nyus2_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-31T21:38:03.985Z"
     }
   ]
 }
