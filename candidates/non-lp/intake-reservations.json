@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:25:52.776Z",
+  "updatedAt": "2026-12-31T00:03:02.473Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -10132,6 +10132,18 @@
       "reservedAt": "2026-12-29T00:25:52.776Z"
     },
     {
+      "id": "PAT-0148",
+      "title": "ST Spot Yokohama | アートの持つ力を現代社会に活かすに見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://stspot-yokohama.org/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/stspotyokohama/",
+      "imageUrl": null,
+      "materialId": "PAT-0148",
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-31T00:03:02.473Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -17475,6 +17487,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-27T20:05:17.137Z"
+    },
+    {
+      "id": "WB-0144",
+      "title": "ST Spot Yokohama | アートの持つ力を現代社会に活かす",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://stspot-yokohama.org/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/stspotyokohama/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/stspotyokohama_via21_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-31T00:03:02.473Z"
+    },
+    {
+      "id": "WB-0145",
+      "title": "社用車のドライバー管理なら『GO運転管理』",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://go-drive-management.com/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/godrivemanagement/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/godrivemanagement_fa7ey_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2026-12-31T00:03:02.473Z"
     }
   ]
 }
