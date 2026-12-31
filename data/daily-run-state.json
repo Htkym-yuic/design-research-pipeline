@@ -1,12 +1,12 @@
 {
   "lp": {
-    "lastSuccessfulDateJst": "2026-12-30",
-    "completedAt": "2026-12-29T22:00:00.118Z",
-    "runId": "52621933494"
+    "lastSuccessfulDateJst": "2026-12-31",
+    "completedAt": "2026-12-31T00:04:24.095Z",
+    "runId": "52845031007"
   },
   "nonLp": {
-    "lastSuccessfulDateJst": "2026-12-30",
-    "completedAt": "2026-12-29T22:00:00.118Z",
-    "runId": "52621933494"
+    "lastSuccessfulDateJst": "2026-12-31",
+    "completedAt": "2026-12-31T00:04:24.095Z",
+    "runId": "52845031007"
   }
 }
