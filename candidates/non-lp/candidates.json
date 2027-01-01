@@ -1,19 +1,19 @@
 {
-  "collectedAt": "2026-12-31T21:38:03.985Z",
+  "collectedAt": "2027-01-01T22:00:42.335Z",
   "candidateCount": 3,
   "candidates": [
     {
-      "id": "WB-0146",
+      "id": "WB-0148",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "ファンテック | 企業の“ここぞ”に強いブランディングの企画技術チーム",
-      "captureUrl": "https://www.funtech.inc/ja/service",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/funtechservice_gyccm_t-400x350.jpg",
+      "title": "めぇいっぱい 福いっぱい! | spicato 2027",
+      "captureUrl": "https://spicato.com/hitsuji-atsume2027/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/hitsujiatsume2027_q0wdz_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/funtech-service/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/spicato-hitsujiatsume2027/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -23,23 +23,23 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "ファンテック | 企業の“ここぞ”に強いブランディングの企画技術チーム",
+        "alt": "めぇいっぱい 福いっぱい! | spicato 2027",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "WB-0147",
+      "id": "WB-0149",
       "status": "candidate",
       "mediaType": "Web",
       "sourceKey": "web",
-      "title": "浜上建築事務所 | 心地よさから考える、サステナブルな家づくり",
-      "captureUrl": "https://gami-archi.com/",
-      "imageUrl": "https://sankoudesign.com/wp-content/uploads/hamagamiarchitects_nyus2_t-400x350.jpg",
+      "title": "Sheep of the Year 2027",
+      "captureUrl": "https://2027.unshift.co.jp/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/sheepoftheYear2027_ap8w7_t-400x350.jpg",
       "landingUrl": null,
       "sourceName": "SANKOU!",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/hamagamiarchitects/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/unshift-sheepoftheyear2027/",
       "library": "Web_Research_Library",
       "notionEnv": "NOTION_WEB_DATA_SOURCE_ID",
       "saveImage": true,
@@ -49,27 +49,27 @@
       "metadata": {
         "width": 400,
         "height": 350,
-        "alt": "浜上建築事務所 | 心地よさから考える、サステナブルな家づくり",
+        "alt": "Sheep of the Year 2027",
         "subtype": null,
         "subtypeLabel": null
       }
     },
     {
-      "id": "PAT-0149",
+      "id": "PAT-0150",
       "status": "candidate",
       "mediaType": "Pattern",
       "sourceKey": "patterns",
-      "title": "ファンテック | 企業の“ここぞ”に強いブランディングの企画技術チームに見るPC・SPの情報優先順位",
-      "captureUrl": "https://www.funtech.inc/ja/service",
+      "title": "めぇいっぱい 福いっぱい! | spicato 2027に見るPC・SPの情報優先順位",
+      "captureUrl": "https://spicato.com/hitsuji-atsume2027/",
       "imageUrl": null,
       "landingUrl": null,
       "sourceName": "日次収集から抽出（SANKOU!）",
       "sourceUrl": "https://sankoudesign.com/",
-      "sourceDetailUrl": "https://sankoudesign.com/web/funtech-service/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/spicato-hitsujiatsume2027/",
       "library": "Pattern_Research_Library",
       "notionEnv": "NOTION_PATTERNS_DATA_SOURCE_ID",
       "saveImage": false,
-      "materialId": "PAT-0149",
+      "materialId": "PAT-0150",
       "authorProfileUrl": null,
       "searchTerm": null,
       "metadata": {
@@ -82,7 +82,7 @@
         "rule": "画面幅が変わっても、主見出し・主要ベネフィット・CTAの意味と順序を維持する。",
         "cautions": "単なる縮小ではなく、折り返し・CTA位置・画像トリミングを実画像で確認する。",
         "evidenceIds": [
-          "WB-0146"
+          "WB-0148"
         ]
       }
     }
@@ -101,7 +101,7 @@
       "key": "web",
       "sourceName": "SANKOU!",
       "status": "collected",
-      "found": 27,
+      "found": 29,
       "accepted": 2,
       "reason": null,
       "diagnostic": null
@@ -194,7 +194,7 @@
       "key": "canva",
       "sourceName": "Canva",
       "status": "collected",
-      "found": 32,
+      "found": 43,
       "accepted": 0,
       "reason": null,
       "diagnostic": null
@@ -207,9 +207,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E7%BE%8E%E5%AE%B9",
+        "finalUrl": "https://www.ac-illust.com/main/search_result.php?word=%E5%8C%BB%E7%99%82",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: 6A8t_fqJVFyf7JSVvkKoZhNBsbekthP_EAmTvXSaCnwaD",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: aEnrIJcsduHuR85uvX9tJ3jNUAZ_9xv1LkLhIJZX26Bst",
         "figureCount": 0,
         "imageCount": 0
       }
@@ -222,9 +222,9 @@
       "accepted": 0,
       "reason": "取得元がGitHubホストランナーからのアクセスを拒否しました。ローカル収集ルートで再実行してください。",
       "diagnostic": {
-        "finalUrl": "https://www.photo-ac.com/main/search?q=%E7%BE%8E%E5%AE%B9",
+        "finalUrl": "https://www.photo-ac.com/main/search?q=%E5%8C%BB%E7%99%82",
         "title": "ERROR: The request could not be satisfied",
-        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: J2WZVID9X1-Q1bXXm5s72rtW-C-EkZqFYak4mm_cmy2im",
+        "bodyPreview": "403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website at this time. There might be too much traffic or a configuration error. Try again later, or contact the app or website owner. If you provide content to customers through CloudFront, you can find steps to troubleshoot and help prevent this error by reviewing the CloudFront documentation. Generated by cloudfront (CloudFront) Request ID: iDBVgAzMfH5ENv9x9QYIX-pf0hH_5gN4ieMvR1YQPn0Pq",
         "figureCount": 0,
         "imageCount": 0
       }

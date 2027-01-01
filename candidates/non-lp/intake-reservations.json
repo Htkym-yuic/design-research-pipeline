@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:38:03.985Z",
+  "updatedAt": "2027-01-01T22:00:42.335Z",
   "reserved": [
     {
       "id": "BN-0001",
@@ -10156,6 +10156,18 @@
       "reservedAt": "2026-12-31T21:38:03.985Z"
     },
     {
+      "id": "PAT-0150",
+      "title": "めぇいっぱい 福いっぱい! | spicato 2027に見るPC・SPの情報優先順位",
+      "mediaType": "Pattern",
+      "sourceName": "日次収集から抽出（SANKOU!）",
+      "captureUrl": "https://spicato.com/hitsuji-atsume2027/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/spicato-hitsujiatsume2027/",
+      "imageUrl": null,
+      "materialId": "PAT-0150",
+      "authorProfileUrl": null,
+      "reservedAt": "2027-01-01T22:00:42.335Z"
+    },
+    {
       "id": "PHAC-0001",
       "title": "ノートパソコンを持つおしゃれな女性",
       "mediaType": "Asset",
@@ -17547,6 +17559,30 @@
       "materialId": null,
       "authorProfileUrl": null,
       "reservedAt": "2026-12-31T21:38:03.985Z"
+    },
+    {
+      "id": "WB-0148",
+      "title": "めぇいっぱい 福いっぱい! | spicato 2027",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://spicato.com/hitsuji-atsume2027/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/spicato-hitsujiatsume2027/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/hitsujiatsume2027_q0wdz_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2027-01-01T22:00:42.335Z"
+    },
+    {
+      "id": "WB-0149",
+      "title": "Sheep of the Year 2027",
+      "mediaType": "Web",
+      "sourceName": "SANKOU!",
+      "captureUrl": "https://2027.unshift.co.jp/",
+      "sourceDetailUrl": "https://sankoudesign.com/web/unshift-sheepoftheyear2027/",
+      "imageUrl": "https://sankoudesign.com/wp-content/uploads/sheepoftheYear2027_ap8w7_t-400x350.jpg",
+      "materialId": null,
+      "authorProfileUrl": null,
+      "reservedAt": "2027-01-01T22:00:42.335Z"
     }
   ]
 }
